@@ -1,7 +1,8 @@
 /**
  * Product-specific prices copied from the exact uploaded spreadsheet (worksheet
  * "Cene") and normalized into src/data/products.json -> pricing.packages.
- * HP offers were removed from the catalog on 23 Nov 2026.
+ * HP (small price) ponude: od 02.12.2026. proizvod koji ima HP ponudu u toj zemlji
+ * prikazuje HP cenu (jedno pakovanje) i porudžbina ide na HP offer ID (src/data/hp-offers.ts).
  *
  * Regular "old" amounts are REFERENCE prices from the partner sheet; not
  * independently verified previous sale prices. Never assert verified markdown.
@@ -11,6 +12,7 @@ import productsJson from './products.json';
 import { getOfferDetails } from './offer-details';
 import { getLcDetails } from './limitedcharm-details';
 import type { OfferGeo } from './offers';
+import { getHpOffer } from './hp-offers';
 
 export type PriceTier = {
   id: '1-komad' | '2-komada' | '3-komada';
@@ -24,7 +26,7 @@ export type PriceTier = {
 };
 export type CatalogPrice = {
   geo: OfferGeo;
-  type: 'regular';
+  type: 'regular' | 'hp';
   currency: 'RSD' | 'BAM' | 'EUR';
   currencyLabel: 'RSD' | 'KM' | '€';
   freeShippingPerSheet: boolean;
@@ -79,6 +81,33 @@ export function getCatalogPrice(geo: OfferGeo, slug: string): CatalogPrice | und
   if (!tiers.length || tiers[0].newPrice !== details.priceAmount ||
       source.pricing.currency !== details.currency) {
     throw new Error(`Price mismatch between products.json and offer-details.json: ${geo}/${slug}`);
+  }
+  // HP ponuda: jedna cena za jedno pakovanje, bez referentnih („starih“) cena.
+  // Operater pri pozivu potvrđuje pakovanje i cenu.
+  const hp = getHpOffer(geo, slug);
+  if (hp) {
+    if (hp.currency !== source.pricing.currency) throw new Error(`HP currency mismatch: ${geo}/${slug}`);
+    return {
+      geo, type: 'hp',
+      currency: source.pricing.currency,
+      currencyLabel: currencyLabels[geo],
+      freeShippingPerSheet: true,
+      estimatedDeliveryBusinessDays: source.delivery?.estimatedBusinessDays?.length === 2
+        ? [source.delivery.estimatedBusinessDays[0], source.delivery.estimatedBusinessDays[1]]
+        : null,
+      paymentOnDelivery: true,
+      priceVerifiedWithMerchant: false,
+      tiers: [{
+        id: '1-komad',
+        quantity: 1,
+        label: geo === 'HR' ? '1 pakiranje' : '1 pakovanje',
+        newPrice: hp.price,
+        referencePrice: null,
+        savings: null,
+        discountPercent: null,
+        unitPrice: hp.price,
+      }],
+    };
   }
   // Pakovanja 2 i 3 i stare cene sa Limited Charm stranice istog proizvoda — samo kad je
   // cena jednog pakovanja ista kao u našoj ponudi (isti proizvod, ista cena porudžbine).

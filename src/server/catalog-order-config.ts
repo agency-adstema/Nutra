@@ -7,9 +7,27 @@ import type { ProductOrderConfig } from '../lib/order/handler';
 import { getSuppliedOfferId } from './catalog-offer-ids';
 import productSheets from '../data/products.json';
 import { getCatalogPrice } from '../data/offer-pricing';
+import { getHpOffer } from '../data/hp-offers';
 
 export const catalogOfferEnvKey = (geo: OfferGeo, slug: string) =>
   `CATALOG_OFFER_ID_${geo}_${slug.toUpperCase().replace(/[^A-Z0-9]/g, '_')}`;
+
+/** Posebna env promenljiva za HP ponudu, da stari regular override sa servera ne vrati porudžbinu na regular. */
+export const catalogHpOfferEnvKey = (geo: OfferGeo, slug: string) =>
+  `CATALOG_HP_OFFER_ID_${geo}_${slug.toUpperCase().replace(/[^A-Z0-9]/g, '_')}`;
+
+/** Offer ID i env ključ za porudžbinu: HP ponuda ako postoji u toj zemlji, inače regular. */
+export function resolveCatalogOfferId(
+  geo: OfferGeo,
+  slug: string,
+  regularId: string,
+  env: (key: string) => string | undefined,
+): { offerId: string; envKey: string; isHp: boolean } {
+  const hp = getHpOffer(geo, slug);
+  const envKey = hp ? catalogHpOfferEnvKey(geo, slug) : catalogOfferEnvKey(geo, slug);
+  const id = (env(envKey) || (hp ? hp.offerId : regularId)).trim();
+  return { offerId: /^\d+$/.test(id) ? id : '', envKey, isHp: !!hp };
+}
 
 export function getCatalogOrderConfig(
   geo: OfferGeo,
@@ -21,19 +39,19 @@ export function getCatalogOrderConfig(
 
   const sheet = productSheets.find(p => p.country === geo && p.slug === slug);
   if (!sheet?.pricing || !sheet.offer_id) return undefined;
-  // The exact offer_id from products.json is matched against the independently
-  // supplied server-side account mapping. Never look up / accept hp_offer_id.
+  // The exact regular offer_id from products.json is matched against the independently
+  // supplied server-side account mapping. HP ID dolazi samo iz src/data/monadlead-hp.json,
+  // nikad iz korisničkog unosa.
   const referenceId = getSuppliedOfferId(geo, slug);
   if (referenceId !== String(sheet.offer_id)) throw new Error(`Offer ID mismatch: ${geo}/${slug}`);
-  const key = catalogOfferEnvKey(geo, slug);
-  const id = (env(key) || String(sheet.offer_id)).trim();
-  const validId = /^\d+$/.test(id);
+  const { offerId: id, envKey: key } = resolveCatalogOfferId(geo, slug, String(sheet.offer_id), env);
+  const validId = id !== '';
 
   return {
     slug: `${geo.toLowerCase()}-${offer.slug}`,
     name: offer.name,
     market: geo,
-    offerId: validId ? id : '',
+    offerId: id,
     apiKeyEnv: 'MONADLEAD_API_KEY_CATALOG',
     offerEnvKey: key,
     orderEnabled: validId && env('CATALOG_ORDERS_ENABLED') === 'true',

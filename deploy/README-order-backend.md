@@ -16,7 +16,11 @@ Never store an API key in code, GitHub, a query string or frontend JavaScript.
 ## Pricing limitations from the uploaded Excel
 
 - 20 regular catalog offers have one/two/three-package *quoted* prices.
-- All HP catalog offers were removed on 23 Nov 2026 (they duplicated regular products).
+- HP catalog pages were removed on 23 Nov 2026 (they duplicated regular products).
+- Since 2 Dec 2026 a product that has an HP (small price) offer in its country shows the HP price
+  (one package) and sends the order to the HP offer ID from `src/data/monadlead-hp.json`
+  (RS 15, BA 16, HR 11). Products without an HP offer keep the regular offer. Override an HP ID only
+  with `CATALOG_HP_OFFER_ID_<GEO>_<SLUG>`; the regular `CATALOG_OFFER_ID_*` key is ignored for them.
 - Regular "old" reference prices are from the sheet, not verified sales history.
 - The uploaded spreadsheet says free delivery and 1–2 working days, but delivery
   times, stock scarcity and time-limited offers have not been verified; DO NOT

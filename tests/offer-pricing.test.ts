@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { offers, allOffers, type OfferGeo } from '../src/data/offers';
 import { getCatalogPrice, formatCatalogPrice, popularPackageBadge, deliveryTerms } from '../src/data/offer-pricing';
 import { getOfferDetails } from '../src/data/offer-details';
+import { getHpOffer } from '../src/data/hp-offers';
 
 const regular: Record<OfferGeo, number[][]> = {
   RS: [[5500,3700],[11000,5850],[16500,6800]],
@@ -17,26 +18,34 @@ describe('Cene u XLSX: redovi 2-46, list Cene', () => {
     expect(offers.some(o=>o.slug.startsWith('hp-'))).toBe(false);
   });
 
-  it('svih 53 RS ponude imaju cenu jednog pakovanja 3.700 RSD, bez 2.000 RSD', () => {
+  it('RS: HP ponude 2.000 RSD (jedno pakovanje), ostale 3.700 RSD', () => {
     const rs = offers.filter(o => o.geo === 'RS');
     expect(rs).toHaveLength(53);
     for (const offer of rs) {
       const pricing = getCatalogPrice('RS', offer.slug);
-      expect(pricing?.tiers[0].newPrice).toBe(3700);
-      expect(pricing?.tiers[0].unitPrice).toBe(3700);
+      const price = getHpOffer('RS', offer.slug) ? 2000 : 3700;
+      expect(pricing?.tiers[0].newPrice).toBe(price);
+      expect(pricing?.tiers[0].unitPrice).toBe(price);
     }
+    expect(rs.filter(o => getHpOffer('RS', o.slug))).toHaveLength(15);
   });
 
   it('162 regular proizvoda ima tačnu direktnu cenu, uz dodatne pakete samo gde su dostavljeni', () => {
     expect(offers).toHaveLength(162);
     for (const o of offers) {
       const p = getCatalogPrice(o.geo, o.slug)!;
-      expect(p.type).toBe('regular');
+      const hp = getHpOffer(o.geo, o.slug);
+      expect(p.type).toBe(hp ? 'hp' : 'regular');
       expect(p.tiers.length).toBeGreaterThanOrEqual(1);
-      expect(p.tiers[0].newPrice).toBe(({ RS: 3700, BA: 55, HR: 39 } as const)[o.geo]);
+      expect(p.tiers[0].newPrice).toBe(hp ? hp.price : ({ RS: 3700, BA: 55, HR: 39 } as const)[o.geo]);
+      if (hp) {
+        expect(p.tiers).toHaveLength(1);
+        expect(p.tiers[0].referencePrice).toBeNull();
+        expect(p.tiers[0].discountPercent).toBeNull();
+      }
       expect(p.tiers.every(t => t.newPrice > 0)).toBe(true);
     }
-    for (const [geo, slug] of [['RS','dia-drops'], ['RS','parazol']] as const) {
+    for (const [geo, slug] of [['RS','dia-drops'], ['RS','o-caps'], ['BA','parazol']] as const) {
       const p = getCatalogPrice(geo, slug)!;
       expect(p.tiers).toHaveLength(3);
       expect(p.tiers.map(t => [t.referencePrice, t.newPrice])).toEqual(regular[geo]);
@@ -47,7 +56,8 @@ describe('Cene u XLSX: redovi 2-46, list Cene', () => {
     for (const o of offers) {
       const p=getCatalogPrice(o.geo,o.slug);
       const d=getOfferDetails(o.geo,o.slug);
-      if(p) expect(p.tiers[0].newPrice).toBe(d?.priceAmount);
+      const hp=getHpOffer(o.geo,o.slug);
+      if(p) expect(p.tiers[0].newPrice).toBe(hp ? hp.price : d?.priceAmount);
     }
   });
 
@@ -60,7 +70,7 @@ describe('Cene u XLSX: redovi 2-46, list Cene', () => {
   });
 
   it('računa uštedu i popust za sve regularne pakete', () => {
-    const rs=getCatalogPrice('RS','parazol')!;
+    const rs=getCatalogPrice('RS','dia-drops')!;
     expect(rs.tiers.map(t=>t.savings)).toEqual([1800,5150,9700]);
     expect(rs.tiers.map(t=>t.discountPercent)).toEqual([33,47,59]);
     expect(popularPackageBadge('RS',3)).toBe('NAJPOPULARNIJE · -59%');

@@ -7,7 +7,8 @@ import { getEntry } from 'astro:content';
 import { getSecret } from 'astro:env/server';
 import { site } from '../config/site';
 import type { OfferGeo } from '../data/offers';
-import { getCatalogOrderConfig, catalogOfferEnvKey } from './catalog-order-config';
+import { getCatalogOrderConfig, resolveCatalogOfferId } from './catalog-order-config';
+import { getEditorialPrice } from '../data/offer-pricing';
 import { getSuppliedOfferId } from './catalog-offer-ids';
 import { createOrderHandler, type ProductOrderConfig } from '../lib/order/handler';
 
@@ -32,9 +33,15 @@ const handler = createOrderHandler({
     // Existing RS editorial product pages use the same new catalog account.
     // Do not use the legacy key or placeholder ID for Nautubone / Parazol / BoneControl.
     const suppliedRsId = d.countryCode === 'RS' ? getSuppliedOfferId('RS', d.slug) : undefined;
-    const catalogKey = suppliedRsId ? catalogOfferEnvKey('RS', d.slug) : undefined;
-    const configuredId = catalogKey ? (getSecret(catalogKey) || suppliedRsId || '').trim() : d.offerId;
-    const isCatalog = !!catalogKey;
+    // HP ponuda (npr. Parazol RS) ima prednost nad regular ponudom, isto kao u katalogu.
+    const resolved = suppliedRsId
+      ? resolveCatalogOfferId('RS', d.slug, suppliedRsId, (key) => getSecret(key) ?? undefined)
+      : undefined;
+    const catalogKey = resolved?.envKey;
+    const configuredId = resolved ? resolved.offerId : d.offerId;
+    const isCatalog = !!resolved;
+    // Pakovanja i cene iste kao u formi na stranici (HP: jedno pakovanje po HP ceni).
+    const tiers = isCatalog ? getEditorialPrice('RS', d.slug)?.tiers : undefined;
     return {
       slug: d.slug,
       name: d.name,
@@ -46,7 +53,9 @@ const handler = createOrderHandler({
         ? (getSecret('CATALOG_ORDERS_ENABLED') === 'true' && /^\d+$/.test(configuredId) && d.orderEnabled)
         : d.orderEnabled,
       currency: d.currency,
-      packages: d.packages.map((p) => ({ id: p.id, label: p.label, quantity: p.quantity, price: p.price, offerId: isCatalog ? undefined : p.offerId })),
+      packages: tiers
+        ? tiers.map((t) => ({ id: t.id, label: t.label, quantity: t.quantity, price: t.newPrice }))
+        : d.packages.map((p) => ({ id: p.id, label: p.label, quantity: p.quantity, price: p.price, offerId: isCatalog ? undefined : p.offerId })),
     };
   },
 });

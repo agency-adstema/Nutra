@@ -5,7 +5,8 @@ import {
   getSuppliedOfferId,
   suppliedRsOfferCount, suppliedHrOfferCount, suppliedBaOfferCount,
 } from '../src/server/catalog-offer-ids';
-import { catalogOfferEnvKey, getCatalogOrderConfig } from '../src/server/catalog-order-config';
+import { catalogOfferEnvKey, catalogHpOfferEnvKey, getCatalogOrderConfig } from '../src/server/catalog-order-config';
+import { getHpOffer, hpOffers } from '../src/data/hp-offers';
 import productSheets from '../src/data/products.json';
 
 describe('Novi MonadLead nalog: validirani GEO/offer ID-jevi', () => {
@@ -86,7 +87,8 @@ describe('Novi MonadLead nalog: validirani GEO/offer ID-jevi', () => {
       orderEnabled: true,
     });
     expect(getCatalogOrderConfig('BA', 'nautubone', env)).toMatchObject({ offerId: '17', orderEnabled: true });
-    expect(getCatalogOrderConfig('RS', 'testoy', env)).toMatchObject({ offerId: '59', orderEnabled: true });
+    expect(getCatalogOrderConfig('RS', 'testoy', env)).toMatchObject({ offerId: '658', orderEnabled: true });
+    expect(getCatalogOrderConfig('RS', 'dia-drops', env)).toMatchObject({ offerId: '135', orderEnabled: true });
     expect(getCatalogOrderConfig('BA', 'nepostoji', env)).toBeUndefined();
     for (const geo of ['RS', 'BA', 'HR'] as const) {
       expect(getCatalogOrderConfig(geo, 'hp-beauty-derm', env)).toBeUndefined();
@@ -101,18 +103,47 @@ describe('Novi MonadLead nalog: validirani GEO/offer ID-jevi', () => {
     expect(getCatalogOrderConfig('HR', 'cy-relief', env)?.orderEnabled).toBe(false);
   });
 
-  it('sve javne stranice koriste isključivo products.json offer_id, nikada hp_offer_id', () => {
+  it('HP ponuda ide na HP offer ID i HP cenu, ostale na regular iz products.json', () => {
     const env = () => undefined;
     for (const offer of offers) {
       const source = productSheets.find(p => p.country === offer.geo && p.slug === offer.slug)!;
       const config = getCatalogOrderConfig(offer.geo, offer.slug, env);
-      expect(config?.offerId).toBe(String(source.offer_id));
-      // API prima ista pakovanja koja sajt prikazuje; prvo je uvek 1 pakovanje po ceni iz products.json
-      expect(config?.packages[0]).toMatchObject({ id: '1-komad', quantity: 1, price: source.pricing!.packages[0].price });
+      const hp = getHpOffer(offer.geo, offer.slug);
+      expect(config?.offerId).toBe(hp ? hp.offerId : String(source.offer_id));
+      // API prima ista pakovanja koja sajt prikazuje; prvo je uvek 1 pakovanje
+      expect(config?.packages[0]).toMatchObject({ id: '1-komad', quantity: 1, price: hp ? hp.price : source.pricing!.packages[0].price });
+      if (hp) expect(config?.packages).toHaveLength(1);
       expect(config?.packages.map(p => p.id)).toEqual(getCatalogPrice(offer.geo, offer.slug)!.tiers.map(t => t.id));
       expect(config?.apiKeyEnv).toBe('MONADLEAD_API_KEY_CATALOG');
       expect(source).not.toHaveProperty('hp_offer_id');
     }
+  });
+
+  it('HP lista: 42 ponude (RS 15, BA 16, HR 11), sve postoje u katalogu te zemlje', () => {
+    expect(hpOffers).toHaveLength(42);
+    expect(hpOffers.filter(h => h.geo === 'RS')).toHaveLength(15);
+    expect(hpOffers.filter(h => h.geo === 'BA')).toHaveLength(16);
+    expect(hpOffers.filter(h => h.geo === 'HR')).toHaveLength(11);
+    for (const h of hpOffers) {
+      expect(getOffer(h.geo, h.slug), `${h.geo}/${h.slug}`).toBeDefined();
+      expect(h.offerName.startsWith('HP ')).toBe(true);
+      expect(h.price).toBe(({ RS: 2000, BA: 30, HR: 20 } as const)[h.geo]);
+    }
+    expect(getHpOffer('RS', 'parazol')?.offerId).toBe('617');
+    expect(getHpOffer('BA', 'apolloss')?.offerId).toBe('731');
+    expect(getHpOffer('BA', 'quick-fit-syrup')?.offerId).toBe('619');
+    expect(getHpOffer('BA', 'quick-fit')).toBeUndefined();
+    expect(getHpOffer('HR', 'o-caps')?.offerId).toBe('579');
+    expect(getHpOffer('RS', 'nautubone')).toBeUndefined();
+  });
+
+  it('stari regular override sa servera ne vraća HP proizvod na regular; HP ima svoj ključ', () => {
+    const regularKey = catalogOfferEnvKey('RS', 'parazol');
+    const hpKey = catalogHpOfferEnvKey('RS', 'parazol');
+    expect(hpKey).toBe('CATALOG_HP_OFFER_ID_RS_PARAZOL');
+    expect(getCatalogOrderConfig('RS', 'parazol', (k) => k === regularKey ? '54' : undefined)?.offerId).toBe('617');
+    expect(getCatalogOrderConfig('RS', 'parazol', (k) => k === hpKey ? '7777' : undefined)?.offerId).toBe('7777');
+    expect(getCatalogOrderConfig('RS', 'parazol', () => undefined)?.offerEnvKey).toBe(hpKey);
   });
 
   it('niti jedan key ne sme da pomeša zemlju i proizvod', () => {

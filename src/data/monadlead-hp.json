@@ -1,0 +1,338 @@
+[
+  {
+    "geo": "RS",
+    "slug": "hydromax",
+    "offer_id": 684,
+    "offer_name": "HP HydroMax - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "cellulflex",
+    "offer_id": 680,
+    "offer_name": "HP Cellulflex - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "nefro-aktiv",
+    "offer_id": 673,
+    "offer_name": "HP Nefro Aktiv - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "testoy",
+    "offer_id": 658,
+    "offer_name": "HP TestoY - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "beauty-derm",
+    "offer_id": 645,
+    "offer_name": "HP Beauty Derm - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "altea",
+    "offer_id": 643,
+    "offer_name": "HP Altea - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "quick-fit",
+    "offer_id": 627,
+    "offer_name": "HP Quick Fit - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "u-caps",
+    "offer_id": 624,
+    "offer_name": "HP U Caps - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "parazol",
+    "offer_id": 617,
+    "offer_name": "HP Parazol - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "hemomax",
+    "offer_id": 613,
+    "offer_name": "HP Hemomax - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "goslim",
+    "offer_id": 588,
+    "offer_name": "HP GoSlim - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "varcosin",
+    "offer_id": 587,
+    "offer_name": "HP Varcosin - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "prostamid",
+    "offer_id": 586,
+    "offer_name": "HP Prostamid - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "diatea",
+    "offer_id": 585,
+    "offer_name": "HP Diatea - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "mikoherb",
+    "offer_id": 584,
+    "offer_name": "HP Mikoherb - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "BA",
+    "slug": "apolloss",
+    "offer_id": 731,
+    "offer_name": "HP Apollos - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "lossless",
+    "offer_id": 728,
+    "offer_name": "HP Lossless - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "para-caps",
+    "offer_id": 724,
+    "offer_name": "HP Para Caps - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "pro-caps",
+    "offer_id": 705,
+    "offer_name": "HP Pro Caps - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "hydromax",
+    "offer_id": 683,
+    "offer_name": "HP HydroMax - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "cellulflex",
+    "offer_id": 679,
+    "offer_name": "HP Cellulflex - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "nefro-aktiv",
+    "offer_id": 672,
+    "offer_name": "HP Nefro Aktiv - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "varcolex",
+    "offer_id": 660,
+    "offer_name": "HP Varcolex - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "matcha-powder",
+    "offer_id": 648,
+    "offer_name": "HP Matcha Powder - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "altea",
+    "offer_id": 642,
+    "offer_name": "HP Altea - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "quick-fit-syrup",
+    "offer_id": 619,
+    "offer_name": "HP Quick Fit Syrup - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "hemomax",
+    "offer_id": 612,
+    "offer_name": "HP Hemomax - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "goslim",
+    "offer_id": 594,
+    "offer_name": "HP GoSlim - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "varcosin",
+    "offer_id": 593,
+    "offer_name": "HP Varcosin - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "prostamid",
+    "offer_id": 592,
+    "offer_name": "HP Prostamid - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "diatea",
+    "offer_id": 591,
+    "offer_name": "HP Diatea - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "HR",
+    "slug": "quick-fit",
+    "offer_id": 714,
+    "offer_name": "HP Quick Fit - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "altea",
+    "offer_id": 701,
+    "offer_name": "HP Altea - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "beauty-derm",
+    "offer_id": 676,
+    "offer_name": "HP Beauty Derm - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "hemoroclear",
+    "offer_id": 652,
+    "offer_name": "HP Hemoroclear - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "u-caps",
+    "offer_id": 625,
+    "offer_name": "HP U Caps - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "goslim",
+    "offer_id": 583,
+    "offer_name": "HP GoSlim - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "varcosin",
+    "offer_id": 582,
+    "offer_name": "HP Varcosin - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "prostamid",
+    "offer_id": 581,
+    "offer_name": "HP Prostamid - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "diatea",
+    "offer_id": 580,
+    "offer_name": "HP Diatea - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "o-caps",
+    "offer_id": 579,
+    "offer_name": "HP O Caps - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "mikoherb",
+    "offer_id": 578,
+    "offer_name": "HP Mikoherb - HR",
+    "price": 20,
+    "currency": "EUR"
+  }
+]
