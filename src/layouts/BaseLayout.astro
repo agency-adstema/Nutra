@@ -19,6 +19,8 @@ interface Props {
   description: string;
   /** Putanja stranice, npr. "/zglobovi-i-bolovi/nautubone/" */
   path: string;
+  /** Kanonska putanja kada druga stranica predstavlja isti proizvod. */
+  canonicalPath?: string;
   ogImage?: ImageMetadata;
   ogImageAlt?: string;
   ogType?: 'website' | 'article' | 'product';
@@ -35,6 +37,7 @@ const {
   title,
   description,
   path,
+  canonicalPath = path,
   ogImage,
   ogImageAlt,
   ogType = 'website',
@@ -46,7 +49,7 @@ const {
 } = Astro.props;
 
 const siteUrl = (Astro.site?.toString() ?? 'https://zdravica.rs/').replace(/\/$/, '');
-const canonical = new URL(path, `${siteUrl}/`).toString();
+const canonical = new URL(canonicalPath, `${siteUrl}/`).toString();
 const isProduction = PUBLIC_SITE_ENV === 'production';
 const robots = !isProduction || noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large, max-snippet:-1';
 

@@ -19,6 +19,8 @@ import { getMarket } from '../../config/countries';
 import { site } from '../../config/site';
 import { getExternalReview } from '../../data/external-reviews';
 import { getLcDetails, lcCheckedAt, lcSourceName } from '../../data/limitedcharm-details';
+import { catalogOfferForEditorialPath } from '../../data/offer-indexing';
+import { offerUrl } from '../../data/offers';
 
 export async function getStaticPaths() {
   const products = await getProducts();
@@ -38,6 +40,7 @@ const related = await getProductsByIds(d.related);
 const videos = visibleVideos(product);
 const pv = priceView(d.priceStatus, d.packages);
 const path = productUrl(product);
+const catalogOffer = catalogOfferForEditorialPath(path);
 const siteUrl = (Astro.site?.toString() ?? '').replace(/\/$/, '');
 const lc = getLcDetails(d.countryCode, d.slug);
 const ext = d.countryCode === 'RS' || d.countryCode === 'BA' || d.countryCode === 'HR' ? getExternalReview(d.countryCode, d.slug) : undefined;
@@ -135,6 +138,12 @@ const productInfo = {
 
     <div class="space-y-14 pt-6 lg:space-y-20 lg:pt-10">
       <ProductOverview product={product} market={market} />
+
+      {catalogOffer && (
+        <p class="container-site">
+          <a class="font-semibold text-brand underline" href={`${offerUrl(catalogOffer)}#cena`}>Pogledajte aktuelnu ponudu, cene i pakovanja za Srbiju</a>
+        </p>
+      )}
 
       <ProductComposition data={composition} />
 
