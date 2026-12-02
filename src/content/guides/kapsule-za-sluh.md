@@ -124,4 +124,4 @@ Prema smernicama [NICE](https://www.nice.org.uk/guidance/NG98/chapter/recommenda
 - **Sluh na jednom uhu je oslabio, a na istoj strani lica imate promenjen osećaj ili opuštenost lica.** Potreban je pregled odmah.
 - **Sluh slabi brzo, tokom nekoliko nedelja.** Pregled je potreban u roku od dve nedelje.
 
-Javite se lekaru i ako sluh postepeno slabi, ako vas zujanje u ušima ometa u svakodnevnom životu ili ako imate bol i curenje iz uha.
+Javite se lekaru i ako sluh postepeno slabi, ako vas zujanje u ušima ometa u svakodnevnom životu ili ako imate bol i curenje iz uha. Koji su mogući uzroci zujanja i kada je ono razlog za hitan pregled, pročitajte u vodiču [zujanje u ušima: uzrok i kada lekaru](/vodici/zujanje-u-usima-uzrok/).

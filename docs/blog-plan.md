@@ -25,9 +25,9 @@ Linkovi: `md:` = naša stranica proizvoda (`/zglobovi-i-bolovi/nautubone/`, `/zg
 | 13 | 28.11. | uvećana prostata simptomi | Uvećana prostata: simptomi i pregledi | prostata-i-musko-zdravlje | prostamid | objavljeno | uvecana-prostata-simptomi |
 | 14 | 28.11. | šećer u krvi normalne vrednosti | Šećer u krvi: normalne vrednosti natašte i posle jela | secer-u-krvi | dia-caps | objavljeno | secer-u-krvi-normalne-vrednosti |
 | 15 | 28.11. | proširene vene na nogama lečenje | Proširene vene na nogama: lečenje i prevencija | vene-i-cirkulacija | varcolex | objavljeno | prosirene-vene-na-nogama-lecenje |
-| 16 | 29.11. | nadimanje stomaka i gasovi | Nadimanje stomaka i gasovi: uzroci i šta pomaže | — | goslim, md:parazol | planirano | |
-| 17 | 29.11. | zujanje u ušima uzrok | Zujanje u ušima: uzroci i kada lekaru | — | u-caps | planirano | |
-| 18 | 29.11. | akne kod odraslih | Akne kod odraslih: uzroci i nega kože | koza-kosa-i-nokti | acnosin | planirano | |
+| 16 | 29.11. | nadimanje stomaka i gasovi | Nadimanje stomaka i gasovi: uzroci i šta pomaže | — | goslim, md:parazol | objavljeno | nadimanje-stomaka-i-gasovi |
+| 17 | 29.11. | zujanje u ušima uzrok | Zujanje u ušima: uzroci i kada lekaru | — | u-caps | objavljeno | zujanje-u-usima-uzrok |
+| 18 | 29.11. | akne kod odraslih | Akne kod odraslih: uzroci i nega kože | koza-kosa-i-nokti | acnosin | objavljeno | akne-kod-odraslih |
 | 19 | 30.11. | čaj od pelina za parazite | Pelin za parazite: upotreba i upozorenja | paraziti-i-detoks | md:parazol, para-clean | planirano | |
 | 20 | 30.11. | artroza kolena vežbe | Artroza kolena: vežbe i šta stvarno pomaže | zglobovi-i-bolovi | md:nautubone, md:bonecontrol | planirano | |
 | 21 | 30.11. | kako sniziti pritisak prirodnim putem | Kako sniziti pritisak prirodnim putem: šta kažu dokazi | srce-i-pritisak | hypertea, hyper-caps | planirano | |

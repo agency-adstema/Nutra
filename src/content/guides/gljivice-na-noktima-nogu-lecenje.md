@@ -141,7 +141,7 @@ U katalogu se nalaze dva biljna preparata za spoljnu upotrebu:
 - [Mikoherb](/ponude/rs/mikoherb/) je gel od 100 ml sa uljima origana, nane, lavande, komorača i čajevca i ekstraktom kamilice. Deklaracija ne navodi koliko ima ulja čajevca. Sadrži i parabene kao konzervanse, što je važno ako ste na njih alergični. Kao što smo naveli, za ulje čajevca kod noktiju dokazi nisu dovoljni.
 - [Mikotea](/ponude/rs/mikotea/) je biljna mešavina za kupku od 50 g: koren sladića i list oraha po 30%, cvet lavande i cvet rosopasa po 20%. Namenjena je samo spoljnoj upotrebi i ne pije se, posebno zbog rosopasa. Za ove biljke u kupki za nokte nismo našli potvrdu u izvorima.
 
-Nijedan od ovih preparata ne zamenjuje lek koji propiše lekar. Ostale proizvode nađite u kategoriji [koža, kosa i nokti](/koza-kosa-i-nokti/). Pre upotrebe uradite probu na malom delu kože.
+Nijedan od ovih preparata ne zamenjuje lek koji propiše lekar. Ostale proizvode nađite u kategoriji [koža, kosa i nokti](/koza-kosa-i-nokti/). Pre upotrebe uradite probu na malom delu kože. Kako se ulje čajevca i druge kreme ocenjuju kod problema sa kožom lica, pročitajte u vodiču [akne kod odraslih](/vodici/akne-kod-odraslih/).
 
 ## Kome biljni preparati za nokte nisu namenjeni
 
