@@ -60,7 +60,8 @@ function initForm(form: HTMLFormElement) {
   const priceTotal = form.querySelector<HTMLElement>('[data-order-total]');
   const formatSelectedPrice = (amount: number) => {
     const isRS = cfg.currency === 'RSD';
-    const locale = isRS ? 'sr-RS' : cfg.currency === 'BAM' ? 'bs-BA' : 'hr-HR';
+    // Neki pregledači nemaju podatke za bs-BA (ispadne „30.00“); hr-HR ima iste znakove (30,00).
+    const locale = isRS ? 'sr-RS' : 'hr-HR';
     const text = new Intl.NumberFormat(locale, {
       minimumFractionDigits: isRS ? 0 : 2,
       maximumFractionDigits: isRS ? 0 : 2,
