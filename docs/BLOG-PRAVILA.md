@@ -36,10 +36,11 @@ Tanak ili prepisan tekst šteti celom sajtu, ne samo tom postu.
 
 - **3–6 internih linkova** u telu, sa opisnim anchor tekstom (ne „kliknite ovde“):
   - stranica kategorije: `/<kategorija>/` (npr. `/paraziti-i-detoks/`)
-  - naše stranice proizvoda: `/paraziti-i-detoks/parazol/`, `/zglobovi-i-bolovi/nautubone/`, `/zglobovi-i-bolovi/bonecontrol/`
+  - naše stranice proizvoda (stranice brendova): spisak sa adresama je u [`docs/brend-plan.md`](./brend-plan.md), tabela „Objavljeno“
   - stranice ponuda iz kataloga: `/ponude/rs/<slug>/` (spisak slugova: `src/data/products.json`, `country: RS`)
   - drugi vodiči: `/vodici/<slug>/` (samo oni koji već postoje)
-- `relatedProducts` u frontmatteru prima samo proizvode iz `src/content/products/` (nautubone, bonecontrol, parazol). Ostale proizvode linkuj u tekstu.
+- `relatedProducts` u frontmatteru prima samo proizvode iz `src/content/products/` (ime fajla bez `.md`, npr. `bonecontrol`, `testoy`, `u-caps`). Ostale proizvode linkuj u tekstu.
+- Kada se objavi nova stranica brenda, vodiči iz iste teme treba da linkuju na nju umesto na `/ponude/rs/<slug>/` (zamena linka u postojećim vodičima je dozvoljena).
 - Kada se objavi novi post iz istog klastera, dodaj link na njega iz 1 starijeg posta (link nazad).
 
 ## Izvori
@@ -76,6 +77,47 @@ Svaki vodič ima jednu sliku u `.webp` formatu sa alt tekstom. Ista slika je nas
 - **U tekstu:** odmah posle reda sa napomenom („Tekst je informativnog karaktera…“) prazan red, pa `![<isti alt>](./images/<slug>.webp)`.
 - `npm test` (`tests/guide-images.test.ts`) proverava da slika postoji, da je `.webp`, da je manja od 400 KB i da alt ima bar 20 znakova.
 
+## Stranice brendova (1 dnevno)
+
+Stranica brenda je naša stranica proizvoda: `src/content/products/<slug>.md` → `/<kategorija>/<slug>/`. Cilj je da rangira za naziv proizvoda („<brend> iskustva“, „<brend> cena“, „<brend> gde kupiti“). Red brendova je u [`docs/brend-plan.md`](./brend-plan.md); uzmi prvi red sa statusom `planirano`.
+
+**Pre pisanja**
+- `slug` = slug iz kataloga (`src/data/products.json`, `country: RS`). Ne izmišljaj novi.
+- Kategorija iz kolone „Kategorija“ u planu. Ako je nema na sajtu, preskoči brend (ostavi ga u planu) i uzmi sledeći.
+- Kanibalizacija: `grep -ril "<brend>" src/content/products` (ne sme da postoji druga stranica istog proizvoda).
+
+**Podaci, samo iz proverenih izvora**
+- Sastav, doze i upotreba: otvori `https://limitedcharm.com/rs/proizvod/<slug>` (WebFetch) i `src/data/limitedcharm-details.json` → `items["RS/<slug>"]`. Ako se podaci razlikuju ili su nejasni, napiši samo ono u šta si siguran i dodaj „Uputstvo na pakovanju ima prednost“.
+- Šta kažu dokazi za glavni sastojak: EMA (HMPC), Cochrane, NCCIH, NHS. Najmanje 3 izvora u `sources`, poslednji je LC deklaracija.
+- Ocene i komentari dolaze sami iz LC podataka sa oznakom izvora. Ne piši svoje „iskustva kupaca“.
+
+**Fajl**
+- Kopiraj strukturu `src/content/products/testoy.md` (ili `goslim.md` za čaj, `u-caps.md` za kapsule sa upozorenjima).
+- Obavezno: `h1` = „<Brend> <oblik>“ (npr. „Prostamid čaj“), `featured: false`, `offerId: "UNETI_OFFER_ID"`, `countryCode: RS`, `orderEnabled: true`, `faqSchema: false`, paketi 1/2/3 kao u `testoy.md`, `priceStatus: unknown`.
+- `seo.title`: „<Brend> <oblik> – iskustva, cena, sastav i gde kupiti“. `seo.description`: 120–160 znakova.
+- `comparison`: proizvod, isti sastojak iz apoteke, lekar ili lek. Bez ocenjivanja konkurenata.
+- Telo: 4 kratka H3 odeljka (Šta je, Šta kažu nezavisni izvori, Šta realno možete da očekujete, Na šta obratiti pažnju), sa 2–3 linka na vodiče iz iste teme i na stranicu kategorije.
+- Sva pravila iz odeljka „Pravila sadržaja“ važe i ovde: bez „leči“, uz pritisak, šećer i prostatu „ne prekidajte terapiju bez lekara“.
+
+**Slika:** fotografija pakovanja iz kataloga (ne botanička ilustracija):
+```bash
+git fetch --depth=1 origin +refs/heads/gh-pages:refs/remotes/origin/gh-pages
+mkdir -p src/assets/products/<slug>
+git show origin/gh-pages:catalog-products/rs-<slug>.webp > src/assets/products/<slug>/hero.webp
+```
+U frontmatteru: `heroImage: ../../assets/products/<slug>/hero.webp`, `heroImageAlt`: šta se vidi na pakovanju (boja, oblik, natpis).
+
+**Povezivanje sa katalogom (obavezno, inače porudžbina ide pogrešnim putem)**
+1. `src/data/offer-indexing.ts` → `editorialProductPaths`: dodaj `'<slug>': '/<kategorija>/<slug>/',`.
+2. `tests/offer-indexing.test.ts`: dodaj isti par u listu na vrhu testa.
+3. Ako oblik nije u `src/data/offer-forms.json`, a siguran si u njega, dodaj `"<slug>": "<oblik>"`.
+
+Posle toga katalog stranica `/ponude/rs/<slug>/` dobija canonical na stranicu brenda, a forma za porudžbinu šalje slug `rs-<slug>` (ide istim putem kao katalog, bez reinstalacije API servera).
+
+**Provera:** isto kao za vodiče (`npm test`, `npm run build`, `npm run test:seo`), plus u `dist/client/<kategorija>/<slug>/index.html` postoje: tačan `<title>`, canonical na samu sebe, cena u RSD i `rs-<slug>` u formi; u `dist/client/ponude/rs/<slug>/index.html` canonical pokazuje na stranicu brenda.
+
+**Plan:** u `docs/brend-plan.md` premesti red iz „Red“ u „Objavljeno“ sa datumom.
+
 ## Frontmatter (šablon)
 
 ```yaml
@@ -91,7 +133,7 @@ author: { name: Redakcija sajta Moja Zdravica }
 publishedAt: 2026-11-24
 updatedAt: 2026-11-24
 readingMinutes: 6                  # broj reči / 200, zaokruženo
-relatedProducts: [parazol]         # samo nautubone, bonecontrol, parazol
+relatedProducts: [parazol]         # samo fajlovi iz src/content/products/
 sources:
   - title: "Naslov izvora"
     url: https://...
@@ -126,5 +168,5 @@ npm run test:seo
 ## Objava
 
 1. U `docs/blog-plan.md` promeni status objavljenih tema iz `planirano` u `objavljeno` i upiši slug.
-2. Commit poruka: `Blog: 3 nova vodiča (YYYY-MM-DD) – <ključna reč 1>, <2>, <3>`.
+2. Commit poruka: `Dnevno (YYYY-MM-DD): brend <Brend> + vodiči <ključna reč 1>, <2>`.
 3. Push na `main`. GitHub Actions automatski pravi staging build.

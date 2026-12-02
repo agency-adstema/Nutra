@@ -120,7 +120,7 @@ EMA upozorava da dugotrajno uzimanje laksativa poput sene treba izbegavati, jer 
 
 Kada birate čaj ili mešavinu, prvo pročitajte sastav. Biljke iz tabele iznad imaju EMA ocenu za nadimanje, a sena i krušina za povremeni zatvor.
 
-- **[GoSlim](/ponude/rs/goslim/)** je čajna mešavina sa plodom komorača, plodom kima, plodom kleke, cvetom kamilice, listom sene i korom krušine. Komorač, kim i kamilica se tradicionalno koriste kod nadimanja, ali zbog sene i krušine za ovu mešavinu važe ista ograničenja kao za laksative: samo kratkotrajno, ne za svakodnevno pijenje.
+- **[GoSlim](/mrsavljenje-i-metabolizam/goslim/)** je čajna mešavina sa plodom komorača, plodom kima, plodom kleke, cvetom kamilice, listom sene i korom krušine. Komorač, kim i kamilica se tradicionalno koriste kod nadimanja, ali zbog sene i krušine za ovu mešavinu važe ista ograničenja kao za laksative: samo kratkotrajno, ne za svakodnevno pijenje.
 - **[Parazol](/paraziti-i-detoks/parazol/)** je čajna mešavina sa listom masline, vranilovom travom (origanom), plodom anisa, timijanom i listom nane. Od ovih sastojaka anis ima EMA ocenu za nadimanje i gasove. Mešavina ne sadrži laksative.
 
 Pri poređenju gledajte da li čaj sadrži laksative, koliko dugo smete da ga pijete i kome nije namenjen. Ako mislite da su tegobe povezane sa parazitima, pročitajte vodič o tome [kako izgledaju simptomi crevnih parazita](/vodici/crevni-paraziti-kod-ljudi-simptomi/) i kako se potvrđuju analizom. Više o biljnim mešavinama sa pelinom, nanom i anisom piše u vodiču [čaj za parazite](/vodici/caj-za-parazite/), a sve proizvode iz te grupe naći ćete u kategoriji [paraziti i detoks](/paraziti-i-detoks/).

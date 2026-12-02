@@ -113,7 +113,7 @@ Kada je reč o mršavljenju, čaj može da bude samo prijatan napitak. Plan za p
 
 U katalogu se nalaze dve vrste biljnih mešavina koje se prodaju za mršavljenje:
 
-- [Go Slim](/ponude/rs/goslim/) i [Easy Slim](/ponude/rs/easy-slim/) imaju isti sastav prema deklaraciji: plod komorača, plod kima, plod kleke, cvet kamilice, list sene i koru krušine. Zbog sene i krušine to su mešavine za creva. Važe ista ograničenja kao za ove dve biljke: kratkotrajno, najduže nedelju dana, ne pre 12. godine, ne u trudnoći i dojenju.
+- [Go Slim](/mrsavljenje-i-metabolizam/goslim/) i [Easy Slim](/ponude/rs/easy-slim/) imaju isti sastav prema deklaraciji: plod komorača, plod kima, plod kleke, cvet kamilice, list sene i koru krušine. Zbog sene i krušine to su mešavine za creva. Važe ista ograničenja kao za ove dve biljke: kratkotrajno, najduže nedelju dana, ne pre 12. godine, ne u trudnoći i dojenju.
 - [Keto Tea](/ponude/rs/keto-tea/) i [Apolloss](/ponude/rs/apolloss/) takođe imaju međusobno isti sastav: list zelenog čaja, matičnjaka, koprive, nane i masline. Ne sadrže laksativne biljke, ali sadrže kofein iz zelenog čaja. Prema Cochrane pregledu, od zelenog čaja ne treba očekivati gubitak težine koji ima klinički značaj.
 
 Ostale proizvode, uključujući kapsule sa ekstraktom zelenog čaja, nađite u kategoriji [mršavljenje i metabolizam](/mrsavljenje-i-metabolizam/). Pre kupovine uporedite tačan sastav, upozorenja i proizvođača na deklaraciji.

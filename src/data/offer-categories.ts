@@ -9,6 +9,7 @@ const verticalsByCategory: Record<string, string[]> = {
   'zglobovi-i-bolovi': ['Joints', 'Muscle'],
   'paraziti-i-detoks': ['Parasites'],
   'vid-i-oci': ['Vision'],
+  'sluh-i-usi': ['Hearing'],
   'koza-kosa-i-nokti': ['Fungus', 'Hair', 'Beauty', 'Health & Beauty'],
   'mrsavljenje-i-metabolizam': ['Weight Loss'],
   'prostata-i-musko-zdravlje': ['Prostatitis', 'Potency', 'Male Enlargement'],

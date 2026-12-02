@@ -2,6 +2,7 @@
 title: "Zujanje u ušima: uzrok, prateći simptomi i kada lekaru"
 slug: zujanje-u-usima-uzrok
 market: RS
+category: sluh-i-usi
 description: "Koji su mogući uzroci zujanja u ušima, kada je zujanje uz vrtoglavicu ili gubitak sluha hitno, šta preporučuju smernice NICE i šta kažu dokazi o ginku."
 heroImage: ./images/zujanje-u-usima-uzrok.webp  # izvor: public/images/sastav/rs-u-caps.webp
 heroImageAlt: "Botanička ilustracija grane ginka sa lepezastim zelenim i žutim listovima, semenkama i usitnjenim suvim lišćem"
@@ -116,7 +117,7 @@ MedlinePlus navodi nekoliko mera koje mogu da olakšaju život sa zujanjem:
 
 Neke kapsule koje se prodaju za sluh i zujanje sadrže ekstrakt lista ginka. [EMA](https://www.ema.europa.eu/en/medicines/herbal/ginkgo-folium) ginko ocenjuje za dve druge namene: za blago slabljenje mentalnih sposobnosti povezano sa starenjem i kvalitet života kod blage demencije, i tradicionalno za osećaj teških nogu i hladnih šaka i stopala. Sluh i zujanje u ušima se u toj oceni ne pominju.
 
-U katalogu se nalazi [U Caps](/ponude/rs/u-caps/). Prema deklaraciji sadrži suvi ekstrakt lista ginka standardizovan na 24% flavonoida i 6% laktona, uz vitamin C, vitamin E, cink, pantotensku kiselinu, vitamin D3 i vitamin B6. Šta studije kažu o ginku i cinku kod zujanja, detaljno smo opisali u vodiču [kapsule za sluh](/vodici/kapsule-za-sluh/).
+U katalogu se nalazi [U Caps](/sluh-i-usi/u-caps/). Prema deklaraciji sadrži suvi ekstrakt lista ginka standardizovan na 24% flavonoida i 6% laktona, uz vitamin C, vitamin E, cink, pantotensku kiselinu, vitamin D3 i vitamin B6. Šta studije kažu o ginku i cinku kod zujanja, detaljno smo opisali u vodiču [kapsule za sluh](/vodici/kapsule-za-sluh/).
 
 Ako razmišljate o ovakvim kapsulama, uporedite:
 

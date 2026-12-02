@@ -29,7 +29,7 @@ Kapsule, čajevi i prašci za mršavljenje obično kombinuju nekoliko sastojaka:
 4. **Biljni laksativi**: list sene i kora krušine.
 5. **Biljke za varenje**: komorač, kim, nana, kamilica.
 
-U katalogu, na primer, [Quick Fit](/ponude/rs/quick-fit/) sadrži L-karnitin (200 mg), cink i vitamin E. [Keto Tea](/ponude/rs/keto-tea/) i [Apolloss](/ponude/rs/apolloss/) imaju list zelenog čaja, matičnjaka, koprive, nane i masline. [Go Slim](/ponude/rs/goslim/) i [Easy Slim](/ponude/rs/easy-slim/) prema deklaraciji sadrže i list sene i koru krušine, dakle laksative.
+U katalogu, na primer, [Quick Fit](/ponude/rs/quick-fit/) sadrži L-karnitin (200 mg), cink i vitamin E. [Keto Tea](/ponude/rs/keto-tea/) i [Apolloss](/ponude/rs/apolloss/) imaju list zelenog čaja, matičnjaka, koprive, nane i masline. [Go Slim](/mrsavljenje-i-metabolizam/goslim/) i [Easy Slim](/ponude/rs/easy-slim/) prema deklaraciji sadrže i list sene i koru krušine, dakle laksative.
 
 > Sadržaj je informativan i ne zamenjuje savet lekara ili farmaceuta.
 

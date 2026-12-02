@@ -2,6 +2,7 @@
 title: "Kapsule za sluh: šta sadrže i da li pomažu"
 slug: kapsule-za-sluh
 market: RS
+category: sluh-i-usi
 description: "Šta je u kapsulama za sluh i šta kažu dokazi o ginku, cinku i vitaminima, šta stvarno pomaže kod slabljenja sluha i kada je gubitak sluha razlog za hitan pregled."
 heroImage: ./images/kapsule-za-sluh.webp  # izvor: public/images/sastav/rs-u-caps.webp
 heroImageAlt: "Botanička ilustracija grančice ginka sa zelenim i žutim lepezastim listovima, semenkama i suvim listićima"
@@ -96,7 +97,7 @@ Kada je oštećenje trajno, SZO kao proverene mere navodi slušne aparate, kohle
 
 ## U Caps kapsule za sluh: sastav i kako ih uporediti
 
-U katalogu se nalazi [U Caps](/ponude/rs/u-caps/). Prema deklaraciji, sadrži suvi ekstrakt lista ginka standardizovan na 24% flavonoida i 6% laktona, u količini od 40 do 80 mg, uz vitamin C, vitamin E, cink, pantotensku kiselinu, vitamin D3 i vitamin B6.
+U katalogu se nalazi [U Caps](/sluh-i-usi/u-caps/). Prema deklaraciji, sadrži suvi ekstrakt lista ginka standardizovan na 24% flavonoida i 6% laktona, u količini od 40 do 80 mg, uz vitamin C, vitamin E, cink, pantotensku kiselinu, vitamin D3 i vitamin B6.
 
 Kako da uporedite ovakve kapsule:
 

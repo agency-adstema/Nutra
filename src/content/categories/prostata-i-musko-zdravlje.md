@@ -43,7 +43,7 @@ Realno očekivanje je zato skromno: preparat može da bude podrška kod blagih t
 
 ## Preparati za potenciju: ženšen, cink i skriveni lekovi
 
-Preparati za potenciju najčešće sadrže koren ženšena, cink i vitamin D. Takvi su u katalogu [Testoy](/ponude/rs/testoy/) (ekstrakt ženšena 500 mg, cink i vitamin D3) i [Power Pulse XXL](/ponude/rs/power-pulse-xxl/) (ženšen, šafran, koren špargle, cink i vitamin D).
+Preparati za potenciju najčešće sadrže koren ženšena, cink i vitamin D. Takvi su u katalogu [Testoy](/prostata-i-musko-zdravlje/testoy/) (ekstrakt ženšena 500 mg, cink i vitamin D3) i [Power Pulse XXL](/ponude/rs/power-pulse-xxl/) (ženšen, šafran, koren špargle, cink i vitamin D).
 
 Prema američkom [NCCIH](https://www.nccih.nih.gov/health/asian-ginseng), neka istraživanja pokazuju da azijski ženšen može da poboljša seksualnu funkciju kod muškaraca sa erektilnom disfunkcijom, ali je istraživanja još malo. Prema njujorškom centru za rak MSK, ženšen može da poveća rizik od krvarenja uz lekove za razređivanje krvi i previše da spusti šećer uz insulin.
 

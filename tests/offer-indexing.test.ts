@@ -7,6 +7,9 @@ describe('Indeksiranje kataloga', () => {
     ['nautubone', '/zglobovi-i-bolovi/nautubone/'],
     ['bone-control', '/zglobovi-i-bolovi/bonecontrol/'],
     ['parazol', '/paraziti-i-detoks/parazol/'],
+    ['testoy', '/prostata-i-musko-zdravlje/testoy/'],
+    ['goslim', '/mrsavljenje-i-metabolizam/goslim/'],
+    ['u-caps', '/sluh-i-usi/u-caps/'],
   ])('zadržava ponudu %s, ali u sitemap šalje samo uredničku stranicu', (slug, path) => {
     const offer = getOffer('RS', slug)!;
     expect(isOfferIndexable(offer)).toBe(true);
@@ -16,7 +19,7 @@ describe('Indeksiranje kataloga', () => {
   });
 
   it('ostavlja samostalne srpske ponude indeksabilne, bez izmene pravila za BA i HR', () => {
-    const rs = getOffer('RS', 'testoy')!;
+    const rs = getOffer('RS', 'mikoherb')!;
     expect(indexableOffers()).toContain(rs);
     expect(editorialCanonicalForOffer(rs)).toBeUndefined();
     for (const geo of ['BA', 'HR'] as const) {

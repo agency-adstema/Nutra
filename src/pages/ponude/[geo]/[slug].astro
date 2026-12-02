@@ -15,6 +15,7 @@ import ProductComposition from '../../../components/product/ProductComposition.a
 import QuotedReviews from '../../../components/product/QuotedReviews.astro';
 import { getLcDetails, lcCheckedAt, lcSourceName } from '../../../data/limitedcharm-details';
 import { editorialCanonicalForOffer, isOfferIndexable } from '../../../data/offer-indexing';
+import offerForms from '../../../data/offer-forms.json';
 import { PUBLIC_ORDER_ENDPOINT, PUBLIC_CATALOG_ORDER_SUBMISSIONS } from 'astro:env/client';
 
 export function getStaticPaths() {
@@ -46,6 +47,17 @@ const panelHighlights = [
 const lc = getLcDetails(offer.geo, offer.slug);
 const composition = lc?.composition ? { ...lc.composition, sourceName: lcSourceName, checkedAt: lcCheckedAt } : null;
 const quoted = lc?.reviews ? { productName: offer.name, sourceName: lcSourceName, checkedAt: lcCheckedAt, ...lc.reviews } : null;
+// SEO naslov, opis i H1: naziv + oblik proizvoda i fraze koje ljudi traže (iskustva, cena, sastav, gde kupiti)
+const formWord = (offerForms as Record<string, string>)[offer.slug];
+const productHeading = formWord ? `${offer.name} ${formWord}` : offer.name;
+const seoPlace = { RS: 'gde kupiti u Srbiji', BA: 'gdje kupiti u BiH', HR: 'gdje kupiti u Hrvatskoj' }[offer.geo];
+const hasReviews = !!quoted?.items?.length;
+const seoTitle = `${productHeading} – ${hasReviews ? 'iskustva, ' : ''}${offer.geo === 'RS' ? 'cena' : 'cijena'}, sastav i ${seoPlace}`;
+const mainIngredient = lc?.composition?.name ? lc.composition.name.charAt(0).toLowerCase() + lc.composition.name.slice(1) : '';
+const orderPlace = { RS: 'u Srbiji', BA: 'u BiH', HR: 'u Hrvatskoj' }[offer.geo];
+const descParts = (withIngredient: boolean) =>
+  `${productHeading}: sastav${withIngredient && mainIngredient ? ` (${mainIngredient})` : ''}, način upotrebe, ${displayedPrice ? `${offer.geo === 'RS' ? 'cena' : 'cijena'} od ${displayedPrice}, ` : ''}${hasReviews ? 'iskustva kupaca i ' : ''}poručivanje pouzećem ${orderPlace}.`;
+const seoDescription = descParts(true).length <= 160 ? descParts(true) : descParts(false);
 const crumbs = [
   { name: 'Ponude', href: '/ponude/' },
   { name: info.name, href: geoUrl(offer.geo) },
@@ -71,8 +83,8 @@ const productInfo = {
 };
 ---
 
-<BaseLayout title={`${offer.name} – ${info.name} | Cena i poručivanje`}
-  description={`${offer.name} za ${info.name}. Kategorija ${primaryVertical}. Pregled sastava, upotrebe i informacija o poručivanju nakon provere kod prodavca.`}
+<BaseLayout title={seoTitle}
+  description={seoDescription}
   path={path} canonicalPath={editorialPath} noindex={!isOfferIndexable(offer)} breadcrumbs={crumbs} bodyClass="pb-20 lg:pb-0">
   <div data-product-page data-product={JSON.stringify(productInfo)}>
     <!-- Product detail hero — consistent split image + sales panel on all three GEOs -->
@@ -103,6 +115,7 @@ const productInfo = {
             geo={offer.geo}
             slug={offer.slug}
             name={offer.name}
+            headline={productHeading}
             categoryName={primaryVertical}
             description={productDescription}
             form={details?.form}

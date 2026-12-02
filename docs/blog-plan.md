@@ -1,12 +1,14 @@
-# Blog plan — 3 vodiča dnevno (30 dana)
+# Blog plan — vodiči (2 dnevno od 03.12.2026)
 
 Pravila pisanja: [`docs/BLOG-PRAVILA.md`](./BLOG-PRAVILA.md).
 Ključne reči su iz Google autocomplete-a za Srbiju (Ubersuggest, 24.11.2026).
 
-**Kako se koristi:** svakog dana se pišu prve 3 teme sa statusom `planirano` (redom po broju). Posle objave status postaje `objavljeno`, a u kolonu Slug se upisuje slug.
-Kad se plan potroši, dopiši sledećih 30 dana po istom principu: 3 različita klastera dnevno, prvo teme koje vode na proizvode.
+**Kako se koristi:** od 03.12.2026 svakog dana se pišu prve 2 teme sa statusom `planirano` (redom po broju), uz 1 stranicu brenda iz [`docs/brend-plan.md`](./brend-plan.md). Kolona „Dan“ je okvirna (pravljena za 3 dnevno); važi redosled po broju. Posle objave status postaje `objavljeno`, a u kolonu Slug se upisuje slug.
+Kad se plan potroši, dopiši sledećih 30 dana po istom principu: različiti klasteri, prvo teme koje vode na proizvode.
 
-Linkovi: `md:` = naša stranica proizvoda (`/zglobovi-i-bolovi/nautubone/`, `/zglobovi-i-bolovi/bonecontrol/`, `/paraziti-i-detoks/parazol/`), ostalo = `/ponude/rs/<slug>/`.
+Ako tema u koloni „Linkovi“ vodi na proizvod koji u međuvremenu ima stranicu brenda, linkuj stranicu brenda umesto `/ponude/rs/<slug>/`.
+
+Linkovi: `md:` = naša stranica proizvoda (`/zglobovi-i-bolovi/nautubone/`, `/zglobovi-i-bolovi/bonecontrol/`, `/paraziti-i-detoks/parazol/`, `/prostata-i-musko-zdravlje/testoy/`, `/mrsavljenje-i-metabolizam/goslim/`, `/sluh-i-usi/u-caps/`), ostalo = `/ponude/rs/<slug>/`. Spisak svih stranica proizvoda je u `docs/brend-plan.md`.
 
 | # | Dan | Glavna ključna reč | Radni naslov | Kategorija | Linkovi | Status | Slug |
 |---|---|---|---|---|---|---|---|
@@ -18,7 +20,7 @@ Linkovi: `md:` = naša stranica proizvoda (`/zglobovi-i-bolovi/nautubone/`, `/zg
 | 6 | 25.11. | krema za vene | Krema za vene i kapilare: kako izabrati | vene-i-cirkulacija | varcolex, varcosin | objavljeno | krema-za-vene |
 | 7 | 26.11. | čaj za mršavljenje | Čaj za mršavljenje: šta sadrži i šta realno radi | mrsavljenje-i-metabolizam | goslim, easy-slim, keto-tea | objavljeno | caj-za-mrsavljenje |
 | 8 | 26.11. | gljivice na noktima nogu lečenje | Gljivice na noktima nogu: lečenje i šta pomaže | koza-kosa-i-nokti | mikoherb, mikotea | objavljeno | gljivice-na-noktima-nogu-lecenje |
-| 9 | 26.11. | kapsule za sluh | Kapsule za sluh: šta sadrže i da li pomažu | — | u-caps | objavljeno | kapsule-za-sluh |
+| 9 | 26.11. | kapsule za sluh | Kapsule za sluh: šta sadrže i da li pomažu | sluh-i-usi | u-caps | objavljeno | kapsule-za-sluh |
 | 10 | 27.11. | crevni paraziti kod ljudi simptomi | Crevni paraziti kod ljudi: simptomi i analiza | paraziti-i-detoks | md:parazol | objavljeno | crevni-paraziti-kod-ljudi-simptomi |
 | 11 | 27.11. | bol u kolenu sa unutrašnje strane | Bol u kolenu sa unutrašnje strane: uzroci i šta raditi | zglobovi-i-bolovi | md:nautubone | objavljeno | bol-u-kolenu-sa-unutrasnje-strane |
 | 12 | 27.11. | visok pritisak simptomi | Visok pritisak: simptomi i kada hitno lekaru | srce-i-pritisak | hypertea | objavljeno | visok-pritisak-simptomi |
@@ -26,7 +28,7 @@ Linkovi: `md:` = naša stranica proizvoda (`/zglobovi-i-bolovi/nautubone/`, `/zg
 | 14 | 28.11. | šećer u krvi normalne vrednosti | Šećer u krvi: normalne vrednosti natašte i posle jela | secer-u-krvi | dia-caps | objavljeno | secer-u-krvi-normalne-vrednosti |
 | 15 | 28.11. | proširene vene na nogama lečenje | Proširene vene na nogama: lečenje i prevencija | vene-i-cirkulacija | varcolex | objavljeno | prosirene-vene-na-nogama-lecenje |
 | 16 | 29.11. | nadimanje stomaka i gasovi | Nadimanje stomaka i gasovi: uzroci i šta pomaže | — | goslim, md:parazol | objavljeno | nadimanje-stomaka-i-gasovi |
-| 17 | 29.11. | zujanje u ušima uzrok | Zujanje u ušima: uzroci i kada lekaru | — | u-caps | objavljeno | zujanje-u-usima-uzrok |
+| 17 | 29.11. | zujanje u ušima uzrok | Zujanje u ušima: uzroci i kada lekaru | sluh-i-usi | u-caps | objavljeno | zujanje-u-usima-uzrok |
 | 18 | 29.11. | akne kod odraslih | Akne kod odraslih: uzroci i nega kože | koza-kosa-i-nokti | acnosin | objavljeno | akne-kod-odraslih |
 | 19 | 30.11. | čaj od pelina za parazite | Pelin za parazite: upotreba i upozorenja | paraziti-i-detoks | md:parazol, para-clean | objavljeno | caj-od-pelina-za-parazite |
 | 20 | 30.11. | artroza kolena vežbe | Artroza kolena: vežbe i šta stvarno pomaže | zglobovi-i-bolovi | md:nautubone, md:bonecontrol | objavljeno | artroza-kolena-vezbe |
@@ -36,7 +38,7 @@ Linkovi: `md:` = naša stranica proizvoda (`/zglobovi-i-bolovi/nautubone/`, `/zg
 | 24 | 1.12. | divlji kesten za vene | Divlji kesten za vene: upotreba i upozorenja | vene-i-cirkulacija | varcosin | planirano | |
 | 25 | 2.12. | sena čaj | Sena čaj: kako deluje i koliko dugo sme da se pije | mrsavljenje-i-metabolizam | goslim | planirano | |
 | 26 | 2.12. | gljivice na noktima prirodni lek | Gljivice na noktima: prirodni lekovi i šta kažu dokazi | koza-kosa-i-nokti | mikoherb | planirano | |
-| 27 | 2.12. | ginko biloba | Ginko biloba: upotreba, dokazi i upozorenja | — | u-caps | planirano | |
+| 27 | 2.12. | ginko biloba | Ginko biloba: upotreba, dokazi i upozorenja | sluh-i-usi | u-caps | planirano | |
 | 28 | 3.12. | čišćenje creva od parazita | Čišćenje creva od parazita: šta je mit, a šta radi | paraziti-i-detoks | para-clean, md:parazol | planirano | |
 | 29 | 3.12. | gavez mast | Gavez mast: upotreba i upozorenja | zglobovi-i-bolovi | md:nautubone | planirano | |
 | 30 | 3.12. | glog za srce | Glog za srce i pritisak: upotreba i upozorenja | srce-i-pritisak | hypertea | planirano | |
@@ -45,7 +47,7 @@ Linkovi: `md:` = naša stranica proizvoda (`/zglobovi-i-bolovi/nautubone/`, `/zg
 | 33 | 4.12. | teške i otečene noge | Teške i otečene noge: uzroci i šta pomaže | vene-i-cirkulacija | varcolex | planirano | |
 | 34 | 5.12. | čaj za mršavljenje stomaka | Čaj za mršavljenje stomaka: istina o ravnom stomaku | mrsavljenje-i-metabolizam | slim-ease, keto-tea | planirano | |
 | 35 | 5.12. | opadanje kose kod žena | Opadanje kose kod žena: uzroci i šta pomaže | koza-kosa-i-nokti | lossless | planirano | |
-| 36 | 5.12. | slabljenje sluha | Slabljenje sluha: prvi znaci i pregledi | — | u-caps | planirano | |
+| 36 | 5.12. | slabljenje sluha | Slabljenje sluha: prvi znaci i pregledi | sluh-i-usi | u-caps | planirano | |
 | 37 | 6.12. | paraziti u stolici | Paraziti u stolici: kako izgledaju i kako se dokazuju | paraziti-i-detoks | md:parazol | planirano | |
 | 38 | 6.12. | bol u kolenu pri savijanju | Bol u kolenu pri savijanju i čučnju: uzroci | zglobovi-i-bolovi | md:bonecontrol | planirano | |
 | 39 | 6.12. | visok pritisak ujutru | Visok pritisak ujutru: zašto se javlja i šta raditi | srce-i-pritisak | hyper-drops | planirano | |
@@ -63,7 +65,7 @@ Linkovi: `md:` = naša stranica proizvoda (`/zglobovi-i-bolovi/nautubone/`, `/zg
 | 51 | 10.12. | proširene vene simptomi | Proširene vene: simptomi i stadijumi | vene-i-cirkulacija | varcolex | planirano | |
 | 52 | 11.12. | zeleni čaj za mršavljenje | Zeleni čaj za mršavljenje: šta kažu studije | mrsavljenje-i-metabolizam | keto-tea | planirano | |
 | 53 | 11.12. | bore šta pomaže | Bore: šta stvarno pomaže, a šta je marketing | koza-kosa-i-nokti | wrinkless | planirano | |
-| 54 | 11.12. | vrtoglavica i zujanje u ušima | Vrtoglavica i zujanje u ušima: mogući uzroci | — | u-caps | planirano | |
+| 54 | 11.12. | vrtoglavica i zujanje u ušima | Vrtoglavica i zujanje u ušima: mogući uzroci | sluh-i-usi | u-caps | planirano | |
 | 55 | 12.12. | detoks organizma | Detoks organizma: šta je mit, a šta pomaže jetri i bubrezima | paraziti-i-detoks | para-clean | planirano | |
 | 56 | 12.12. | bol u ramenu | Bol u ramenu: najčešći uzroci i vežbe | zglobovi-i-bolovi | md:nautubone | planirano | |
 | 57 | 12.12. | sremuš | Sremuš: upotreba, dokazi i upozorenja | srce-i-pritisak | hyper-drops | planirano | |

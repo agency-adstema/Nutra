@@ -13,8 +13,10 @@ interface Props {
   product?: Product;
   offer?: Offer;
   market: MarketConfig;
+  /** Urednička stranica sa ponudom iz kataloga šalje porudžbinu kao katalog (npr. „rs-testoy“), pa radi i sa API serverom koji još nema novu stranicu. */
+  orderSlug?: string;
 }
-const { product, offer, market } = Astro.props;
+const { product, offer, market, orderSlug } = Astro.props;
 if (!product && !offer) throw new Error('OrderForm requires product or offer');
 const d = product?.data;
 const isCatalogPreview = !!offer;
@@ -27,7 +29,7 @@ const catalogPricing = offer ? getCatalogPrice(offer.geo, offer.slug) : undefine
 // Catalog forms are always in SAFE preview mode, including if the site is later built for production.
 // Until a real API offer ID and approved seller details are configured, nothing may be transmitted.
 const name = offer?.name ?? d!.name;
-const slug = offer ? `${offer.geo.toLowerCase()}-${offer.slug}` : d!.slug;
+const slug = offer ? `${offer.geo.toLowerCase()}-${offer.slug}` : (orderSlug ?? d!.slug);
 const category = offer ? offer.verticals[0] : d!.category.id;
 const currency = offer ? market.currency : d!.currency;
 const priceStatus = offer ? 'unknown' as const : d!.priceStatus;

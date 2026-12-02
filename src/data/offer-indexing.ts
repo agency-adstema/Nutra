@@ -22,6 +22,9 @@ const editorialProductPaths: Readonly<Partial<Record<string, string>>> = {
   nautubone: '/zglobovi-i-bolovi/nautubone/',
   'bone-control': '/zglobovi-i-bolovi/bonecontrol/',
   parazol: '/paraziti-i-detoks/parazol/',
+  testoy: '/prostata-i-musko-zdravlje/testoy/',
+  goslim: '/mrsavljenje-i-metabolizam/goslim/',
+  'u-caps': '/sluh-i-usi/u-caps/',
 };
 
 export function editorialCanonicalForOffer(offer: Offer): string | undefined {

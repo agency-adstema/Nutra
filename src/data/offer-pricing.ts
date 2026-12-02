@@ -156,7 +156,8 @@ export function getCatalogPrice(geo: OfferGeo, slug: string): CatalogPrice | und
 /** Three legacy RS editorial pages use regular RS price sheet; Nautubone and
  * BoneControl were not individual regular RS rows in the offer sheet. */
 export function getEditorialPrice(geo: string, slug: string): CatalogPrice | undefined {
-  if (geo !== 'RS' || !['nautubone', 'bonecontrol', 'parazol'].includes(slug)) return undefined;
+  // Uredničke stranice proizvoda (src/content/products) koriste isti slug kao katalog, osim BoneControl-a.
+  if (geo !== 'RS') return undefined;
   return getCatalogPrice('RS', slug === 'bonecontrol' ? 'bone-control' : slug);
 }
 export function formatCatalogPrice(amount: number, geo: OfferGeo): string {
