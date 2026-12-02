@@ -1,5 +1,6 @@
 /**
- * MonadLead "HP" (small price) ponude — 02.12.2026, iz liste ponuda naloga (RS, BA, HR).
+ * MonadLead "HP" (small price) ponude — 02.12.2026, cela lista iz partner.monadlead.com
+ * (Offers → All, naziv „HP“, zemlje RS/BA/HR), samo proizvodi koji su na sajtu.
  *
  * Kada proizvod ima HP ponudu u toj zemlji, sajt prikazuje HP cenu (jedno pakovanje),
  * a porudžbina ide na HP offer ID. Proizvodi bez HP ponude ostaju na regular ponudi.
@@ -37,7 +38,9 @@ for (const item of data as Array<{ geo: string; slug: string; offer_id: number; 
 
 /** HP ponuda za tačno tu zemlju i slug kataloga, ili undefined ako je nema. */
 export function getHpOffer(geo: string, slug: string): HpOffer | undefined {
-  return byKey.get(`${geo}/${slug}`);
+  // Stara RS stranica BoneControl koristi slug „bonecontrol“, katalog „bone-control“.
+  const normalized = geo === 'RS' && slug === 'bonecontrol' ? 'bone-control' : slug;
+  return byKey.get(`${geo}/${normalized}`);
 }
 
 export const hpOffers: readonly HpOffer[] = [...byKey.values()];

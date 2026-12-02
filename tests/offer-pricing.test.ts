@@ -27,7 +27,7 @@ describe('Cene u XLSX: redovi 2-46, list Cene', () => {
       expect(pricing?.tiers[0].newPrice).toBe(price);
       expect(pricing?.tiers[0].unitPrice).toBe(price);
     }
-    expect(rs.filter(o => getHpOffer('RS', o.slug))).toHaveLength(15);
+    expect(rs.filter(o => getHpOffer('RS', o.slug))).toHaveLength(32);
   });
 
   it('162 regular proizvoda ima tačnu direktnu cenu, uz dodatne pakete samo gde su dostavljeni', () => {
@@ -45,7 +45,7 @@ describe('Cene u XLSX: redovi 2-46, list Cene', () => {
       }
       expect(p.tiers.every(t => t.newPrice > 0)).toBe(true);
     }
-    for (const [geo, slug] of [['RS','dia-drops'], ['RS','o-caps'], ['BA','parazol']] as const) {
+    for (const [geo, slug] of [['RS','dia-drops'], ['RS','power-pulse-xxl'], ['BA','cy-relief']] as const) {
       const p = getCatalogPrice(geo, slug)!;
       expect(p.tiers).toHaveLength(3);
       expect(p.tiers.map(t => [t.referencePrice, t.newPrice])).toEqual(regular[geo]);

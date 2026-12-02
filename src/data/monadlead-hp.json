@@ -1,6 +1,134 @@
 [
   {
     "geo": "RS",
+    "slug": "erek-x",
+    "offer_id": 1769,
+    "offer_name": "HP Erek X - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "valerisan",
+    "offer_id": 1757,
+    "offer_name": "HP Valerisan - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "pro-drops",
+    "offer_id": 1662,
+    "offer_name": "HP Pro Drops - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "hemoroclear",
+    "offer_id": 1192,
+    "offer_name": "HP Hemoroclear - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "hypertea",
+    "offer_id": 1191,
+    "offer_name": "HP Hypertea - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "nautubone",
+    "offer_id": 1189,
+    "offer_name": "HP Nautubone - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "testoy-gel",
+    "offer_id": 1047,
+    "offer_name": "HP TestoY Gel - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "dermal",
+    "offer_id": 1018,
+    "offer_name": "HP Dermal - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "deep-inhale",
+    "offer_id": 880,
+    "offer_name": "HP Deep Inhale - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "gopotent",
+    "offer_id": 805,
+    "offer_name": "HP Go Potent - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "apolloss",
+    "offer_id": 732,
+    "offer_name": "HP Apollos - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "lossless",
+    "offer_id": 729,
+    "offer_name": "HP Lossless - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "para-caps",
+    "offer_id": 727,
+    "offer_name": "HP Para Caps - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "bone-control",
+    "offer_id": 717,
+    "offer_name": "HP Bone Control - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "wrinkless",
+    "offer_id": 713,
+    "offer_name": "HP Wrinkless - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "pro-caps",
+    "offer_id": 706,
+    "offer_name": "HP Pro Caps - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "RS",
     "slug": "hydromax",
     "offer_id": 684,
     "offer_name": "HP HydroMax - RS",
@@ -118,6 +246,110 @@
     "offer_name": "HP Mikoherb - RS",
     "price": 2000,
     "currency": "RSD"
+  },
+  {
+    "geo": "RS",
+    "slug": "o-caps",
+    "offer_id": 463,
+    "offer_name": "HP O Caps - RS",
+    "price": 2000,
+    "currency": "RSD"
+  },
+  {
+    "geo": "BA",
+    "slug": "valerisan",
+    "offer_id": 1759,
+    "offer_name": "HP Valerisan - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "testox",
+    "offer_id": 1663,
+    "offer_name": "HP Testox - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "testoy-gel",
+    "offer_id": 1644,
+    "offer_name": "HP Testoy Gel - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "dia-drops",
+    "offer_id": 1593,
+    "offer_name": "HP Dia Drops - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "hemoroclear",
+    "offer_id": 1193,
+    "offer_name": "HP Hemoroclear - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "nautubone",
+    "offer_id": 1188,
+    "offer_name": "HP Nautubone - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "wrinkless",
+    "offer_id": 1095,
+    "offer_name": "HP Wrinkless - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "dermal",
+    "offer_id": 1019,
+    "offer_name": "HP Dermal - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "deep-inhale",
+    "offer_id": 879,
+    "offer_name": "HP Deep Inhale - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "beauty-derm",
+    "offer_id": 866,
+    "offer_name": "HP Beauty Derm - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "gopotent",
+    "offer_id": 803,
+    "offer_name": "HP Go Potent - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "prenutra",
+    "offer_id": 744,
+    "offer_name": "HP PreNutra - BA",
+    "price": 30,
+    "currency": "BAM"
   },
   {
     "geo": "BA",
@@ -248,6 +480,198 @@
     "currency": "BAM"
   },
   {
+    "geo": "BA",
+    "slug": "mikoherb",
+    "offer_id": 590,
+    "offer_name": "HP Mikoherb - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "o-caps",
+    "offer_id": 589,
+    "offer_name": "HP O Caps - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "easy-slim",
+    "offer_id": 562,
+    "offer_name": "HP Easy Slim - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "bone-control",
+    "offer_id": 561,
+    "offer_name": "HP Bone Control - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "erek-x",
+    "offer_id": 560,
+    "offer_name": "HP Erek X - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "u-caps",
+    "offer_id": 559,
+    "offer_name": "HP U Caps - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "pro-drops",
+    "offer_id": 558,
+    "offer_name": "HP Pro Drops - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "hyper-drops",
+    "offer_id": 557,
+    "offer_name": "HP Hyper Drops - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "BA",
+    "slug": "parazol",
+    "offer_id": 556,
+    "offer_name": "HP Parazol - BA",
+    "price": 30,
+    "currency": "BAM"
+  },
+  {
+    "geo": "HR",
+    "slug": "power-pulse-xxl",
+    "offer_id": 1777,
+    "offer_name": "HP POWER Pulse XXL - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "ventriculiz",
+    "offer_id": 1749,
+    "offer_name": "HP Ventriculiz - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "keto-dark",
+    "offer_id": 1747,
+    "offer_name": "HP Keto Dark+ - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "germivora",
+    "offer_id": 1745,
+    "offer_name": "HP Germivora - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "lossless",
+    "offer_id": 1721,
+    "offer_name": "HP Lossless - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "bone-control",
+    "offer_id": 1678,
+    "offer_name": "HP Bone Control - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "gastro-zen",
+    "offer_id": 1645,
+    "offer_name": "HP Gastro Zen - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "testoy-gel",
+    "offer_id": 1576,
+    "offer_name": "HP Testoy Gel - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "pro-caps",
+    "offer_id": 1222,
+    "offer_name": "HP Pro Caps - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "dia-drops",
+    "offer_id": 1194,
+    "offer_name": "HP Dia Drops - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "nautubone",
+    "offer_id": 1186,
+    "offer_name": "HP Nautubone - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "dermal",
+    "offer_id": 1017,
+    "offer_name": "HP Dermal - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "nefro-aktiv",
+    "offer_id": 935,
+    "offer_name": "HP Nefro Aktiv - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "deep-inhale",
+    "offer_id": 884,
+    "offer_name": "HP Deep Inhale - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "gopotent",
+    "offer_id": 804,
+    "offer_name": "HP Go Potent - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
     "geo": "HR",
     "slug": "quick-fit",
     "offer_id": 714,
@@ -332,6 +756,38 @@
     "slug": "mikoherb",
     "offer_id": 578,
     "offer_name": "HP Mikoherb - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "testoy",
+    "offer_id": 553,
+    "offer_name": "HP TestoY - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "hypertea",
+    "offer_id": 552,
+    "offer_name": "HP Hypertea - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "parazol",
+    "offer_id": 551,
+    "offer_name": "HP Parazol - HR",
+    "price": 20,
+    "currency": "EUR"
+  },
+  {
+    "geo": "HR",
+    "slug": "pro-drops",
+    "offer_id": 550,
+    "offer_name": "HP Pro drops - HR",
     "price": 20,
     "currency": "EUR"
   }

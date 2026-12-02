@@ -86,7 +86,7 @@ describe('Novi MonadLead nalog: validirani GEO/offer ID-jevi', () => {
       currency: 'EUR',
       orderEnabled: true,
     });
-    expect(getCatalogOrderConfig('BA', 'nautubone', env)).toMatchObject({ offerId: '17', orderEnabled: true });
+    expect(getCatalogOrderConfig('BA', 'nautubone', env)).toMatchObject({ offerId: '1188', orderEnabled: true });
     expect(getCatalogOrderConfig('RS', 'testoy', env)).toMatchObject({ offerId: '658', orderEnabled: true });
     expect(getCatalogOrderConfig('RS', 'dia-drops', env)).toMatchObject({ offerId: '135', orderEnabled: true });
     expect(getCatalogOrderConfig('BA', 'nepostoji', env)).toBeUndefined();
@@ -119,11 +119,11 @@ describe('Novi MonadLead nalog: validirani GEO/offer ID-jevi', () => {
     }
   });
 
-  it('HP lista: 42 ponude (RS 15, BA 16, HR 11), sve postoje u katalogu te zemlje', () => {
-    expect(hpOffers).toHaveLength(42);
-    expect(hpOffers.filter(h => h.geo === 'RS')).toHaveLength(15);
-    expect(hpOffers.filter(h => h.geo === 'BA')).toHaveLength(16);
-    expect(hpOffers.filter(h => h.geo === 'HR')).toHaveLength(11);
+  it('HP lista: 99 ponuda (RS 32, BA 37, HR 30), sve postoje u katalogu te zemlje', () => {
+    expect(hpOffers).toHaveLength(99);
+    expect(hpOffers.filter(h => h.geo === 'RS')).toHaveLength(32);
+    expect(hpOffers.filter(h => h.geo === 'BA')).toHaveLength(37);
+    expect(hpOffers.filter(h => h.geo === 'HR')).toHaveLength(30);
     for (const h of hpOffers) {
       expect(getOffer(h.geo, h.slug), `${h.geo}/${h.slug}`).toBeDefined();
       expect(h.offerName.startsWith('HP ')).toBe(true);
@@ -134,7 +134,10 @@ describe('Novi MonadLead nalog: validirani GEO/offer ID-jevi', () => {
     expect(getHpOffer('BA', 'quick-fit-syrup')?.offerId).toBe('619');
     expect(getHpOffer('BA', 'quick-fit')).toBeUndefined();
     expect(getHpOffer('HR', 'o-caps')?.offerId).toBe('579');
-    expect(getHpOffer('RS', 'nautubone')).toBeUndefined();
+    expect(getHpOffer('RS', 'nautubone')?.offerId).toBe('1189');
+    expect(getHpOffer('RS', 'bonecontrol')?.offerId).toBe('717');
+    expect(getHpOffer('RS', 'cardio-zen')).toBeUndefined();
+    expect(getHpOffer('RS', 'dia-drops')).toBeUndefined();
   });
 
   it('stari regular override sa servera ne vraća HP proizvod na regular; HP ima svoj ključ', () => {

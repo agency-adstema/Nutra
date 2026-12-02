@@ -74,7 +74,7 @@ comparison:
 
 faq:
   - q: Koja je cena Nautubone gela u Srbiji?
-    a: "Prema dostavljenom RS Regular cenovniku: 1 pakovanje 3.700 RSD (referentno 5.500 RSD), 2 pakovanja 5.850 RSD (referentno 11.000 RSD), 3 pakovanja 6.800 RSD (referentno 16.500 RSD). Za ovaj konkretan offer cene nisu pojedinačno potvrđene; operater potvrđuje uslove porudžbine."
+    a: "Prema važećoj ponudi za Srbiju: 2.000 RSD za jedno pakovanje, uz plaćanje pouzećem. Operater pri pozivu potvrđuje pakovanje i konačnu cenu."
   - q: Gde kupiti Nautubone?
     a: Nautubone možete poručiti preko forme na ovoj stranici. Moja Zdravica nije apoteka ni prodavac — porudžbinu obrađuje prodavac, a operater vas poziva radi potvrde. Plaćanje je pouzećem.
   - q: Šta sadrži Nautubone?
@@ -121,7 +121,7 @@ videos: []
 related: [bonecontrol]
 seo:
   title: Nautubone gel – cena, sastav, upotreba i iskustva
-  description: "Nautubone gel: sastav, upotreba i upozorenja. RS Regular cenovnik: 3.700 RSD za pakovanje, uz cene za 2 i 3 pakovanja."
+  description: "Nautubone gel: sastav, upotreba i upozorenja. Cena u Srbiji: 2.000 RSD za pakovanje, plaćanje pouzećem."
 ---
 
 ### Kako je zamišljen proizvod
