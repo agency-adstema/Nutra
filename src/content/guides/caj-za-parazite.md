@@ -68,7 +68,7 @@ U biljnim apotekama i online prodaji „čaj za parazite“ obično sadrži neko
 | List masline (*Olea europaea*) | blago zadržavanje vode | samo za odrasle |
 | Orah, karanfilić, kopriva, beli luk | narodna upotreba | nema potvrde da deluju na parazite |
 
-Gorke biljke kao pelin podstiču lučenje sokova za varenje. Zato se posle šolje takvog čaja mnogi osećaju „lakše“. To je stvaran osećaj, ali nije dokaz da su paraziti nestali.
+Gorke biljke kao pelin podstiču lučenje sokova za varenje. Zato se posle šolje takvog čaja mnogi osećaju „lakše“. To je stvaran osećaj, ali nije dokaz da su paraziti nestali. Detaljnije o pelinu, pripremi i upozorenjima pročitajte u vodiču [čaj od pelina za parazite](/vodici/caj-od-pelina-za-parazite/).
 
 ## Da li čaj za parazite stvarno deluje?
 

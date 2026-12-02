@@ -90,7 +90,7 @@ Promene u načinu života imaju veći efekat od bilo kog čaja i preporučuje ih
 - **Smanjenje telesne težine**, ako je povećana.
 - **Manje alkohola i bez pušenja.**
 
-Ove navike pomažu i onima koji već piju lekove, a nekima omoguće da im lekar smanji dozu.
+Ove navike pomažu i onima koji već piju lekove, a nekima omoguće da im lekar smanji dozu. Koliko koja mera spušta pritisak, prema Cochrane-u i SZO, pišemo u vodiču [kako sniziti pritisak prirodnim putem](/vodici/kako-sniziti-pritisak-prirodnim-putem/).
 
 ## Gotove mešavine za pritisak
 

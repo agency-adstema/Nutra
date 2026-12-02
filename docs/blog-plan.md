@@ -28,9 +28,9 @@ Linkovi: `md:` = naša stranica proizvoda (`/zglobovi-i-bolovi/nautubone/`, `/zg
 | 16 | 29.11. | nadimanje stomaka i gasovi | Nadimanje stomaka i gasovi: uzroci i šta pomaže | — | goslim, md:parazol | objavljeno | nadimanje-stomaka-i-gasovi |
 | 17 | 29.11. | zujanje u ušima uzrok | Zujanje u ušima: uzroci i kada lekaru | — | u-caps | objavljeno | zujanje-u-usima-uzrok |
 | 18 | 29.11. | akne kod odraslih | Akne kod odraslih: uzroci i nega kože | koza-kosa-i-nokti | acnosin | objavljeno | akne-kod-odraslih |
-| 19 | 30.11. | čaj od pelina za parazite | Pelin za parazite: upotreba i upozorenja | paraziti-i-detoks | md:parazol, para-clean | planirano | |
-| 20 | 30.11. | artroza kolena vežbe | Artroza kolena: vežbe i šta stvarno pomaže | zglobovi-i-bolovi | md:nautubone, md:bonecontrol | planirano | |
-| 21 | 30.11. | kako sniziti pritisak prirodnim putem | Kako sniziti pritisak prirodnim putem: šta kažu dokazi | srce-i-pritisak | hypertea, hyper-caps | planirano | |
+| 19 | 30.11. | čaj od pelina za parazite | Pelin za parazite: upotreba i upozorenja | paraziti-i-detoks | md:parazol, para-clean | objavljeno | caj-od-pelina-za-parazite |
+| 20 | 30.11. | artroza kolena vežbe | Artroza kolena: vežbe i šta stvarno pomaže | zglobovi-i-bolovi | md:nautubone, md:bonecontrol | objavljeno | artroza-kolena-vezbe |
+| 21 | 30.11. | kako sniziti pritisak prirodnim putem | Kako sniziti pritisak prirodnim putem: šta kažu dokazi | srce-i-pritisak | hypertea, hyper-caps | objavljeno | kako-sniziti-pritisak-prirodnim-putem |
 | 22 | 1.12. | potencija prirodno | Potencija prirodnim putem: šta kažu dokazi | prostata-i-musko-zdravlje | gopotent, erek-x | planirano | |
 | 23 | 1.12. | šećer u krvi posle jela | Šećer u krvi posle jela: koliko je normalno | secer-u-krvi | diatea | planirano | |
 | 24 | 1.12. | divlji kesten za vene | Divlji kesten za vene: upotreba i upozorenja | vene-i-cirkulacija | varcosin | planirano | |

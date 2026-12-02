@@ -123,4 +123,4 @@ Oba su gelovi za masažu, a ne lekovi. Mogu da ublaže nelagodu, ali ne menjaju 
 
 ## Kada lekaru
 
-Javite se lekaru ako je zglob otečen, crven i topao, ako imate temperaturu ili ako je bol počeo posle pada ili udarca. Pregled je potreban i ako ne možete da stanete na nogu ili savijete koleno, ako vas bol budi noću ili ako ne prolazi za dve nedelje uprkos mirovanju i kremi. Kod hroničnog bola u kolenu fizijatar ili fizioterapeut može da napravi plan vežbi, koji pomaže više od bilo koje kreme.
+Javite se lekaru ako je zglob otečen, crven i topao, ako imate temperaturu ili ako je bol počeo posle pada ili udarca. Pregled je potreban i ako ne možete da stanete na nogu ili savijete koleno, ako vas bol budi noću ili ako ne prolazi za dve nedelje uprkos mirovanju i kremi. Kod hroničnog bola u kolenu fizijatar ili fizioterapeut može da napravi plan vežbi, koji pomaže više od bilo koje kreme. Osnovne vežbe opisujemo u vodiču [artroza kolena: vežbe i šta stvarno pomaže](/vodici/artroza-kolena-vezbe/).
