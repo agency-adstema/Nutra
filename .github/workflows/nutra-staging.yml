@@ -53,6 +53,8 @@ jobs:
           # Da li porudžbina zaista ide u MonadLead odlučuje ORDER_MODE u /etc/nutra/backend.env na serveru.
           PUBLIC_ORDER_ENDPOINT: https://zdravica.rs/api/order/
           PUBLIC_CATALOG_ORDER_SUBMISSIONS: 'true'
+          # Google Analytics 4: property „Moja Zdravica (zdravica.rs)“, nalog Adstema. Učitava se tek posle pristanka na kolačiće.
+          PUBLIC_GA4_ID: G-JX4CX30QX4
 
       - name: Check build output
         run: |
