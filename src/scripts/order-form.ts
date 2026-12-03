@@ -262,12 +262,15 @@ function initForm(form: HTMLFormElement) {
 
     switch (json.status) {
       case 'created': {
-        const price = cfg.priceStatus === 'verified' ? cfg.prices[r.value.packageId] : null;
+        // Lead u GA4: vrednost je cena prikazana na formi (HP ili regular), bez ličnih podataka.
+        const price = cfg.prices[r.value.packageId];
         track('generate_lead', {
           currency: cfg.currency,
-          value: price ?? undefined,
+          value: typeof price === 'number' ? price : undefined,
           lead_source: 'order_form',
           item_id: cfg.slug,
+          item_name: cfg.name,
+          item_category: cfg.category,
           package_id: r.value.packageId,
           transaction_id: json.orderId,
         });
