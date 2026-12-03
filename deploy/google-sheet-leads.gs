@@ -5,12 +5,12 @@
  * { token, lead: {...} } na URL ove web aplikacije, a skripta dodaje red u list „Porudžbine“.
  *
  * Postavljanje (jednom):
- *  1. Google Sheet → Extensions → Apps Script → nalepi ovaj fajl.
- *  2. Ispod upiši TOKEN (isti kao LEADS_SHEET_TOKEN na serveru).
+ *  1. Google Sheet → Extensions → Apps Script → nalepi ovaj fajl, sačuvaj.
+ *  2. Izaberi funkciju „podesi“ → Run → odobri pristup. U Execution log-u piše LEADS_SHEET_TOKEN=…
+ *     (token se čuva u Script Properties, ne u kodu).
  *  3. Deploy → New deployment → Web app → Execute as: Me, Who has access: Anyone → Deploy.
- *  4. URL koji se završava sa /exec stavi u LEADS_SHEET_URL na serveru.
+ *  4. Na serveru: bash setup-leads-sheet.sh '<URL koji se završava sa /exec>' '<token>'
  */
-const TOKEN = 'POSTAVI_TOKEN';
 const SHEET_NAME = 'Porudžbine';
 const HEADERS = [
   'Datum i vreme', 'Status', 'Zemlja', 'Proizvod', 'Offer ID', 'Pakovanje', 'Cena', 'Valuta',
@@ -18,12 +18,24 @@ const HEADERS = [
   'UTM source', 'UTM medium', 'UTM kampanja', 'Stranica', 'Napomena',
 ];
 
+function podesi() {
+  const props = PropertiesService.getScriptProperties();
+  let token = props.getProperty('TOKEN');
+  if (!token) {
+    token = Utilities.getUuid().replace(/-/g, '') + Utilities.getUuid().replace(/-/g, '');
+    props.setProperty('TOKEN', token);
+  }
+  sheet_();
+  Logger.log('LEADS_SHEET_TOKEN=' + token);
+}
+
 function doPost(e) {
   const lock = LockService.getScriptLock();
   lock.waitLock(15000);
   try {
     const data = JSON.parse((e && e.postData && e.postData.contents) || '{}');
-    if (!TOKEN || TOKEN === 'POSTAVI_TOKEN' || data.token !== TOKEN) return out_('forbidden');
+    const token = PropertiesService.getScriptProperties().getProperty('TOKEN');
+    if (!token || data.token !== token) return out_('forbidden');
     const l = data.lead || {};
     sheet_().appendRow([
       text_(l.created_at), text_(l.status), text_(l.country), text_(l.product_name), text_(l.offer_id),
