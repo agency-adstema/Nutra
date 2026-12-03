@@ -111,7 +111,7 @@ Za vrbovicu, koren koprive i seme bundeve nema tako velikih pregleda. Njihova oc
 
 U katalogu imamo tri preparata iz ove oblasti. Pre izbora uporedite deo biljke i oblik:
 
-- [Prostamid](/ponude/rs/prostamid/), rinfuz čaj od korena koprive, lista uve, lista breze, lista peršuna i lista ružmarina. Koren koprive i list breze imaju ocene EMA navedene gore. Za list uve EMA ocena važi samo za žene i najduže nedelju dana, pa to imajte u vidu ako planirate da ga pijete duže.
+- [Prostamid](/prostata-i-musko-zdravlje/prostamid/), rinfuz čaj od korena koprive, lista uve, lista breze, lista peršuna i lista ružmarina. Koren koprive i list breze imaju ocene EMA navedene gore. Za list uve EMA ocena važi samo za žene i najduže nedelju dana, pa to imajte u vidu ako planirate da ga pijete duže.
 - [Pro Caps](/ponude/rs/pro-caps/), kapsule sa suvim ekstraktom semena bundeve (60 mg), cinkom (15 mg, 150% NRV) i vitaminom E. Ako već pijete multivitamin ili drugi preparat sa cinkom, recite farmaceutu.
 - [Pro Drops](/ponude/rs/pro-drops/), kapi sa ekstraktima herbe veronike, lista koprive, lista breze, herbe rastavića i lista uve. Sadrže alkohol, pa nisu za one koji ga ne smeju unositi.
 

@@ -84,7 +84,7 @@ Uvećana prostata je vrlo česta posle srednjih godina:
 - prema MedlinePlus-u, blago uvećanje ima mnogo muškaraca posle 40. godine, a posle 80. godine više od 90% njih,
 - pre 40. godine BPH retko daje simptome.
 
-Rizik je veći ako u porodici ima muškaraca sa BPH, kao i kod bolesti srca i krvnih sudova, šećerne bolesti tipa 2, gojaznosti, hronične bolesti bubrega i erektilne disfunkcije. NIDDK među faktorima rizika navodi i nedovoljnu fizičku aktivnost.
+Rizik je veći ako u porodici ima muškaraca sa BPH, kao i kod bolesti srca i krvnih sudova, šećerne bolesti tipa 2, gojaznosti, hronične bolesti bubrega i erektilne disfunkcije. NIDDK među faktorima rizika navodi i nedovoljnu fizičku aktivnost. Šta pomaže kod slabije erekcije i šta kažu dokazi za biljke, objašnjavamo u vodiču [potencija prirodnim putem](/vodici/potencija-prirodno/).
 
 ### Lekovi koji mogu da pojačaju tegobe
 
@@ -139,7 +139,7 @@ Ocene EMA za vrbovicu i seme bundeve su tradicionalne. Zasnivaju se na dugoj upo
 U kategoriji [prostata i muško zdravlje](/prostata-i-musko-zdravlje/) opisujemo nekoliko preparata. Ako ih birate kao dodatak, uporedite sastav, deo biljke i upozorenja, i recite urologu šta pijete.
 
 - [Pro Caps](/ponude/rs/pro-caps/) su kapsule sa suvim ekstraktom semena bundeve (60 mg), cinkom (15 mg, 150% NRV) i vitaminom E. Ako već uzimate preparat sa cinkom, recite farmaceutu.
-- [Prostamid](/ponude/rs/prostamid/) je rinfuz čaj od korena koprive, lista uve, lista breze, lista peršuna i lista ružmarina.
+- [Prostamid](/prostata-i-musko-zdravlje/prostamid/) je rinfuz čaj od korena koprive, lista uve, lista breze, lista peršuna i lista ružmarina.
 - [Pro Drops](/ponude/rs/pro-drops/) su kapi sa ekstraktima herbe veronike, lista koprive, lista breze, herbe rastavića i lista uve. Sadrže alkohol.
 
 ### Kome biljni preparati nisu namenjeni

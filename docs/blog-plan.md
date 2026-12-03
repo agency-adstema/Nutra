@@ -8,7 +8,7 @@ Kad se plan potroši, dopiši sledećih 30 dana po istom principu: različiti kl
 
 Ako tema u koloni „Linkovi“ vodi na proizvod koji u međuvremenu ima stranicu brenda, linkuj stranicu brenda umesto `/ponude/rs/<slug>/`.
 
-Linkovi: `md:` = naša stranica proizvoda (`/zglobovi-i-bolovi/nautubone/`, `/zglobovi-i-bolovi/bonecontrol/`, `/paraziti-i-detoks/parazol/`, `/prostata-i-musko-zdravlje/testoy/`, `/mrsavljenje-i-metabolizam/goslim/`, `/sluh-i-usi/u-caps/`), ostalo = `/ponude/rs/<slug>/`. Spisak svih stranica proizvoda je u `docs/brend-plan.md`.
+Linkovi: `md:` = naša stranica proizvoda (`/zglobovi-i-bolovi/nautubone/`, `/zglobovi-i-bolovi/bonecontrol/`, `/paraziti-i-detoks/parazol/`, `/prostata-i-musko-zdravlje/testoy/`, `/mrsavljenje-i-metabolizam/goslim/`, `/sluh-i-usi/u-caps/`, `/prostata-i-musko-zdravlje/prostamid/`), ostalo = `/ponude/rs/<slug>/`. Spisak svih stranica proizvoda je u `docs/brend-plan.md`.
 
 | # | Dan | Glavna ključna reč | Radni naslov | Kategorija | Linkovi | Status | Slug |
 |---|---|---|---|---|---|---|---|
@@ -33,8 +33,8 @@ Linkovi: `md:` = naša stranica proizvoda (`/zglobovi-i-bolovi/nautubone/`, `/zg
 | 19 | 30.11. | čaj od pelina za parazite | Pelin za parazite: upotreba i upozorenja | paraziti-i-detoks | md:parazol, para-clean | objavljeno | caj-od-pelina-za-parazite |
 | 20 | 30.11. | artroza kolena vežbe | Artroza kolena: vežbe i šta stvarno pomaže | zglobovi-i-bolovi | md:nautubone, md:bonecontrol | objavljeno | artroza-kolena-vezbe |
 | 21 | 30.11. | kako sniziti pritisak prirodnim putem | Kako sniziti pritisak prirodnim putem: šta kažu dokazi | srce-i-pritisak | hypertea, hyper-caps | objavljeno | kako-sniziti-pritisak-prirodnim-putem |
-| 22 | 1.12. | potencija prirodno | Potencija prirodnim putem: šta kažu dokazi | prostata-i-musko-zdravlje | gopotent, erek-x | planirano | |
-| 23 | 1.12. | šećer u krvi posle jela | Šećer u krvi posle jela: koliko je normalno | secer-u-krvi | diatea | planirano | |
+| 22 | 1.12. | potencija prirodno | Potencija prirodnim putem: šta kažu dokazi | prostata-i-musko-zdravlje | gopotent, erek-x | objavljeno | potencija-prirodno |
+| 23 | 1.12. | šećer u krvi posle jela | Šećer u krvi posle jela: koliko je normalno | secer-u-krvi | diatea | objavljeno | secer-u-krvi-posle-jela |
 | 24 | 1.12. | divlji kesten za vene | Divlji kesten za vene: upotreba i upozorenja | vene-i-cirkulacija | varcosin | planirano | |
 | 25 | 2.12. | sena čaj | Sena čaj: kako deluje i koliko dugo sme da se pije | mrsavljenje-i-metabolizam | goslim | planirano | |
 | 26 | 2.12. | gljivice na noktima prirodni lek | Gljivice na noktima: prirodni lekovi i šta kažu dokazi | koza-kosa-i-nokti | mikoherb | planirano | |

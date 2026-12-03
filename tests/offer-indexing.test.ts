@@ -10,6 +10,7 @@ describe('Indeksiranje kataloga', () => {
     ['testoy', '/prostata-i-musko-zdravlje/testoy/'],
     ['goslim', '/mrsavljenje-i-metabolizam/goslim/'],
     ['u-caps', '/sluh-i-usi/u-caps/'],
+    ['prostamid', '/prostata-i-musko-zdravlje/prostamid/'],
   ])('zadržava ponudu %s, ali u sitemap šalje samo uredničku stranicu', (slug, path) => {
     const offer = getOffer('RS', slug)!;
     expect(isOfferIndexable(offer)).toBe(true);

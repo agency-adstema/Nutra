@@ -85,7 +85,7 @@ Kada lekar želi da proveri kako telo podnosi šećer, traži test opterećenja 
 4. Popijete napitak sa određenom količinom glukoze, najčešće 75 grama.
 5. Krv se vadi ponovo, na 30 do 60 minuta. Ceo test može da traje do 3 sata.
 
-Normalno je da dva sata posle napitka šećer bude ispod 7,8 mmol/L. Vrednosti od 7,8 do 11,0 mmol/L znače smanjenu toleranciju glukoze, a 11,1 mmol/L ili više ukazuje na šećernu bolest.
+Normalno je da dva sata posle napitka šećer bude ispod 7,8 mmol/L. Vrednosti od 7,8 do 11,0 mmol/L znače smanjenu toleranciju glukoze, a 11,1 mmol/L ili više ukazuje na šećernu bolest. Kada je najbolje meriti šećer posle obroka i koji su ciljevi kod dijabetesa, objašnjavamo u vodiču [šećer u krvi posle jela](/vodici/secer-u-krvi-posle-jela/).
 
 ## Šećer u krvi 6,5 ili 7: šta znači nalaz
 

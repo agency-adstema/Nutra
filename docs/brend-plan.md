@@ -16,6 +16,7 @@ Ritam od 03.12.2026: **1 stranica brenda + 2 vodiča dnevno.** Dnevni zadatak uz
 | testoy | TestoY | prostata-i-musko-zdravlje | /prostata-i-musko-zdravlje/testoy/ | 03.12. |
 | goslim | Go Slim | mrsavljenje-i-metabolizam | /mrsavljenje-i-metabolizam/goslim/ | 03.12. |
 | u-caps | U Caps | sluh-i-usi | /sluh-i-usi/u-caps/ | 03.12. |
+| prostamid | Prostamid | prostata-i-musko-zdravlje | /prostata-i-musko-zdravlje/prostamid/ | 03.12. |
 
 ## Red (redom kojim se rade)
 
@@ -24,7 +25,6 @@ Slug = slug iz kataloga (`src/data/products.json`, `country: RS`), da bi porudž
 
 | # | Slug | Brend | Kategorija | Napomena | Status |
 |---|---|---|---|---|---|
-| 1 | prostamid | Prostamid | prostata-i-musko-zdravlje | čaj; LC #4 na Google.rs | planirano |
 | 2 | hypertea | Hyper Tea | srce-i-pritisak | čaj; LC #5; „ne prekidajte terapiju“ | planirano |
 | 3 | mikoherb | Mikoherb | koza-kosa-i-nokti | gljivice; LC /ba/ rangira u Srbiji umesto /rs/ | planirano |
 | 4 | varcolex | Varcolex | vene-i-cirkulacija | oblik proveri na LC pre pisanja | planirano |

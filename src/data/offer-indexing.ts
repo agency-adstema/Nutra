@@ -25,6 +25,7 @@ const editorialProductPaths: Readonly<Partial<Record<string, string>>> = {
   testoy: '/prostata-i-musko-zdravlje/testoy/',
   goslim: '/mrsavljenje-i-metabolizam/goslim/',
   'u-caps': '/sluh-i-usi/u-caps/',
+  prostamid: '/prostata-i-musko-zdravlje/prostamid/',
 };
 
 export function editorialCanonicalForOffer(offer: Offer): string | undefined {
