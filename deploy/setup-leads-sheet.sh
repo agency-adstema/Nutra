@@ -30,6 +30,14 @@ systemctl is-active --quiet nutra-orders && echo "OK: nutra-orders radi i šalje
 # Provera da Apps Script prima zahteve (GET ne upisuje ništa)
 if curl -fsSL --max-time 15 "$URL" | grep -q '^ok'; then
   echo "OK: Google Sheet web aplikacija odgovara."
+  # probni red u tabeli (ne ide u MonadLead)
+  NOW=$(TZ=Europe/Belgrade date '+%Y-%m-%d %H:%M:%S')
+  BODY=$(printf '{"token":"%s","lead":{"created_at":"%s","status":"TEST","country":"RS","product_name":"Probni red - obriši","first_name":"Test","last_name":"Server","phone":"+381600000000","phone_national":"0600000000"}}' "$TOKEN" "$NOW")
+  if curl -fsSL --max-time 20 -H 'Content-Type: text/plain' --data "$BODY" "$URL" | grep -q '^ok'; then
+    echo "OK: upisan probni red (status TEST) — pogledaj tabelu."
+  else
+    echo "UPOZORENJE: probni red nije upisan — proveri token." >&2
+  fi
 else
   echo "UPOZORENJE: Apps Script URL ne odgovara sa 'ok' — proveri da je Deploy → Web app, pristup 'Anyone'." >&2
 fi
