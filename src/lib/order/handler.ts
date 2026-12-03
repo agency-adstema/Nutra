@@ -13,6 +13,7 @@ import { orderMessages, type OrderApiResponse } from './messages';
 import { validateOrderFields } from './validate';
 import { buildMonadleadPayload, redactPayload, sendToMonadlead, type CrmResult } from './monadlead';
 import { sendToWebhook } from './webhook';
+import { archiveLead, belgradeTimestamp, type LeadArchiveRecord } from './lead-archive';
 import { createStore, sha256Hex, type KvStore } from './store';
 import { consoleLogger, type Logger } from './log';
 
@@ -42,6 +43,8 @@ export interface OrderHandlerDeps {
   rateLimit?: { max: number; windowSec: number };
   minFillMs?: number;
   dedupeWindowSec?: number;
+  /** Testovi mogu da sačekaju pozadinske zadatke (npr. upis u Google Sheet). */
+  onBackgroundTask?: (p: Promise<unknown>) => void;
 }
 
 const MAX_BODY_BYTES = 10_000;
@@ -344,6 +347,37 @@ export function createOrderHandler(deps: OrderHandlerDeps) {
         }
         if (!phoneRejected) break;
       }
+    }
+
+    // Kopija porudžbine u našu tabelu (Google Sheet) — ne čeka se, ne ruši porudžbinu
+    const sheetUrl = deps.env('LEADS_SHEET_URL');
+    const sheetToken = deps.env('LEADS_SHEET_TOKEN');
+    if (sheetUrl && sheetToken) {
+      const record: LeadArchiveRecord = {
+        created_at: belgradeTimestamp(now()),
+        status: result.ok ? 'poslato' : 'greska',
+        error_kind: result.ok ? undefined : result.kind,
+        monadlead_order_id: result.ok && result.orderId ? String(result.orderId) : undefined,
+        country: market.code,
+        product_slug: product.slug,
+        product_name: product.name,
+        offer_id: offerId,
+        package: pkg.label,
+        price: pkg.price,
+        currency: product.currency,
+        first_name: fields.firstName,
+        last_name: fields.lastName,
+        phone: fields.phoneE164,
+        phone_national: fields.phoneNational,
+        utm_source: utm.utm_source,
+        utm_medium: utm.utm_medium,
+        utm_campaign: utm.utm_campaign,
+        page: orderPageUrl(request.headers.get('referer'), attribution.landing_page, siteUrl),
+      };
+      const pending = archiveLead(record, { url: sheetUrl, token: sheetToken, fetchImpl })
+        .then((ok) => { if (!ok) log('warn', 'lead_archive_failed', { product: product.slug }); })
+        .catch(() => log('warn', 'lead_archive_failed', { product: product.slug }));
+      deps.onBackgroundTask?.(pending);
     }
 
     if (result.ok) {

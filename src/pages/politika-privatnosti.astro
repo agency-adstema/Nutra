@@ -44,6 +44,11 @@ const contactEmail = filled(op.email) ? op.email : '';
         ? 'na osnovu vašeg pristanka datog označavanjem polja u formi, i radnji preduzetih na vaš zahtev pre zaključenja ugovora o kupovini.'
         : 'radi preduzimanja radnji na vaš zahtev pre zaključenja ugovora o kupovini i izvršenja tog ugovora.'}
     </li>
+    <li>
+      <strong>Evidencija porudžbina i kontakt u vezi sa sličnim ponudama</strong> — ime, prezime, broj telefona i podatke
+      o porudžbini čuvamo u internoj evidenciji. Na osnovu legitimnog interesa možemo vas pozvati u vezi sa porudžbinom ili
+      sličnim proizvodima. U svakom trenutku možete tražiti da vas više ne kontaktiramo i da obrišemo vaše podatke.
+    </li>
     <li><strong>Zaštita od zloupotrebe i lažnih porudžbina</strong> (IP adresa, ograničenje broja pokušaja) — legitimni interes.</li>
     <li><strong>Analitika posećenosti</strong> — vaš pristanak, koji možete povući u svakom trenutku.</li>
   </ul>
@@ -52,14 +57,16 @@ const contactEmail = filled(op.email) ? op.email : '';
   <p>
     Podaci iz porudžbine prosleđuju se partnerskoj mreži {site.orderProcessing.networkName} i, preko nje, prodavcu
     proizvoda i njegovom call centru, koji vas kontaktiraju radi potvrde i isporuke. Podatke tehnički obrađuje i
-    pružalac usluge hostinga na kom radi sajt. Podatke ne prodajemo i ne koristimo za reklamiranje.
+    pružalac usluge hostinga na kom radi sajt, a evidenciju porudžbina vodimo u servisu Google Sheets (Google).
+    Podatke ne prodajemo trećim licima.
   </p>
 
   <h2>5. Koliko dugo čuvamo podatke</h2>
   <p>
-    Na našem serveru ne čuvamo bazu porudžbina — podaci se prosleđuju i ne zadržavaju, osim heširanih (nečitljivih) oznaka
-    potrebnih za sprečavanje duplih porudžbina, koje se brišu automatski u roku od 30 minuta. Tehnički logovi ne sadrže
-    ime ni broj telefona. Koliko dugo podatke čuvaju partnerska mreža i prodavac određuju njihove politike privatnosti;
+    Evidenciju porudžbina (ime, prezime, broj telefona, proizvod, datum i status) čuvamo najduže dve godine od poslednje
+    porudžbine, ili kraće ako zatražite brisanje ili uložite prigovor na kontakt. Na serveru sajta ostaju samo heširane
+    (nečitljive) oznake za sprečavanje duplih porudžbina, koje se brišu automatski u roku od 30 minuta. Tehnički logovi ne
+    sadrže ime ni broj telefona. Koliko dugo podatke čuvaju partnerska mreža i prodavac određuju njihove politike privatnosti;
     na vaš zahtev pomoći ćemo da ih kontaktirate.
   </p>
 

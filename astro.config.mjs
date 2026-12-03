@@ -83,6 +83,9 @@ export default defineConfig({
       TURNSTILE_SECRET_KEY: envField.string({ context: 'server', access: 'secret', optional: true }),
       ORDER_WEBHOOK_URL: envField.string({ context: 'server', access: 'secret', optional: true }),
       ORDER_WEBHOOK_SECRET: envField.string({ context: 'server', access: 'secret', optional: true }),
+      // Kopija porudžbina u Google Sheet (Apps Script web app) — samo na serveru
+      LEADS_SHEET_URL: envField.string({ context: 'server', access: 'secret', optional: true }),
+      LEADS_SHEET_TOKEN: envField.string({ context: 'server', access: 'secret', optional: true }),
     },
   },
 });
