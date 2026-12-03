@@ -5,12 +5,14 @@
  * { token, lead: {...} } na URL ove web aplikacije, a skripta dodaje red u list „Porudžbine“.
  *
  * Postavljanje (jednom):
- *  1. Google Sheet → Extensions → Apps Script → nalepi ovaj fajl, sačuvaj.
+ *  1. Google Sheet → Extensions → Apps Script (ili script.google.com + SPREADSHEET_ID) → nalepi ovaj fajl, sačuvaj.
  *  2. Izaberi funkciju „podesi“ → Run → odobri pristup. U Execution log-u piše LEADS_SHEET_TOKEN=…
  *     (token se čuva u Script Properties, ne u kodu).
  *  3. Deploy → New deployment → Web app → Execute as: Me, Who has access: Anyone → Deploy.
  *  4. Na serveru: bash setup-leads-sheet.sh '<URL koji se završava sa /exec>' '<token>'
  */
+// ID tabele iz URL-a (…/spreadsheets/d/<ID>/edit). Prazno = tabela za koju je skripta vezana.
+const SPREADSHEET_ID = '';
 const SHEET_NAME = 'Porudžbine';
 const HEADERS = [
   'Datum i vreme', 'Status', 'Zemlja', 'Proizvod', 'Offer ID', 'Pakovanje', 'Cena', 'Valuta',
@@ -25,7 +27,11 @@ function podesi() {
     token = Utilities.getUuid().replace(/-/g, '') + Utilities.getUuid().replace(/-/g, '');
     props.setProperty('TOKEN', token);
   }
-  sheet_();
+  const sh = sheet_();
+  // prazan podrazumevani list (Sheet1 / List 1) više ne treba
+  sh.getParent().getSheets().forEach((s) => {
+    if (s.getName() !== SHEET_NAME && s.getLastRow() === 0) sh.getParent().deleteSheet(s);
+  });
   Logger.log('LEADS_SHEET_TOKEN=' + token);
 }
 
@@ -57,7 +63,7 @@ function doGet() {
 }
 
 function sheet_() {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const ss = SPREADSHEET_ID ? SpreadsheetApp.openById(SPREADSHEET_ID) : SpreadsheetApp.getActiveSpreadsheet();
   let sh = ss.getSheetByName(SHEET_NAME);
   if (!sh) {
     sh = ss.insertSheet(SHEET_NAME, 0);
@@ -77,7 +83,7 @@ function text_(v) {
 
 function phone_(v) {
   if (!v) return '';
-  return "'" + String(v).replace(/[^\d+]/g, '').slice(0, 20);
+  return String(v).replace(/[^\d+]/g, '').slice(0, 20); // kolone K:L su tekst (@)
 }
 
 function out_(msg) {
