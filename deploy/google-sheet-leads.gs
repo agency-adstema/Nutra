@@ -28,6 +28,7 @@ function podesi() {
     props.setProperty('TOKEN', token);
   }
   const sh = sheet_();
+  sh.getRange('K2:L').clearFormat(); // telefoni: običan format, tekst čuva apostrof
   // prazan podrazumevani list (Sheet1 / List 1) više ne treba
   sh.getParent().getSheets().forEach((s) => {
     if (s.getName() !== SHEET_NAME && s.getLastRow() === 0) sh.getParent().deleteSheet(s);
@@ -69,7 +70,6 @@ function sheet_() {
     sh = ss.insertSheet(SHEET_NAME, 0);
     sh.getRange(1, 1, 1, HEADERS.length).setValues([HEADERS]).setFontWeight('bold').setBackground('#e8f0e3');
     sh.setFrozenRows(1);
-    sh.getRange('K:L').setNumberFormat('@'); // telefoni kao tekst, da ne izgube nulu
   }
   return sh;
 }
@@ -83,7 +83,8 @@ function text_(v) {
 
 function phone_(v) {
   if (!v) return '';
-  return String(v).replace(/[^\d+]/g, '').slice(0, 20); // kolone K:L su tekst (@)
+  // apostrof = Sheets čuva kao tekst (nula na početku i + ostaju), a apostrof se ne prikazuje
+  return "'" + String(v).replace(/[^\d+]/g, '').slice(0, 20);
 }
 
 function out_(msg) {
