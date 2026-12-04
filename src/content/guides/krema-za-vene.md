@@ -64,7 +64,7 @@ Divlji kesten (*Aesculus hippocastanum*) je glavni sastojak većine krema i gelo
 1. **Na usta, kod hronične venske insuficijencije.** Ovo je „dobro utvrđena upotreba“, zasnovana na podacima iz studija i najmanje 10 godina primene u EU. Do poboljšanja može da prođe najmanje četiri nedelje.
 2. **Na usta ili na kožu, kod nelagodnosti i težine u nogama** zbog blagih problema sa venskom cirkulacijom, kao i kod modrica sa lokalnim otokom. Ovo je „tradicionalna upotreba“, zasnovana na dugoj primeni, a ne na čvrstim studijama.
 
-Krema za vene sa kestenom spada u drugu grupu. Prema EMA, ako nema poboljšanja posle dve nedelje ili se tegobe pogoršaju, treba se javiti lekaru. Kod modrica je granica pet dana. Preparati od kestena su namenjeni odraslima, a na kožu ih kod modrica mogu koristiti i adolescenti. Na koži su prijavljene alergijske reakcije.
+Krema za vene sa kestenom spada u drugu grupu. Prema EMA, ako nema poboljšanja posle dve nedelje ili se tegobe pogoršaju, treba se javiti lekaru. Kod modrica je granica pet dana. Preparati od kestena su namenjeni odraslima, a na kožu ih kod modrica mogu koristiti i adolescenti. Na koži su prijavljene alergijske reakcije. Više o samoj biljci, kapsulama i domaćim preparatima pročitajte u vodiču [divlji kesten za vene](/vodici/divlji-kesten-za-vene/).
 
 ## Šta kažu dokazi: krema ili kapsule
 

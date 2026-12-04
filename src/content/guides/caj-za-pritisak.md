@@ -96,7 +96,7 @@ Ove navike pomažu i onima koji već piju lekove, a nekima omoguće da im lekar 
 
 U katalogu imamo dve biljne mešavine iz ove oblasti:
 
-- [Hypertea](/ponude/rs/hypertea/), rinfuz čaj od lista i cveta gloga (30%), hajdučke trave, lista bele imele, korena valerijane, lista breze i šipka. Prema onome što smo gore naveli, to je mešavina za smirenje i srčane tegobe zbog nervoze, a ne zamena za lek.
+- [Hypertea](/srce-i-pritisak/hypertea/), rinfuz čaj od lista i cveta gloga (30%), hajdučke trave, lista bele imele, korena valerijane, lista breze i šipka. Prema onome što smo gore naveli, to je mešavina za smirenje i srčane tegobe zbog nervoze, a ne zamena za lek.
 - [Hyper Drops](/ponude/rs/hyper-drops/), tečni ekstrakt lista sremuša (divljeg belog luka). Sadrži alkohol, pa nije za one koji ga ne smeju unositi.
 
 Ostale proizvode za ovu oblast nađite u kategoriji [srce i pritisak](/srce-i-pritisak/). Pre nego što izaberete bilo koju mešavinu, proverite tačan sastav, upozorenja i proizvođača na deklaraciji.

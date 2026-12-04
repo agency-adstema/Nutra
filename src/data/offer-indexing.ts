@@ -26,6 +26,7 @@ const editorialProductPaths: Readonly<Partial<Record<string, string>>> = {
   goslim: '/mrsavljenje-i-metabolizam/goslim/',
   'u-caps': '/sluh-i-usi/u-caps/',
   prostamid: '/prostata-i-musko-zdravlje/prostamid/',
+  hypertea: '/srce-i-pritisak/hypertea/',
 };
 
 export function editorialCanonicalForOffer(offer: Offer): string | undefined {

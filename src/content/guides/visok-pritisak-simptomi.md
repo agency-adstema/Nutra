@@ -130,7 +130,7 @@ Za biljke i dodatke dokazi su slabi:
 
 U kategoriji [srce i pritisak](/srce-i-pritisak/) opisujemo nekoliko preparata. Nijedan ne snižava pritisak umesto leka. Ako ga birate kao dodatak uz terapiju, uporedite sastav, upozorenja i proizvođača, i pitajte lekara.
 
-- [Hypertea](/ponude/rs/hypertea/) je rinfuz čaj sa listom i cvetom gloga (30%), hajdučkom travom, listom bele imele, korenom valerijane, listom breze i šipkom.
+- [Hypertea](/srce-i-pritisak/hypertea/) je rinfuz čaj sa listom i cvetom gloga (30%), hajdučkom travom, listom bele imele, korenom valerijane, listom breze i šipkom.
 - [Hyper Caps](/ponude/rs/hyper-caps/) su kapsule sa suvim ekstraktom belog luka (250 mg), magnezijumom (75,38 mg, 20% NRV) i vitaminom E.
 - [Hyper Drops](/ponude/rs/hyper-drops/) su kapi sa tečnim ekstraktom lista sremuša (divljeg belog luka) i sadrže alkohol.
 

@@ -79,7 +79,7 @@ Kod alkohola SZO navodi granicu od najviše jednog pića dnevno za žene i dva z
 
 Beli luk je najistraživaniji dodatak ishrani za pritisak. U [meta-analizi 17 studija](https://pubmed.ncbi.nlm.nih.gov/25557383/) dodaci sa belim lukom spustili su gornji pritisak u proseku za oko 3,8 mmHg, a donji za oko 3,4 mmHg, u odnosu na kontrolne grupe. Kod osoba sa visokim pritiskom gornji je bio niži za oko 4,4 mmHg, a kod onih sa normalnim pritiskom pad nije bio značajan.
 
-To je mali efekat, a studije su koristile različite preparate i doze. U katalogu imamo [Hyper Caps](/ponude/rs/hyper-caps/), kapsule sa suvim ekstraktom lukovice belog luka (250 mg), magnezijumom i vitaminom E, i biljnu mešavinu [Hypertea](/ponude/rs/hypertea/) sa glogom. Rezultati iz studija ne prenose se automatski na svaki proizvod, i nijedan od njih ne zamenjuje lek.
+To je mali efekat, a studije su koristile različite preparate i doze. U katalogu imamo [Hyper Caps](/ponude/rs/hyper-caps/), kapsule sa suvim ekstraktom lukovice belog luka (250 mg), magnezijumom i vitaminom E, i biljnu mešavinu [Hypertea](/srce-i-pritisak/hypertea/) sa glogom. Rezultati iz studija ne prenose se automatski na svaki proizvod, i nijedan od njih ne zamenjuje lek.
 
 Koje biljke se nalaze u čajevima za pritisak i šta za njih kažu Cochrane i EMA, opisano je u vodiču [čaj za pritisak](/vodici/caj-za-pritisak/). Ostale proizvode za ovu oblast nađite u kategoriji [srce i pritisak](/srce-i-pritisak/).
 

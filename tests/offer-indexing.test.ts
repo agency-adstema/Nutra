@@ -11,6 +11,7 @@ describe('Indeksiranje kataloga', () => {
     ['goslim', '/mrsavljenje-i-metabolizam/goslim/'],
     ['u-caps', '/sluh-i-usi/u-caps/'],
     ['prostamid', '/prostata-i-musko-zdravlje/prostamid/'],
+    ['hypertea', '/srce-i-pritisak/hypertea/'],
   ])('zadržava ponudu %s, ali u sitemap šalje samo uredničku stranicu', (slug, path) => {
     const offer = getOffer('RS', slug)!;
     expect(isOfferIndexable(offer)).toBe(true);
