@@ -10,7 +10,7 @@ Ako tema u koloni „Linkovi“ vodi na proizvod koji u međuvremenu ima stranic
 
 **Teme o potenciji (dodate 04.12.2026, Ubersuggest RS):** „tablete za potenciju“ ~1.000/mes., „najbolje tablete za potenciju na biljnoj bazi“ ~1.300, „turski med za potenciju“ ~1.000, „gel za potenciju“ ~390 + „u apotekama“ ~480. Pravila: ne pisati da biljni preparat deluje kao lek na recept; lekovi za erekciju (sildenafil, tadalafil) samo uz lekara; obavezno upozorenje za srčane bolesnike i one koji piju nitrate; slaba erekcija može biti rani znak bolesti srca ili šećera (sekcija „Kada lekaru“); za turski med navesti upozorenja regulatora o skrivenim lekovima samo iz izvora koje si otvorio. Linkuj [`/vodici/potencija-prirodno/`](/vodici/potencija-prirodno/) i obrnuto.
 
-Linkovi: `md:` = naša stranica proizvoda (`/zglobovi-i-bolovi/nautubone/`, `/zglobovi-i-bolovi/bonecontrol/`, `/paraziti-i-detoks/parazol/`, `/prostata-i-musko-zdravlje/testoy/`, `/mrsavljenje-i-metabolizam/goslim/`, `/sluh-i-usi/u-caps/`, `/prostata-i-musko-zdravlje/prostamid/`, `/srce-i-pritisak/hypertea/`), ostalo = `/ponude/rs/<slug>/`. Spisak svih stranica proizvoda je u `docs/brend-plan.md`.
+Linkovi: `md:` = naša stranica proizvoda (`/zglobovi-i-bolovi/nautubone/`, `/zglobovi-i-bolovi/bonecontrol/`, `/paraziti-i-detoks/parazol/`, `/prostata-i-musko-zdravlje/testoy/`, `/mrsavljenje-i-metabolizam/goslim/`, `/sluh-i-usi/u-caps/`, `/prostata-i-musko-zdravlje/prostamid/`, `/srce-i-pritisak/hypertea/`, `/koza-kosa-i-nokti/mikoherb/`), ostalo = `/ponude/rs/<slug>/`. Spisak svih stranica proizvoda je u `docs/brend-plan.md`.
 
 | # | Dan | Glavna ključna reč | Radni naslov | Kategorija | Linkovi | Status | Slug |
 |---|---|---|---|---|---|---|---|
@@ -39,8 +39,8 @@ Linkovi: `md:` = naša stranica proizvoda (`/zglobovi-i-bolovi/nautubone/`, `/zg
 | 23 | 1.12. | šećer u krvi posle jela | Šećer u krvi posle jela: koliko je normalno | secer-u-krvi | diatea | objavljeno | secer-u-krvi-posle-jela |
 | 24 | 1.12. | divlji kesten za vene | Divlji kesten za vene: upotreba i upozorenja | vene-i-cirkulacija | varcosin | objavljeno | divlji-kesten-za-vene |
 | 25 | 4.12. | tablete za potenciju | Tablete za potenciju: biljne bez recepta i lekovi na recept | prostata-i-musko-zdravlje | erek-x, omni-potent, md:testoy | objavljeno | tablete-za-potenciju |
-| 26 | 2.12. | sena čaj | Sena čaj: kako deluje i koliko dugo sme da se pije | mrsavljenje-i-metabolizam | goslim | planirano | |
-| 27 | 2.12. | gljivice na noktima prirodni lek | Gljivice na noktima: prirodni lekovi i šta kažu dokazi | koza-kosa-i-nokti | mikoherb | planirano | |
+| 26 | 2.12. | sena čaj | Sena čaj: kako deluje i koliko dugo sme da se pije | mrsavljenje-i-metabolizam | goslim | objavljeno | sena-caj |
+| 27 | 2.12. | gljivice na noktima prirodni lek | Gljivice na noktima: prirodni lekovi i šta kažu dokazi | koza-kosa-i-nokti | md:mikoherb | objavljeno | gljivice-na-noktima-prirodni-lek |
 | 28 | 6.12. | turski med za potenciju | Turski med za potenciju: šta sadrži i zašto može biti rizičan | prostata-i-musko-zdravlje | erek-x, omni-potent | planirano | |
 | 29 | 2.12. | ginko biloba | Ginko biloba: upotreba, dokazi i upozorenja | sluh-i-usi | u-caps | planirano | |
 | 30 | 3.12. | čišćenje creva od parazita | Čišćenje creva od parazita: šta je mit, a šta radi | paraziti-i-detoks | para-clean, md:parazol | planirano | |
@@ -60,7 +60,7 @@ Linkovi: `md:` = naša stranica proizvoda (`/zglobovi-i-bolovi/nautubone/`, `/zg
 | 44 | 7.12. | povišen šećer u krvi simptomi | Povišen šećer u krvi: simptomi koje ne treba ignorisati | secer-u-krvi | gluco-caps | planirano | |
 | 45 | 7.12. | kapilari na nogama | Kapilari na nogama: zašto nastaju i kako se uklanjaju | vene-i-cirkulacija | vasculief | planirano | |
 | 46 | 8.12. | zatvor prirodno | Zatvor (opstipacija): prirodni načini i kada lekaru | — | goslim | planirano | |
-| 47 | 8.12. | gljivice na stopalima | Gljivice na stopalima: lečenje i prevencija | koza-kosa-i-nokti | mikoherb | planirano | |
+| 47 | 8.12. | gljivice na stopalima | Gljivice na stopalima: lečenje i prevencija | koza-kosa-i-nokti | md:mikoherb | planirano | |
 | 48 | 8.12. | lutein za oči | Lutein i zeaksantin za oči: šta kažu dokazi | vid-i-oci | o-caps | planirano | |
 | 49 | 9.12. | parazol ili para caps | Parazol ili Para Caps: razlike u sastavu i upotrebi | paraziti-i-detoks | md:parazol, para-caps | planirano | |
 | 50 | 9.12. | grčka krema za zglobove | Grčka krema za zglobove: šta je i da li pomaže | zglobovi-i-bolovi | md:nautubone | planirano | |
@@ -87,7 +87,7 @@ Linkovi: `md:` = naša stranica proizvoda (`/zglobovi-i-bolovi/nautubone/`, `/zg
 | 71 | 16.12. | predijabetes | Predijabetes: šta znači i šta raditi | secer-u-krvi | dia-caps | planirano | |
 | 72 | 16.12. | hemoroidi krema | Krema za hemoroide: vrste i kako izabrati | — | hemoroclear | planirano | |
 | 73 | 17.12. | go slim easy slim keto tea | Go Slim, Easy Slim ili Keto Tea: razlike | mrsavljenje-i-metabolizam | goslim, easy-slim, keto-tea | planirano | |
-| 74 | 17.12. | gljivice na noktima ruku | Gljivice na noktima ruku: uzroci i lečenje | koza-kosa-i-nokti | mikoherb | planirano | |
+| 74 | 17.12. | gljivice na noktima ruku | Gljivice na noktima ruku: uzroci i lečenje | koza-kosa-i-nokti | md:mikoherb | planirano | |
 | 75 | 17.12. | kako meriti pritisak | Kako pravilno meriti pritisak kod kuće | srce-i-pritisak | hypertea | planirano | |
 | 76 | 18.12. | psa vrednosti | PSA vrednosti: šta znače i kada je povišen | prostata-i-musko-zdravlje | prostamid | planirano | |
 | 77 | 18.12. | hba1c | HbA1c: šta pokazuje i koje su normalne vrednosti | secer-u-krvi | diatea | planirano | |

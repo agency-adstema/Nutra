@@ -12,6 +12,7 @@ describe('Indeksiranje kataloga', () => {
     ['u-caps', '/sluh-i-usi/u-caps/'],
     ['prostamid', '/prostata-i-musko-zdravlje/prostamid/'],
     ['hypertea', '/srce-i-pritisak/hypertea/'],
+    ['mikoherb', '/koza-kosa-i-nokti/mikoherb/'],
   ])('zadržava ponudu %s, ali u sitemap šalje samo uredničku stranicu', (slug, path) => {
     const offer = getOffer('RS', slug)!;
     expect(isOfferIndexable(offer)).toBe(true);
@@ -21,7 +22,7 @@ describe('Indeksiranje kataloga', () => {
   });
 
   it('ostavlja samostalne srpske ponude indeksabilne, bez izmene pravila za BA i HR', () => {
-    const rs = getOffer('RS', 'mikoherb')!;
+    const rs = getOffer('RS', 'nefro-aktiv')!;
     expect(indexableOffers()).toContain(rs);
     expect(editorialCanonicalForOffer(rs)).toBeUndefined();
     for (const geo of ['BA', 'HR'] as const) {

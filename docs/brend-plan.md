@@ -18,6 +18,7 @@ Ritam od 03.12.2026: **1 stranica brenda + 2 vodiča dnevno.** Dnevni zadatak uz
 | u-caps | U Caps | sluh-i-usi | /sluh-i-usi/u-caps/ | 03.12. |
 | prostamid | Prostamid | prostata-i-musko-zdravlje | /prostata-i-musko-zdravlje/prostamid/ | 03.12. |
 | hypertea | Hypertea | srce-i-pritisak | /srce-i-pritisak/hypertea/ | 04.12. |
+| mikoherb | Mikoherb | koza-kosa-i-nokti | /koza-kosa-i-nokti/mikoherb/ | 05.12. |
 
 ## Red (redom kojim se rade)
 
@@ -26,7 +27,6 @@ Slug = slug iz kataloga (`src/data/products.json`, `country: RS`), da bi porudž
 
 | # | Slug | Brend | Kategorija | Napomena | Status |
 |---|---|---|---|---|---|
-| 3 | mikoherb | Mikoherb | koza-kosa-i-nokti | gljivice; LC /ba/ rangira u Srbiji umesto /rs/ | planirano |
 | 4 | varcolex | Varcolex | vene-i-cirkulacija | oblik proveri na LC pre pisanja | planirano |
 | 5 | diatea | Dia Tea | secer-u-krvi | čaj; „ne prekidajte terapiju“ | planirano |
 | 6 | para-caps | Para Caps | paraziti-i-detoks | kapsule | planirano |

@@ -85,7 +85,7 @@ Ograničenja su jasna:
 3. **Dužu upotrebu treba izbegavati.** Prema EMA, duža upotreba može da poremeti ravnotežu vode i soli u telu i da promeni boju sluznice creva.
 4. **Ako tegobe traju ili se pogoršaju**, potrebno je javiti se lekaru ili farmaceutu.
 
-EMA navodi i da mokraća posle ovih biljaka može da postane žuta ili crvenkastosmeđa, što nije štetno. Mršavljenje se u ovim ocenama nigde ne pominje. Laksativ deluje na pražnjenje creva, pa lakši osećaj posle ovakvog čaja ne treba mešati sa mršavljenjem. Laksativi nisu sredstvo za mršavljenje.
+EMA navodi i da mokraća posle ovih biljaka može da postane žuta ili crvenkastosmeđa, što nije štetno. Mršavljenje se u ovim ocenama nigde ne pominje. Laksativ deluje na pražnjenje creva, pa lakši osećaj posle ovakvog čaja ne treba mešati sa mršavljenjem. Laksativi nisu sredstvo za mršavljenje. Kako deluje list sene, koliko dugo sme da se pije i koje su nuspojave, pročitajte u vodiču [sena čaj](/vodici/sena-caj/).
 
 ### Šta NCCIH kaže o dodacima za mršavljenje
 

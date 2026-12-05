@@ -27,6 +27,7 @@ const editorialProductPaths: Readonly<Partial<Record<string, string>>> = {
   'u-caps': '/sluh-i-usi/u-caps/',
   prostamid: '/prostata-i-musko-zdravlje/prostamid/',
   hypertea: '/srce-i-pritisak/hypertea/',
+  mikoherb: '/koza-kosa-i-nokti/mikoherb/',
 };
 
 export function editorialCanonicalForOffer(offer: Offer): string | undefined {
