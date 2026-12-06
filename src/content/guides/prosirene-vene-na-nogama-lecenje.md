@@ -118,7 +118,7 @@ Američki NCCIH upozorava da su sirovo seme, kora, cvet i list divljeg kestena n
 
 U kategoriji [vene i cirkulacija](/vene-i-cirkulacija/) opisujemo dva gela sa ekstraktom divljeg kestena. Oba se nanose na kožu i mogu biti dodatak, a ne zamena za pregled i lečenje.
 
-- [Varcolex](/ponude/rs/varcolex/) sadrži ekstrakt divljeg kestena, ekstrakt hajdučke trave i ulja rimske kamilice, lavande, čempresa, ružmarina i pomorandže.
+- [Varcolex](/vene-i-cirkulacija/varcolex/) sadrži ekstrakt divljeg kestena, ekstrakt hajdučke trave i ulja rimske kamilice, lavande, čempresa, ružmarina i pomorandže.
 - [Varcosin](/ponude/rs/varcosin/) ima iste biljne sastojke: ekstrakt divljeg kestena, ekstrakt hajdučke trave i ulja ružmarina, lavande, čempresa, rimske kamilice i pomorandže.
 
 ### Kome preparati sa kestenom nisu namenjeni

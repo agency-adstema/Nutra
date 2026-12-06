@@ -101,7 +101,7 @@ Rtanjski čaj, kopriva, matičnjak i slične biljke često se nalaze u mešavina
 
 NCCIH upozorava da su u dodacima ishrani za potenciju pronađeni lekovi ili slične supstance koje nisu navedene na deklaraciji. Takvi sastojci mogu da reaguju sa lekovima koje pijete, a uz nitrate mogu da izazovu opasan pad krvnog pritiska.
 
-Američka agencija [FDA](https://www.fda.gov/drugs/medication-health-fraud/public-notification-sexrx-contains-hidden-drug-ingredients) je, na primer, laboratorijski potvrdila da jedan proizvod prodavan kao dodatak ishrani sadrži sildenafil i tadalafil, iako ih nije bilo na pakovanju. FDA navodi da se takvi proizvodi često predstavljaju kao „potpuno prirodni“ i da ne može da ispita svaki proizvod na tržištu. NHS dodaje da mnogi sajtovi prodaju lažne lekove za erekciju, čiji sastav može da se razlikuje od pakovanja do pakovanja.
+Američka agencija [FDA](https://www.fda.gov/drugs/medication-health-fraud/public-notification-sexrx-contains-hidden-drug-ingredients) je, na primer, laboratorijski potvrdila da jedan proizvod prodavan kao dodatak ishrani sadrži sildenafil i tadalafil, iako ih nije bilo na pakovanju. FDA navodi da se takvi proizvodi često predstavljaju kao „potpuno prirodni“ i da ne može da ispita svaki proizvod na tržištu. NHS dodaje da mnogi sajtovi prodaju lažne lekove za erekciju, čiji sastav može da se razlikuje od pakovanja do pakovanja. Slični nalazi postoje i za paste na bazi meda, o čemu pišemo u vodiču [turski med za potenciju](/vodici/turski-med-za-potenciju/).
 
 ### Kako prepoznati rizičan proizvod
 

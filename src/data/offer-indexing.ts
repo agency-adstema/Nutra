@@ -28,6 +28,7 @@ const editorialProductPaths: Readonly<Partial<Record<string, string>>> = {
   prostamid: '/prostata-i-musko-zdravlje/prostamid/',
   hypertea: '/srce-i-pritisak/hypertea/',
   mikoherb: '/koza-kosa-i-nokti/mikoherb/',
+  varcolex: '/vene-i-cirkulacija/varcolex/',
 };
 
 export function editorialCanonicalForOffer(offer: Offer): string | undefined {

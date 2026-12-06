@@ -91,7 +91,7 @@ Zato je realno očekivanje od kreme osećaj lakših i osveženih nogu, a od kaps
 
 U katalogu imamo dva gela za noge sa ekstraktom divljeg kestena:
 
-- [Varcolex](/ponude/rs/varcolex/), 100 ml, sa ekstraktom divljeg kestena i hajdučke trave i uljima rimske kamilice, lavande, čempresa, ružmarina i pomorandže.
+- [Varcolex](/vene-i-cirkulacija/varcolex/), 100 ml, sa ekstraktom divljeg kestena i hajdučke trave i uljima rimske kamilice, lavande, čempresa, ružmarina i pomorandže.
 - [Varcosin](/ponude/rs/varcosin/), sa istim biljnim sastojcima, na podlozi od vode, glicerina i karbomera.
 
 Oba su za spoljnu upotrebu i sadrže parabene i eterična ulja. Udeo ekstrakta kestena nije naveden. Od njih možete očekivati podršku kod teških nogu, a ne smanjenje vena. Ostale proizvode nađite u kategoriji [vene i cirkulacija](/vene-i-cirkulacija/).

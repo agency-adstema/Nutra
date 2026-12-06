@@ -103,7 +103,7 @@ Ako vas uz vene muče i bolovi u zglobovima, pogledajte i vodič [krema za zglob
 
 U katalogu imamo dva gela za noge sa kestenom:
 
-- [Varcolex](/ponude/rs/varcolex/), 100 ml, sa ekstraktom divljeg kestena, ekstraktom hajdučke trave i uljima rimske kamilice, lavande, čempresa, ružmarina i pomorandže, na podlozi od karbomera i glicerina.
+- [Varcolex](/vene-i-cirkulacija/varcolex/), 100 ml, sa ekstraktom divljeg kestena, ekstraktom hajdučke trave i uljima rimske kamilice, lavande, čempresa, ružmarina i pomorandže, na podlozi od karbomera i glicerina.
 - [Varcosin](/ponude/rs/varcosin/), sa istim biljnim sastojcima: ekstrakt divljeg kestena, ekstrakt hajdučke trave i ulja ružmarina, lavande, čempresa, rimske kamilice i pomorandže.
 
 Oba proizvoda sadrže parabene i eterična ulja, a udeo ekstrakta kestena nije naveden u INCI listi. Prema onome što smo naveli gore, od njih možete očekivati podršku kod osećaja teških nogu, a ne uklanjanje vena. Ostale proizvode nađite u kategoriji [vene i cirkulacija](/vene-i-cirkulacija/).

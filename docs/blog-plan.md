@@ -10,7 +10,7 @@ Ako tema u koloni „Linkovi“ vodi na proizvod koji u međuvremenu ima stranic
 
 **Teme o potenciji (dodate 04.12.2026, Ubersuggest RS):** „tablete za potenciju“ ~1.000/mes., „najbolje tablete za potenciju na biljnoj bazi“ ~1.300, „turski med za potenciju“ ~1.000, „gel za potenciju“ ~390 + „u apotekama“ ~480. Pravila: ne pisati da biljni preparat deluje kao lek na recept; lekovi za erekciju (sildenafil, tadalafil) samo uz lekara; obavezno upozorenje za srčane bolesnike i one koji piju nitrate; slaba erekcija može biti rani znak bolesti srca ili šećera (sekcija „Kada lekaru“); za turski med navesti upozorenja regulatora o skrivenim lekovima samo iz izvora koje si otvorio. Linkuj [`/vodici/potencija-prirodno/`](/vodici/potencija-prirodno/) i obrnuto.
 
-Linkovi: `md:` = naša stranica proizvoda (`/zglobovi-i-bolovi/nautubone/`, `/zglobovi-i-bolovi/bonecontrol/`, `/paraziti-i-detoks/parazol/`, `/prostata-i-musko-zdravlje/testoy/`, `/mrsavljenje-i-metabolizam/goslim/`, `/sluh-i-usi/u-caps/`, `/prostata-i-musko-zdravlje/prostamid/`, `/srce-i-pritisak/hypertea/`, `/koza-kosa-i-nokti/mikoherb/`), ostalo = `/ponude/rs/<slug>/`. Spisak svih stranica proizvoda je u `docs/brend-plan.md`.
+Linkovi: `md:` = naša stranica proizvoda (`/zglobovi-i-bolovi/nautubone/`, `/zglobovi-i-bolovi/bonecontrol/`, `/paraziti-i-detoks/parazol/`, `/prostata-i-musko-zdravlje/testoy/`, `/mrsavljenje-i-metabolizam/goslim/`, `/sluh-i-usi/u-caps/`, `/prostata-i-musko-zdravlje/prostamid/`, `/srce-i-pritisak/hypertea/`, `/koza-kosa-i-nokti/mikoherb/`, `/vene-i-cirkulacija/varcolex/`), ostalo = `/ponude/rs/<slug>/`. Spisak svih stranica proizvoda je u `docs/brend-plan.md`.
 
 | # | Dan | Glavna ključna reč | Radni naslov | Kategorija | Linkovi | Status | Slug |
 |---|---|---|---|---|---|---|---|
@@ -41,8 +41,8 @@ Linkovi: `md:` = naša stranica proizvoda (`/zglobovi-i-bolovi/nautubone/`, `/zg
 | 25 | 4.12. | tablete za potenciju | Tablete za potenciju: biljne bez recepta i lekovi na recept | prostata-i-musko-zdravlje | erek-x, omni-potent, md:testoy | objavljeno | tablete-za-potenciju |
 | 26 | 2.12. | sena čaj | Sena čaj: kako deluje i koliko dugo sme da se pije | mrsavljenje-i-metabolizam | goslim | objavljeno | sena-caj |
 | 27 | 2.12. | gljivice na noktima prirodni lek | Gljivice na noktima: prirodni lekovi i šta kažu dokazi | koza-kosa-i-nokti | md:mikoherb | objavljeno | gljivice-na-noktima-prirodni-lek |
-| 28 | 6.12. | turski med za potenciju | Turski med za potenciju: šta sadrži i zašto može biti rizičan | prostata-i-musko-zdravlje | erek-x, omni-potent | planirano | |
-| 29 | 2.12. | ginko biloba | Ginko biloba: upotreba, dokazi i upozorenja | sluh-i-usi | u-caps | planirano | |
+| 28 | 6.12. | turski med za potenciju | Turski med za potenciju: šta sadrži i zašto može biti rizičan | prostata-i-musko-zdravlje | erek-x, omni-potent | objavljeno | turski-med-za-potenciju |
+| 29 | 2.12. | ginko biloba | Ginko biloba: upotreba, dokazi i upozorenja | sluh-i-usi | u-caps | objavljeno | ginko-biloba |
 | 30 | 3.12. | čišćenje creva od parazita | Čišćenje creva od parazita: šta je mit, a šta radi | paraziti-i-detoks | para-clean, md:parazol | planirano | |
 | 31 | 7.12. | gel za potenciju | Gel za potenciju: šta sadrži i šta možete da očekujete | prostata-i-musko-zdravlje | testoy-gel, md:testoy | planirano | |
 | 32 | 3.12. | gavez mast | Gavez mast: upotreba i upozorenja | zglobovi-i-bolovi | md:nautubone | planirano | |

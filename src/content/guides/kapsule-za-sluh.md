@@ -68,7 +68,7 @@ Ginko je glavni sastojak većine kapsula za sluh. [Cochrane pregled iz 2022. god
 
 Autori zaključuju da su korist i rizici ginka kod zujanja u ušima neizvesni. Ginko možda ima mali ili nikakav efekat na težinu i jačinu zujanja. Kvalitet dokaza je nizak do vrlo nizak. Ozbiljna neželjena dejstva nisu prijavljena, ali studije nisu ispitivale šta se dešava kada se ginko uzima uz druge lekove.
 
-[EMA](https://www.ema.europa.eu/en/medicines/herbal/ginkgo-folium) ginko ocenjuje za dve druge namene. Suvi ekstrakt lista ima „dobro utvrđenu upotrebu“ za ublažavanje slabljenja mentalnih sposobnosti povezanog sa starenjem i za kvalitet života odraslih sa blagom demencijom. Usitnjen list se tradicionalno koristi kod osećaja teških nogu i hladnih šaka i stopala koji prate blage probleme sa cirkulacijom. Sluh i zujanje u ušima se u toj oceni ne pominju.
+[EMA](https://www.ema.europa.eu/en/medicines/herbal/ginkgo-folium) ginko ocenjuje za dve druge namene. Suvi ekstrakt lista ima „dobro utvrđenu upotrebu“ za ublažavanje slabljenja mentalnih sposobnosti povezanog sa starenjem i za kvalitet života odraslih sa blagom demencijom. Usitnjen list se tradicionalno koristi kod osećaja teških nogu i hladnih šaka i stopala koji prate blage probleme sa cirkulacijom. Sluh i zujanje u ušima se u toj oceni ne pominju. Više o ovoj biljci, od pamćenja do rizika od krvarenja, pročitajte u vodiču [ginko biloba](/vodici/ginko-biloba/).
 
 ### Cink za sluh
 
