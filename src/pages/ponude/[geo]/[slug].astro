@@ -14,7 +14,7 @@ import ProductSalesPanel from '../../../components/product/ProductSalesPanel.ast
 import ProductComposition from '../../../components/product/ProductComposition.astro';
 import QuotedReviews from '../../../components/product/QuotedReviews.astro';
 import { getLcDetails, lcCheckedAt, lcSourceName } from '../../../data/limitedcharm-details';
-import { editorialCanonicalForOffer, isOfferIndexable } from '../../../data/offer-indexing';
+import { editorialCanonicalForOffer, isOfferIndexable, regionalOfferAlternates } from '../../../data/offer-indexing';
 import offerForms from '../../../data/offer-forms.json';
 import { PUBLIC_ORDER_ENDPOINT, PUBLIC_CATALOG_ORDER_SUBMISSIONS } from 'astro:env/client';
 
@@ -85,7 +85,9 @@ const productInfo = {
 
 <BaseLayout title={seoTitle}
   description={seoDescription}
-  path={path} canonicalPath={editorialPath} noindex={!isOfferIndexable(offer)} breadcrumbs={crumbs} bodyClass="pb-20 lg:pb-0">
+  path={path} canonicalPath={editorialPath} noindex={!isOfferIndexable(offer)}
+  alternateLanguages={isOfferIndexable(offer) && !editorialPath ? regionalOfferAlternates(offer) : []}
+  breadcrumbs={crumbs} bodyClass="pb-20 lg:pb-0">
   <div data-product-page data-product={JSON.stringify(productInfo)}>
     <!-- Product detail hero — consistent split image + sales panel on all three GEOs -->
     <section class="relative overflow-hidden" data-hero>

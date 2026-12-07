@@ -19,7 +19,7 @@ import { getMarket } from '../../config/countries';
 import { site } from '../../config/site';
 import { getExternalReview } from '../../data/external-reviews';
 import { getLcDetails, lcCheckedAt, lcSourceName } from '../../data/limitedcharm-details';
-import { catalogOfferForEditorialPath } from '../../data/offer-indexing';
+import { catalogOfferForEditorialPath, regionalOfferAlternates } from '../../data/offer-indexing';
 import { offerUrl } from '../../data/offers';
 
 export async function getStaticPaths() {
@@ -99,6 +99,7 @@ const productInfo = {
   title={d.seo.title}
   description={d.seo.description}
   path={path}
+  alternateLanguages={catalogOffer ? regionalOfferAlternates(catalogOffer) : []}
   ogImage={d.heroImage}
   ogImageAlt={d.heroImageAlt}
   ogType="product"

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { catalogOfferForEditorialPath, editorialCanonicalForOffer, indexableOffers, isOfferIndexable } from '../src/data/offer-indexing';
+import { catalogOfferForEditorialPath, editorialCanonicalForOffer, indexableOffers, isGeoIndexable, isOfferIndexable, regionalCatalogAlternates, regionalOfferAlternates } from '../src/data/offer-indexing';
 import { getOffer } from '../src/data/offers';
 
 describe('Indeksiranje kataloga', () => {
@@ -23,15 +23,38 @@ describe('Indeksiranje kataloga', () => {
     expect(indexableOffers()).not.toContain(offer);
   });
 
-  it('ostavlja samostalne srpske ponude indeksabilne, bez izmene pravila za BA i HR', () => {
+  it('indeksira aktivne ponude na svim tržištima bez preusmeravanja BA/HR na srpsku stranicu', () => {
     const rs = getOffer('RS', 'nefro-aktiv')!;
     expect(indexableOffers()).toContain(rs);
     expect(editorialCanonicalForOffer(rs)).toBeUndefined();
     for (const geo of ['BA', 'HR'] as const) {
       const offer = getOffer(geo, 'nautubone')!;
-      expect(isOfferIndexable(offer)).toBe(false);
+      expect(isGeoIndexable(geo)).toBe(true);
+      expect(isOfferIndexable(offer)).toBe(true);
       expect(editorialCanonicalForOffer(offer)).toBeUndefined();
-      expect(indexableOffers()).not.toContain(offer);
+      expect(indexableOffers()).toContain(offer);
     }
+  });
+
+  it('povezuje regionalne verzije sa kanonskim URL-ovima i istim povratnim linkovima', () => {
+    const expected = [
+      { hreflang: 'sr-RS', href: '/zglobovi-i-bolovi/nautubone/' },
+      { hreflang: 'sr-BA', href: '/ponude/ba/nautubone/' },
+      { hreflang: 'sr-HR', href: '/ponude/hr/nautubone/' },
+    ];
+    for (const geo of ['RS', 'BA', 'HR'] as const) {
+      expect(regionalOfferAlternates(getOffer(geo, 'nautubone')!)).toEqual(expected);
+    }
+    expect(regionalCatalogAlternates()).toEqual([
+      { hreflang: 'sr-RS', href: '/ponude/rs/' },
+      { hreflang: 'sr-BA', href: '/ponude/ba/' },
+      { hreflang: 'sr-HR', href: '/ponude/hr/' },
+    ]);
+  });
+
+  it('ne indeksira ponudu bez potvrđene dostupnosti u nalogu', () => {
+    const offer = { ...getOffer('HR', 'nautubone')!, slug: 'nepostojeca-ponuda' };
+    expect(isOfferIndexable(offer)).toBe(false);
+    expect(indexableOffers()).not.toContain(offer);
   });
 });

@@ -21,6 +21,8 @@ interface Props {
   path: string;
   /** Kanonska putanja kada druga stranica predstavlja isti proizvod. */
   canonicalPath?: string;
+  /** Kanonske adrese istog sadržaja za različita tržišta. */
+  alternateLanguages?: { hreflang: string; href: string }[];
   ogImage?: ImageMetadata;
   ogImageAlt?: string;
   ogType?: 'website' | 'article' | 'product';
@@ -38,6 +40,7 @@ const {
   description,
   path,
   canonicalPath = path,
+  alternateLanguages = [],
   ogImage,
   ogImageAlt,
   ogType = 'website',
@@ -85,6 +88,9 @@ const graph = {
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {alternateLanguages.map(({ hreflang, href }) => (
+      <link rel="alternate" hreflang={hreflang} href={new URL(href, `${siteUrl}/`).toString()} />
+    ))}
     <meta name="robots" content={robots} />
     <meta name="theme-color" content="#1f4d2b" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />

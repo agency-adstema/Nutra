@@ -2,7 +2,7 @@ import type { APIRoute } from 'astro';
 import { getProducts, getCategories, getGuides, productUrl, categoryUrl, guideUrl } from '../lib/content';
 import { isoDate } from '../lib/format';
 import { getCatalogOffersForCategory } from '../data/offer-categories';
-import { indexableOffers, INDEXED_GEO } from '../data/offer-indexing';
+import { indexableOffers, INDEXED_GEOS } from '../data/offer-indexing';
 import { geoUrl, offerUrl } from '../data/offers';
 
 export const prerender = true;
@@ -33,7 +33,7 @@ export const GET: APIRoute = async ({ site }) => {
     ...products.map((p) => ({ loc: productUrl(p), lastmod: isoDate(p.data.updatedAt) })),
     ...guides.map((g) => ({ loc: guideUrl(g), lastmod: isoDate(g.data.updatedAt) })),
     { loc: '/ponude/' },
-    { loc: geoUrl(INDEXED_GEO) },
+    ...INDEXED_GEOS.map((geo) => ({ loc: geoUrl(geo) })),
     ...indexableOffers().map((o) => ({ loc: offerUrl(o) })),
   ];
 
