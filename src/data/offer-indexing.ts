@@ -1,15 +1,20 @@
 /**
  * Koje stranice kataloga (/ponude/) Google indeksira.
- * zdravica.rs je sajt za Srbiju: indeksiraju se ponude za RS koje su aktivne u partnerskom nalogu.
- * BA i HR ostaju dostupne posetiocima, ali bez indeksiranja (isti proizvodi, druga tržišta — bez hreflang verzija).
+ * Indeksiraju se aktivne ponude za Srbiju, BiH i Hrvatsku.
+ * Srpske uredničke stranice ostaju glavne samo za odgovarajuće RS ponude.
  */
-import { offers, getOffer, type Offer, type OfferGeo } from './offers';
+import { catalogGeoOrder, geoUrl, offerUrl, offers, getOffer, type Offer, type OfferGeo } from './offers';
 import { getOfferDetails } from './offer-details';
 
-export const INDEXED_GEO: OfferGeo = 'RS';
+export const INDEXED_GEOS: readonly OfferGeo[] = catalogGeoOrder;
+const EDITORIAL_GEO: OfferGeo = 'RS';
+
+// The shared storefront copy is currently Serbian Latin in all three markets.
+// Region tags distinguish the market without claiming a translated interface.
+const regionLanguage: Record<OfferGeo, string> = { RS: 'sr-RS', BA: 'sr-BA', HR: 'sr-HR' };
 
 export function isGeoIndexable(geo: OfferGeo): boolean {
-  return geo === INDEXED_GEO;
+  return INDEXED_GEOS.includes(geo);
 }
 
 export function isOfferIndexable(offer: Offer): boolean {
@@ -33,17 +38,31 @@ const editorialProductPaths: Readonly<Partial<Record<string, string>>> = {
 };
 
 export function editorialCanonicalForOffer(offer: Offer): string | undefined {
-  return isOfferIndexable(offer) && Object.hasOwn(editorialProductPaths, offer.slug)
+  return offer.geo === EDITORIAL_GEO && isOfferIndexable(offer) && Object.hasOwn(editorialProductPaths, offer.slug)
     ? editorialProductPaths[offer.slug]
     : undefined;
 }
 
 export function catalogOfferForEditorialPath(path: string): Offer | undefined {
   const match = Object.entries(editorialProductPaths).find(([, editorialPath]) => editorialPath === path);
-  const offer = match ? getOffer(INDEXED_GEO, match[0]) : undefined;
+  const offer = match ? getOffer(EDITORIAL_GEO, match[0]) : undefined;
   return offer && isOfferIndexable(offer) ? offer : undefined;
 }
 
 export function indexableOffers(): Offer[] {
   return offers.filter((offer) => isOfferIndexable(offer) && !editorialCanonicalForOffer(offer));
+}
+
+export function regionalCatalogAlternates(): Array<{ hreflang: string; href: string }> {
+  return INDEXED_GEOS.map((geo) => ({ hreflang: regionLanguage[geo], href: geoUrl(geo) }));
+}
+
+export function regionalOfferAlternates(offer: Offer): Array<{ hreflang: string; href: string }> {
+  const alternates = INDEXED_GEOS.flatMap((geo) => {
+    const localOffer = getOffer(geo, offer.slug);
+    if (!localOffer || !isOfferIndexable(localOffer)) return [];
+    return [{ hreflang: regionLanguage[geo], href: editorialCanonicalForOffer(localOffer) ?? offerUrl(localOffer) }];
+  });
+  // A single URL has no regional counterpart to link to.
+  return alternates.length > 1 ? alternates : [];
 }
