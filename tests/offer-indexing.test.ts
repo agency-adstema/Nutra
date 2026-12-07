@@ -14,6 +14,7 @@ describe('Indeksiranje kataloga', () => {
     ['hypertea', '/srce-i-pritisak/hypertea/'],
     ['mikoherb', '/koza-kosa-i-nokti/mikoherb/'],
     ['varcolex', '/vene-i-cirkulacija/varcolex/'],
+    ['diatea', '/secer-u-krvi/diatea/'],
   ])('zadržava ponudu %s, ali u sitemap šalje samo uredničku stranicu', (slug, path) => {
     const offer = getOffer('RS', slug)!;
     expect(isOfferIndexable(offer)).toBe(true);

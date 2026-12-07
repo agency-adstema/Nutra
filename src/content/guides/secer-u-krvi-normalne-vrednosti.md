@@ -123,7 +123,7 @@ Biljke iz čajeva za šećer i šta za njih kaže Evropska agencija za lekove op
 
 U kategoriji [šećer u krvi](/secer-u-krvi/) opisujemo nekoliko preparata. Nijedan ne snižava šećer umesto leka. Ako ih birate kao dodatak, uporedite sastav i upozorenja i pitajte lekara.
 
-- [Diatea](/ponude/rs/diatea/) je rinfuz čaj od mahune pasulja, lista borovnice, ploda kleke, lista breze, ploda divlje jabuke, korena peršuna i kore cimeta (*Cinnamomum cassia*).
+- [Diatea](/secer-u-krvi/diatea/) je rinfuz čaj od mahune pasulja, lista borovnice, ploda kleke, lista breze, ploda divlje jabuke, korena peršuna i kore cimeta (*Cinnamomum cassia*).
 - [Dia Drops](/ponude/rs/dia-drops/) su kapi sa ekstraktima pasuljevine, lista koprive, lista borovnice, lista breze i herbe belog pelina. Sadrže alkohol.
 
 ### Kome nisu namenjeni

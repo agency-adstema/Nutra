@@ -117,7 +117,7 @@ Ove navike pomažu i onima koji već piju lekove. SZO među lekovima koji se kor
 
 U katalogu imamo dve biljne mešavine iz ove oblasti:
 
-- [Diatea](/ponude/rs/diatea/), rinfuz čaj od mahune pasulja, lista borovnice, ploda kleke, lista breze, ploda divlje jabuke, korena peršuna i kore cimeta (*Cinnamomum cassia*). Prema onome što smo gore naveli, mahuna pasulja, breza i kleka imaju ocene EMA za mokraćne puteve, a ne za šećer. Cimet u mešavini je kasija, pa važi upozorenje o kumarinu.
+- [Diatea](/secer-u-krvi/diatea/), rinfuz čaj od mahune pasulja, lista borovnice, ploda kleke, lista breze, ploda divlje jabuke, korena peršuna i kore cimeta (*Cinnamomum cassia*). Prema onome što smo gore naveli, mahuna pasulja, breza i kleka imaju ocene EMA za mokraćne puteve, a ne za šećer. Cimet u mešavini je kasija, pa važi upozorenje o kumarinu.
 - [Dia Drops](/ponude/rs/dia-drops/), kapi sa ekstraktima pasuljevine, lista koprive, lista borovnice, lista breze i herbe belog pelina. Sadrže alkohol, pa nisu za one koji ga ne smeju unositi.
 
 Ostale proizvode za ovu oblast nađite u kategoriji [šećer u krvi](/secer-u-krvi/). Pre nego što izaberete bilo koju mešavinu, proverite tačan sastav, upozorenja i proizvođača na deklaraciji, i dogovorite se sa lekarom.

@@ -103,7 +103,7 @@ NCCIH upozorava da su mnogi dodaci ishrani za „mušku snagu“ zagađeni lekov
 
 [NHS](https://www.nhs.uk/conditions/erection-problems-erectile-dysfunction/) upozorava i da mnogi sajtovi prodaju lažne lekove za erekciju. Sastav takvih proizvoda može da se razlikuje od pakovanja do pakovanja. Zato je najbolje da pre kupovine preko interneta razgovarate sa lekarom.
 
-Ako navike nisu dovoljne, lekar može da propiše lekove iz grupe PDE-5 inhibitora (na primer sildenafil ili tadalafil), predloži vakuum pumpu ili savetovanje kod psihologa. Ove lekove uzimajte samo uz recept i savet lekara. Razliku između ovih lekova i biljnih preparata objašnjavamo u vodiču [tablete za potenciju](/vodici/tablete-za-potenciju/).
+Ako navike nisu dovoljne, lekar može da propiše lekove iz grupe PDE-5 inhibitora (na primer sildenafil ili tadalafil), predloži vakuum pumpu ili savetovanje kod psihologa. Ove lekove uzimajte samo uz recept i savet lekara. Razliku između ovih lekova i biljnih preparata objašnjavamo u vodiču [tablete za potenciju](/vodici/tablete-za-potenciju/). Šta možete da očekujete od krema i gelova, pročitajte u vodiču [gel za potenciju](/vodici/gel-za-potenciju/).
 
 ## Gotovi preparati za potenciju: kako ih uporediti
 
