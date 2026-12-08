@@ -70,7 +70,7 @@ Britanski NICE u smernicama za artrozu iz 2022. godine kaže da se kod artroze k
 
 ### Biljne kreme
 
-EMA je za [koren gaveza](https://www.ema.europa.eu/en/medicines/herbal/symphyti-radix) zaključila da se biljni lekovi sa njim mogu koristiti kod manjih uganuća i modrica, na osnovu duge upotrebe. Namenjeni su odraslima, za kratku upotrebu. Gavez sadrži pirolizidinske alkaloide, pa se ne nanosi na oštećenu kožu.
+EMA je za [koren gaveza](https://www.ema.europa.eu/en/medicines/herbal/symphyti-radix) zaključila da se biljni lekovi sa njim mogu koristiti kod manjih uganuća i modrica, na osnovu duge upotrebe. Namenjeni su odraslima, za kratku upotrebu. Gavez sadrži pirolizidinske alkaloide, pa se ne nanosi na oštećenu kožu. Studije za koleno i leđa i pravila nanošenja opisali smo u vodiču [gavez mast: za šta je dobra](/vodici/gavez-mast/).
 
 Za [cvet arnike](https://www.ema.europa.eu/en/medicines/herbal/arnicae-flos) EMA navodi tradicionalnu upotrebu kod modrica, uganuća i lokalnog bola u mišićima, kod odraslih i dece starije od 12 godina. Arnika kod nekih ljudi izaziva alergiju: svrab, crvenilo ili ekcem.
 

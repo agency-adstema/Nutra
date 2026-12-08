@@ -129,7 +129,7 @@ Ako ipak birate gotov proizvod iz kategorije [paraziti i detoks](/paraziti-i-det
 3. **Proizvođač ili uvoznik** sa adresom u Srbiji.
 4. **Obećanja.** Rečenice tipa „očistite telo od parazita za 7 dana“ znače da je reklama ispred dokaza.
 
-Na sajtu opisujemo dva takva proizvoda. [Parazol čaj](/paraziti-i-detoks/parazol/) je mešavina lista masline, vranilove trave (origana), ploda anisa, timijana i lista nane. [Para Caps](/ponude/rs/para-caps/) sadrži suvi ekstrakt lista oraha, pupoljka karanfilića i lukovice belog luka. Ni za jedan od njih ne tvrdimo da uklanja parazite.
+Na sajtu opisujemo dva takva proizvoda. [Parazol čaj](/paraziti-i-detoks/parazol/) je mešavina lista masline, vranilove trave (origana), ploda anisa, timijana i lista nane. [Para Caps](/paraziti-i-detoks/para-caps/) sadrži suvi ekstrakt lista oraha, pupoljka karanfilića i lukovice belog luka. Ni za jedan od njih ne tvrdimo da uklanja parazite.
 
 ### Kome biljni preparati nisu namenjeni
 

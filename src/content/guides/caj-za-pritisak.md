@@ -67,7 +67,7 @@ Hibiskus je crveni, kiselkast čaj od čašica cveta. To je biljka sa najviše i
 
 ### Glogov čaj za pritisak
 
-Glog je najpoznatija biljka „za srce“ kod nas. [EMA](https://www.ema.europa.eu/en/medicines/herbal/crataegi-folium-cum-flore) za list i cvet gloga navodi tradicionalnu upotrebu kod privremenih srčanih tegoba zbog nervoze, kao što je lupanje srca, i to tek pošto lekar isključi ozbiljne uzroke. Navodi ga i kod blagog stresa i za lakši san. Visok pritisak se u toj oceni ne pominje. Ako tegobe traju duže od dve nedelje ili se pogoršaju, potreban je lekar.
+Glog je najpoznatija biljka „za srce“ kod nas. [EMA](https://www.ema.europa.eu/en/medicines/herbal/crataegi-folium-cum-flore) za list i cvet gloga navodi tradicionalnu upotrebu kod privremenih srčanih tegoba zbog nervoze, kao što je lupanje srca, i to tek pošto lekar isključi ozbiljne uzroke. Navodi ga i kod blagog stresa i za lakši san. Visok pritisak se u toj oceni ne pominje. Ako tegobe traju duže od dve nedelje ili se pogoršaju, potreban je lekar. Novije studije i oprez uz lekove opisali smo u vodiču [glog za srce i pritisak](/vodici/glog-za-srce/).
 
 ## Da li čaj za visok pritisak može da zameni lek?
 

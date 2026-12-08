@@ -138,7 +138,7 @@ Najčešće se preporučuju karanfilić, beli luk, pelin, orah i semenke bundeve
 
 U kategoriji [paraziti i detoks](/paraziti-i-detoks/) opisujemo nekoliko biljnih proizvoda. Ni za jedan ne tvrdimo da čisti creva od parazita:
 
-- [Para Caps](/ponude/rs/para-caps/) su kapsule sa suvim ekstraktima lista oraha, pupoljka karanfilića i lukovice belog luka.
+- [Para Caps](/paraziti-i-detoks/para-caps/) su kapsule sa suvim ekstraktima lista oraha, pupoljka karanfilića i lukovice belog luka.
 - [Parazol čaj](/paraziti-i-detoks/parazol/) je mešavina lista masline, vranilove trave, anisa, timijana i nane.
 
 Gledajte pun sastav sa latinskim nazivima, upozorenja i podatke o proizvođaču. NCCIH navodi da su američke agencije FDA i FTC preduzimale mere protiv više firmi koje prodaju proizvode za detoks, između ostalog zbog skrivenih sastojaka i lažnih tvrdnji o lečenju ozbiljnih bolesti. Obećanje u broju dana je razlog za oprez.

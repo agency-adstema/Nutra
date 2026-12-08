@@ -105,7 +105,7 @@ Ako posle čaja osetite mučninu, vrtoglavicu, nemir ili osip, prekinite i javit
 Mnoge mešavine „za parazite“ uopšte ne sadrže pelin, pa uvek pročitajte deklaraciju. Na sajtu opisujemo dva proizvoda iz kategorije [paraziti i detoks](/paraziti-i-detoks/):
 
 - [Parazol čaj](/paraziti-i-detoks/parazol/) je mešavina lista masline, origana, anisa, timijana i nane. Pelin ne sadrži.
-- [Para Caps](/ponude/rs/para-caps/) su kapsule sa ekstraktom lista oraha, karanfilića i belog luka.
+- [Para Caps](/paraziti-i-detoks/para-caps/) su kapsule sa ekstraktom lista oraha, karanfilića i belog luka.
 
 Ni za jedan od ovih proizvoda ne tvrdimo da uklanja parazite. Mogu da prijaju kod nadimanja i lošeg varenja, a širi pregled biljaka iz ovakvih mešavina je u vodiču [čaj za parazite](/vodici/caj-za-parazite/).
 

@@ -113,7 +113,7 @@ Ako ipak birate gotovu mešavinu, na primer da biste ublažili tegobe sa varenje
 3. **Proizvođač ili uvoznik.** Na pakovanju treba da stoje naziv firme i adresa u Srbiji.
 4. **Obećanja.** Rečenice tipa „očistite organizam od parazita za 7 dana“ znače da je reklama ispred dokaza.
 
-Na našem sajtu detaljno opisujemo [Parazol čaj](/paraziti-i-detoks/parazol/), mešavinu lista masline, origana, anisa, timijana i nane. Tu su sastav, upotreba i cena. Za one koji ne vole čaj, u katalogu je i [Para Caps](/ponude/rs/para-caps/), kapsula sa ekstraktom lista oraha, karanfilića i belog luka. Ni za jedan od ovih proizvoda ne tvrdimo da uklanja parazite.
+Na našem sajtu detaljno opisujemo [Parazol čaj](/paraziti-i-detoks/parazol/), mešavinu lista masline, origana, anisa, timijana i nane. Tu su sastav, upotreba i cena. Za one koji ne vole čaj, u katalogu je i [Para Caps](/paraziti-i-detoks/para-caps/), kapsula sa ekstraktom lista oraha, karanfilića i belog luka. Ni za jedan od ovih proizvoda ne tvrdimo da uklanja parazite.
 
 ## Kome čaj za parazite nije namenjen
 

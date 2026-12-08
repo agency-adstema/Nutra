@@ -35,6 +35,7 @@ const editorialProductPaths: Readonly<Partial<Record<string, string>>> = {
   mikoherb: '/koza-kosa-i-nokti/mikoherb/',
   varcolex: '/vene-i-cirkulacija/varcolex/',
   diatea: '/secer-u-krvi/diatea/',
+  'para-caps': '/paraziti-i-detoks/para-caps/',
 };
 
 export function editorialCanonicalForOffer(offer: Offer): string | undefined {
