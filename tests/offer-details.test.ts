@@ -43,6 +43,17 @@ describe('Partner product sheets integrated into Nutra', () => {
     expect(getOfferDetails('HR','cy-relief')?.usage).toBeNull();
   });
 
+  it('keeps TestoY capsules, TestoY Gel and Erek X packaging separate', () => {
+    expect(getOfferImage(getOfferDetails('RS', 'testoy'))).toBe('/images/products/testoy-kapsule-rs-20261208.webp');
+    expect(getOfferImage(getOfferDetails('HR', 'testoy'))).toBe('/images/products/testoy-kapsule-hr-20261208.webp');
+    for (const geo of ['RS', 'BA', 'HR'] as const) {
+      expect(getOfferImage(getOfferDetails(geo, 'testoy-gel'))).toBe('/images/products/testoy-gel-93a95b7fead6.webp');
+    }
+    for (const geo of ['RS', 'BA'] as const) {
+      expect(getOfferImage(getOfferDetails(geo, 'erek-x'))).toBe('/images/products/erek-x-1353eefc0ef7.webp');
+    }
+  });
+
   it('maps each photo to exact supplied partner domain (not another offer)', () => {
     for(const d of offerDetails) {
       const url = getOfferImage(d);

@@ -36,10 +36,12 @@ export function getOfferDetails(geo: OfferGeo, slug: string): OfferDetails | und
  * Never hotlink products from the MonadLead API domain.
  */
 export function getOfferImage(details: OfferDetails | undefined): string | null {
-  // Ručno izabrana slika pakovanja (public/images/products) ima prednost, za sve zemlje.
-  const override = details && (imageOverrides as Record<string, string>)[details.slug];
-  if (override) return override;
-  if (!details?.imageUrl) return null;
+  if (!details) return null;
   const key = `${details.country}/${details.slug}`;
+  // Prefer a market-specific image, then an exact product slug. Never match prefixes.
+  const overrides = imageOverrides as Record<string, string>;
+  const override = overrides[key] ?? overrides[details.slug];
+  if (override) return override;
+  if (!details.imageUrl) return null;
   return (manifest as Record<string,string>)[key] ?? null;
 }
