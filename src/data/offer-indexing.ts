@@ -36,6 +36,7 @@ const editorialProductPaths: Readonly<Partial<Record<string, string>>> = {
   varcolex: '/vene-i-cirkulacija/varcolex/',
   diatea: '/secer-u-krvi/diatea/',
   'para-caps': '/paraziti-i-detoks/para-caps/',
+  'pro-caps': '/prostata-i-musko-zdravlje/pro-caps/',
 };
 
 export function editorialCanonicalForOffer(offer: Offer): string | undefined {
