@@ -22,6 +22,7 @@ Ritam od 03.12.2026: **1 stranica brenda + 2 vodiča dnevno.** Dnevni zadatak uz
 | varcolex | Varcolex | vene-i-cirkulacija | /vene-i-cirkulacija/varcolex/ | 06.12. |
 | diatea | Diatea (Dia Tea) | secer-u-krvi | /secer-u-krvi/diatea/ | 07.12. |
 | para-caps | Para Caps | paraziti-i-detoks | /paraziti-i-detoks/para-caps/ | 08.12. |
+| pro-caps | Pro Caps | prostata-i-musko-zdravlje | /prostata-i-musko-zdravlje/pro-caps/ | 10.12. |
 
 ## Red (redom kojim se rade)
 
@@ -30,7 +31,6 @@ Slug = slug iz kataloga (`src/data/products.json`, `country: RS`), da bi porudž
 
 | # | Slug | Brend | Kategorija | Napomena | Status |
 |---|---|---|---|---|---|
-| 7 | pro-caps | Pro Caps | prostata-i-musko-zdravlje | kapsule | planirano |
 | 8 | hyper-caps | Hyper Caps | srce-i-pritisak | kapsule | planirano |
 | 9 | dia-caps | Dia Caps | secer-u-krvi | kapsule | planirano |
 | 10 | mikotea | Mikotea | koza-kosa-i-nokti | čaj; gljivice | planirano |

@@ -162,3 +162,5 @@ Prema NIDDK, odmah potražite pomoć ako:
 MedlinePlus kao razloge za hitan pregled navodi i mnogo manju količinu mokraće nego inače, bol u leđima, boku ili stomaku, kao i gnoj u mokraći.
 
 Na redovan pregled idite ako imate osećaj da bešika nije prazna posle mokrenja, ako tegobe ometaju san ili posao, ili ako mere koje ste sami preduzeli ne pomažu ni posle dva meseca. Ako se ne prati, BPH može da dovede do zadržavanja mokraće, infekcija, kamena u bešici i oštećenja bubrega, pa je bolje da se javite ranije nego kasnije.
+
+Za sledeći korak pogledajte vodič [uvećana prostata: kada se prati, a kada se leči?](/vodici/uvecana-prostata-lecenje/).

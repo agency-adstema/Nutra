@@ -47,8 +47,8 @@ Linkovi: `md:` = naša stranica proizvoda (`/zglobovi-i-bolovi/nautubone/`, `/zg
 | 31 | 7.12. | gel za potenciju | Gel za potenciju: šta sadrži i šta možete da očekujete | prostata-i-musko-zdravlje | testoy-gel, md:testoy | objavljeno | gel-za-potenciju |
 | 32 | 3.12. | gavez mast | Gavez mast: upotreba i upozorenja | zglobovi-i-bolovi | md:nautubone | objavljeno | gavez-mast |
 | 33 | 3.12. | glog za srce | Glog za srce i pritisak: upotreba i upozorenja | srce-i-pritisak | hypertea | objavljeno | glog-za-srce |
-| 34 | 4.12. | uvećana prostata lečenje | Uvećana prostata: lečenje lekovima, biljkama i operacijom | prostata-i-musko-zdravlje | prostamid | planirano | |
-| 35 | 4.12. | čaj od cimeta za šećer | Cimet za šećer u krvi: šta kažu studije | secer-u-krvi | diatea | planirano | |
+| 34 | 4.12. | uvećana prostata lečenje | Uvećana prostata: lečenje lekovima, biljkama i operacijom | prostata-i-musko-zdravlje | prostamid | objavljeno | uvecana-prostata-lecenje |
+| 35 | 4.12. | čaj od cimeta za šećer | Cimet za šećer u krvi: šta kažu studije | secer-u-krvi | diatea | objavljeno | cimet-za-secer-u-krvi |
 | 36 | 4.12. | teške i otečene noge | Teške i otečene noge: uzroci i šta pomaže | vene-i-cirkulacija | varcolex | planirano | |
 | 37 | 5.12. | čaj za mršavljenje stomaka | Čaj za mršavljenje stomaka: istina o ravnom stomaku | mrsavljenje-i-metabolizam | slim-ease, keto-tea | planirano | |
 | 38 | 5.12. | opadanje kose kod žena | Opadanje kose kod žena: uzroci i šta pomaže | koza-kosa-i-nokti | lossless | planirano | |
