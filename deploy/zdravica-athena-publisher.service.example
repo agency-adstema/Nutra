@@ -1,0 +1,21 @@
+[Unit]
+Description=Zdravica ready-text publication receiver for Athena
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+LoadCredential=athena:/etc/zdravica-athena/athena-secret
+LoadCredential=github:/etc/zdravica-athena/github-token
+ExecStart=/usr/bin/python3 /usr/local/lib/zdravica-athena/zdravica-athena-publisher.py
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+
+[Install]
+WantedBy=multi-user.target

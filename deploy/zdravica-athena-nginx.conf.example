@@ -1,0 +1,12 @@
+# Include only inside the existing HTTPS server block for zdravica.rs.
+# This is an exact sibling of the existing order/API locations, not a replacement.
+location = /api/blog/publish {
+    limit_except POST { deny all; }
+    client_max_body_size 2200000;
+    proxy_request_buffering on;
+    proxy_http_version 1.1;
+    proxy_set_header Host zdravica.rs;
+    proxy_set_header X-Athena-Secret $http_x_athena_secret;
+    proxy_read_timeout 100s;
+    proxy_pass http://127.0.0.1:4388;
+}
