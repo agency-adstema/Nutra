@@ -146,3 +146,5 @@ MedlinePlus kao samopomoć kod proširenih vena savetuje sledeće:
 Prema MedlinePlus-u, javite se lekaru ako su proširene vene bolne, ako se pogoršavaju ili se ne popravljaju uz samopomoć. Bez odlaganja se javite ako imate nagli porast bola ili otoka, temperaturu, crvenilo noge ili rane na nogama koje ne zarastaju.
 
 NICE upućivanje vaskularnom hirurgu predviđa kod proširenih vena koje daju tegobe, promena na koži potkolenice kao što su prebojavanje ili ekcem, tvrdih i bolnih površinskih vena (upala vene), rane ispod kolena koja ne zarasta 2 nedelje i ranije zarasle venske rane.
+
+Ako još ne znate zbog čega vam otiču noge, pogledajte kako da [zakažete pregled za teške i otečene noge i pripremite podatke za lekara](/vodici/teske-i-otecene-noge/).
