@@ -57,6 +57,8 @@ warnings:
   - Ako tegobe traju duže od 2 nedelje, obratite se lekaru.
 
 faq:
+  - q: Da li je Parazol čaj ili kapsule?
+    a: U ponudi Moje Zdravice za Srbiju Parazol je biljni čaj u rinfuzi, u pakovanju od 50 g. Na ovoj stranici ne nudimo Parazol kapsule.
   - q: Da li Parazol leči parazite?
     a: Ne postoje dokazi koje smo mogli da proverimo da ovaj preparat leči parazitske infekcije. Potvrđene infekcije leče se lekovima koje propisuje lekar.
   - q: Koja je cena Parazola?
