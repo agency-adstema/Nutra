@@ -67,7 +67,10 @@ try {
   const events = [];
   const details = [];
   await page.exposeFunction('__e2eEvent', (e) => { events.push(e.event); details.push(e); });
-  await page.addInitScript(() => window.addEventListener('bk:track', (e) => window.__e2eEvent(e.detail)));
+  await page.addInitScript(() => {
+    localStorage.setItem('bk_consent', JSON.stringify({ analytics: true, v: 1 }));
+    window.addEventListener('bk:track', (e) => window.__e2eEvent(e.detail));
+  });
 
   // 1) Validacija u browseru
   await page.goto(`http://127.0.0.1:${LIVE_PORT}${PRODUCT}?utm_source=google&utm_medium=cpc&gclid=E2E-GCLID`);
