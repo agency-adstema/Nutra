@@ -49,10 +49,24 @@ export function loadAnalytics(): void {
     const referrer = new URL(document.referrer);
     if (referrer.origin !== location.origin && /^https?:$/.test(referrer.protocol)) externalReferrer = referrer.origin + '/';
   } catch { /* empty or malformed referrer */ }
+  const pagePath = location.pathname === '/' ? '/'
+    : /^\/ponude\//.test(location.pathname) ? '/offer/'
+    : /^\/vodici\//.test(location.pathname) ? '/guide/'
+    : document.querySelector('[data-product-page]') ? '/product/'
+    : '/site/';
+  const query = new URLSearchParams(location.search);
+  const knownSource = /^(google|bing|facebook|instagram|meta|youtube|tiktok|newsletter)$/;
+  const knownMedium = /^(organic|cpc|ppc|paid|paid_social|social|email|affiliate|referral)$/;
+  const source = (query.get('utm_source') ?? '').toLowerCase();
+  const medium = (query.get('utm_medium') ?? '').toLowerCase();
+  const campaign = knownSource.test(source) && knownMedium.test(medium)
+    ? { campaign_source: source, campaign_medium: medium } : {};
   window.gtag('set', {
-    page_location: location.origin + (location.pathname === '/' ? '/' : '/site/'),
+    page_location: location.origin + pagePath,
     page_title: 'Moja Zdravica',
-    page_referrer: externalReferrer,
+    page_referrer: externalReferrer || location.origin + '/',
+    ignore_referrer: !externalReferrer,
+    ...campaign,
   });
   const s = document.createElement('script');
   s.async = true;
