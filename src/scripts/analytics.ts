@@ -1,7 +1,7 @@
 /**
  * GA4 / GTM — učitava se tek posle saglasnosti. Događaji ne sadrže lične podatke.
  * Događaji: view_item, select_item, video_start, video_complete, begin_checkout,
- *           generate_lead, form_error, click_phone
+ *           order_submit, generate_lead, form_error, click_phone
  */
 import { hasAnalyticsConsent } from './consent';
 
@@ -28,7 +28,7 @@ function cleanParams(params: Params): Params {
 
 export function loadAnalytics(): void {
   const cfg = window.__bk;
-  if (!cfg || cfg.loaded || (!cfg.ga4Id && !cfg.gtmId)) return;
+  if (!hasAnalyticsConsent() || !cfg || cfg.loaded || (!cfg.ga4Id && !cfg.gtmId)) return;
   cfg.loaded = true;
   window.dataLayer = window.dataLayer || [];
   window.gtag = function gtag() {
@@ -42,6 +42,32 @@ export function loadAnalytics(): void {
     analytics_storage: 'granted',
   });
 
+  // This is a health-products site. Prevent the base tag from sending raw paths,
+  // query strings, titles or referring URLs. Keep only a non-sensitive external origin.
+  let externalReferrer = '';
+  try {
+    const referrer = new URL(document.referrer);
+    if (referrer.origin !== location.origin && /^https?:$/.test(referrer.protocol)) externalReferrer = referrer.origin + '/';
+  } catch { /* empty or malformed referrer */ }
+  const pagePath = location.pathname === '/' ? '/'
+    : /^\/ponude\//.test(location.pathname) ? '/offer/'
+    : /^\/vodici\//.test(location.pathname) ? '/guide/'
+    : document.querySelector('[data-product-page]') ? '/product/'
+    : '/site/';
+  const query = new URLSearchParams(location.search);
+  const knownSource = /^(google|bing|facebook|instagram|meta|youtube|tiktok|newsletter)$/;
+  const knownMedium = /^(organic|cpc|ppc|paid|paid_social|social|email|affiliate|referral)$/;
+  const source = (query.get('utm_source') ?? '').toLowerCase();
+  const medium = (query.get('utm_medium') ?? '').toLowerCase();
+  const campaign = knownSource.test(source) && knownMedium.test(medium)
+    ? { campaign_source: source, campaign_medium: medium } : {};
+  window.gtag('set', {
+    page_location: location.origin + pagePath,
+    page_title: 'Moja Zdravica',
+    page_referrer: externalReferrer || location.origin + '/',
+    ignore_referrer: !externalReferrer,
+    ...campaign,
+  });
   const s = document.createElement('script');
   s.async = true;
   if (cfg.gtmId) {
@@ -62,16 +88,34 @@ export function track(event: string, params: Params = {}): void {
   if (window.__bk?.env !== 'production') console.debug('[analytics]', event, p);
   if (!hasAnalyticsConsent()) return;
   const cfg = window.__bk;
+  if (cfg && !cfg.loaded) loadAnalytics();
   if (!cfg?.ga4Id && !cfg?.gtmId) return;
   window.dataLayer = window.dataLayer || [];
-  if (cfg.gtmId) window.dataLayer.push({ event, ...p });
-  else window.gtag?.('event', event, p);
+  if (cfg.gtmId) window.dataLayer.push({ event, ...ga4Params(event, p) });
+  else window.gtag?.('event', event, ga4Params(event, p));
+}
+
+function ga4Params(event: string, params: Params): Params {
+  const geo = typeof params.geo === 'string' && /^(RS|BA|HR|ME|XK)$/.test(params.geo) ? params.geo : undefined;
+  if (event === 'form_error') return cleanParams({
+    geo, error_type: params.error_type, error_field: params.error_field,
+    error_code: params.error_code, http_status: params.http_status,
+  });
+  if (event === 'generate_lead') return cleanParams({ geo, lead_source: 'order_form' });
+  return cleanParams({ geo });
 }
 
 export function initGlobalTracking(): void {
   if (hasAnalyticsConsent()) loadAnalytics();
   window.addEventListener('bk:consent', (e) => {
-    if ((e as CustomEvent).detail?.analytics) loadAnalytics();
+    const granted = (e as CustomEvent).detail?.analytics === true;
+    if (granted && !window.__bk?.loaded) loadAnalytics();
+    else if (window.__bk?.loaded) window.gtag?.('consent', 'update', {
+      analytics_storage: granted ? 'granted' : 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+    });
   });
 
   document.addEventListener('click', (e) => {

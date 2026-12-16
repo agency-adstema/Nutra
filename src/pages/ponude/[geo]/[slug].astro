@@ -76,6 +76,7 @@ const faq = [
   { q: 'Koji broj telefona treba uneti?', a: `Primer broja za tržište ${info.name}: ${market.phone.example}.` },
 ];
 const productInfo = {
+  geo: offer.geo,
   slug: `${offer.geo.toLowerCase()}-${offer.slug}`,
   name: offer.name,
   category: offer.verticals.join(','),

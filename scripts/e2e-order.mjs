@@ -65,8 +65,12 @@ try {
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
   const page = await ctx.newPage();
   const events = [];
-  await page.exposeFunction('__e2eEvent', (e) => events.push(e));
-  await page.addInitScript(() => window.addEventListener('bk:track', (e) => window.__e2eEvent(e.detail.event)));
+  const details = [];
+  await page.exposeFunction('__e2eEvent', (e) => { events.push(e.event); details.push(e); });
+  await page.addInitScript(() => {
+    localStorage.setItem('bk_consent', JSON.stringify({ analytics: true, v: 1 }));
+    window.addEventListener('bk:track', (e) => window.__e2eEvent(e.detail));
+  });
 
   // 1) Validacija u browseru
   await page.goto(`http://127.0.0.1:${LIVE_PORT}${PRODUCT}?utm_source=google&utm_medium=cpc&gclid=E2E-GCLID`);
@@ -78,6 +82,8 @@ try {
   await page.click('[data-submit]');
   ok(await page.locator('[data-error-for="firstName"]').isVisible(), 'prazna forma prikazuje greške');
   ok(events.includes('form_error'), 'form_error događaj');
+  ok(details.some(({ event, params }) => event === 'form_error' && params.error_field === 'firstName' && params.error_type === 'missing_field' && params.geo === 'RS'), 'prazno ime šalje samo kategorizovanu grešku i GEO');
+  ok(events.indexOf('begin_checkout') < events.indexOf('order_submit') && events.indexOf('order_submit') < events.indexOf('form_error'), 'početak poručivanja, pokušaj i greška imaju ispravan redosled');
   await page.fill('#of-phone', '12345');
   await page.click('[data-submit]');
   ok((await page.locator('[data-error-for="phone"]').textContent()).length > 5, 'neispravan telefon prikazuje grešku');
@@ -89,6 +95,8 @@ try {
   await page.waitForSelector('[data-order-status][data-kind="success"]', { timeout: 10000 });
   ok(true, 'uspeh prikazan tek posle potvrde MonadLead-a');
   ok(events.includes('begin_checkout') && events.includes('generate_lead'), 'begin_checkout i generate_lead događaji');
+  const leadEvents = details.filter(({ event }) => event === 'generate_lead');
+  ok(leadEvents.length === 1 && JSON.stringify(leadEvents[0].params) === JSON.stringify({ geo: 'RS', lead_source: 'order_form' }), 'jedan GA lead bez imena, proizvoda, telefona i identifikatora porudžbine');
   if (shotsDir) await page.locator('#poruci').screenshot({ path: `${shotsDir}/form-success-mobile.png` });
   const received = await (await fetch(`http://127.0.0.1:${MOCK_PORT}/__orders`)).json();
   ok(received.length === 1, `dupli klik = jedna porudžbina (primljeno: ${received.length})`);

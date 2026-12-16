@@ -1,15 +1,21 @@
 /** Stranica proizvoda: view_item, aktivni tab, akordeoni, mobilni sticky CTA */
 import { track } from './analytics';
+import { hasAnalyticsConsent } from './consent';
 
 export function initProductPage(): void {
   const root = document.querySelector<HTMLElement>('[data-product-page]');
   if (!root) return;
   const info = JSON.parse(root.dataset.product || '{}');
 
-  track('view_item', {
-    currency: info.currency,
-    value: info.value ?? undefined,
-    items: [{ item_id: info.slug, item_name: info.name, item_category: info.category }],
+  let trackedView = false;
+  const trackView = () => {
+    if (trackedView || !hasAnalyticsConsent()) return;
+    trackedView = true;
+    track('view_item', { geo: info.geo });
+  };
+  if (hasAnalyticsConsent()) trackView();
+  else window.addEventListener('bk:consent', (event) => {
+    if ((event as CustomEvent).detail?.analytics) queueMicrotask(trackView);
   });
 
   // Akordeoni: na desktopu ostaju otvoreni

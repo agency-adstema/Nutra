@@ -9,6 +9,7 @@ import { track } from './analytics';
 
 interface FormConfig {
   slug: string;
+  geo: string;
   name: string;
   category: string;
   currency: string;
@@ -49,6 +50,7 @@ function initForm(form: HTMLFormElement) {
   let idempotencyKey = newKey();
   let submitting = false;
   let began = false;
+  let converted = false;
 
   const submit = form.querySelector<HTMLButtonElement>('[data-submit]')!;
   const label = form.querySelector<HTMLElement>('[data-submit-label]')!;
@@ -102,11 +104,14 @@ function initForm(form: HTMLFormElement) {
       const v = phoneInput.value;
       const dial = phonePrefix.trim(); // +381
       const dialDigits = dial.slice(1); // 381
+      // Let validation report a foreign prefix instead of rewriting it as domestic.
+      if ((v.trim().startsWith('+') && !v.trim().startsWith(dial)) ||
+          (v.trim().startsWith('00') && !v.trim().startsWith('00' + dialDigits))) return;
       let digits = (v.startsWith(dial) ? v.slice(dial.length) : v).replace(/\D/g, '');
       // zalepljen ceo broj sa pozivnim brojem (+381…, 00381…, 381…) — pozivni broj se ne ponavlja
       if (digits.startsWith('00' + dialDigits)) digits = digits.slice(2 + dialDigits.length);
       else if (digits.startsWith(dialDigits) && digits.length >= dialDigits.length + 8) digits = digits.slice(dialDigits.length);
-      digits = digits.replace(/^0+/, '').slice(0, 10); // „060…“ → „60…“
+      digits = digits.replace(/^0+/, ''); // „060…“ → „60…“
       const next = phonePrefix + formatLocal(digits);
       if (next === v) return;
       phoneInput.value = next;
@@ -174,12 +179,30 @@ function initForm(form: HTMLFormElement) {
     iconLoading?.classList.toggle('hidden', !on);
   };
 
-  // begin_checkout pri prvoj interakciji
-  form.addEventListener('focusin', () => {
-    if (began) return;
+  const startCheckout = () => {
+    if (began || cfg.staticPreview) return;
     began = true;
-    track('begin_checkout', { currency: cfg.currency, items: [{ item_id: cfg.slug, item_name: cfg.name, item_category: cfg.category }] });
+    track('begin_checkout', { geo: cfg.geo });
+  };
+  form.addEventListener('input', (e) => {
+    const target = e.target as HTMLInputElement;
+    if (['firstName', 'lastName', 'phone', 'packageId', 'consent'].includes(target.name)) startCheckout();
   });
+
+  // Diagnostics use fixed field names/codes, never submitted values or raw partner messages.
+  const allowedFields = ['firstName', 'lastName', 'phone', 'packageId', 'consent'];
+  const apiCodes = new Set([
+    'crm_phone', 'crm_name', 'crm_validation', 'timeout_uncertain', 'rate_limited',
+    'bot_suspected', 'too_fast', 'captcha_failed', 'invalid_request',
+    'server_error', 'config_error', 'unavailable', 'network_error',
+  ]);
+  const reportError = (error_type: string, error_code: string, field?: string, http_status?: number) => {
+    if (cfg.staticPreview) return;
+    track('form_error', {
+      geo: cfg.geo, error_type, error_code, http_status,
+      error_field: field && allowedFields.includes(field) ? field : undefined,
+    });
+  };
 
   // validacija pri napuštanju polja
   form.addEventListener('focusout', (e) => {
@@ -197,7 +220,9 @@ function initForm(form: HTMLFormElement) {
 
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
-    if (submitting) return; // zaštita od duplog klika
+    if (submitting || converted) return; // zaštita od duplog klika
+    startCheckout();
+    if (!cfg.staticPreview) track('order_submit', { geo: cfg.geo });
 
     clearErrors();
     const r = validate();
@@ -206,7 +231,12 @@ function initForm(form: HTMLFormElement) {
       const first = Object.keys(r.fieldErrors)[0];
       form.querySelector<HTMLInputElement>(`[name="${first}"]`)?.focus();
       showStatus('error', 'Proverite označena polja.');
-      track('form_error', { error_type: 'validation', field: first, item_id: cfg.slug });
+      for (const [field, message] of Object.entries(r.fieldErrors)) {
+        const code = Object.keys(orderMessages).find((key) => orderMessages[key as keyof typeof orderMessages] === message) ?? 'invalid_input';
+        const type = code.startsWith('required_') || ['phone_empty', 'consent_required'].includes(code)
+          ? 'missing_field' : field === 'phone' ? 'invalid_phone' : 'validation_error';
+        reportError(type, code, field);
+      }
       return;
     }
 
@@ -255,26 +285,24 @@ function initForm(form: HTMLFormElement) {
 
     if (!json) {
       setLoading(false);
-      showStatus('error', orderMessages.network_error);
-      track('form_error', { error_type: 'network', item_id: cfg.slug });
+      const type = ctrl.signal.aborted ? 'timeout' : !res ? 'network_error' : res.status >= 500 ? 'server_error' : 'api_error';
+      const code = ctrl.signal.aborted ? 'timeout_uncertain' : res ? 'invalid_api_response' : 'network_error';
+      showStatus('error', ctrl.signal.aborted ? orderMessages.timeout_uncertain : res ? orderMessages.server_error : orderMessages.network_error);
+      reportError(type, code, undefined, res?.status);
       return;
     }
 
     switch (json.status) {
       case 'created': {
-        // Lead u GA4: vrednost je cena prikazana na formi (HP ili regular), bez ličnih podataka.
-        const price = cfg.prices[r.value.packageId];
-        track('generate_lead', {
-          currency: cfg.currency,
-          value: typeof price === 'number' ? price : undefined,
-          lead_source: 'order_form',
-          item_id: cfg.slug,
-          item_name: cfg.name,
-          item_category: cfg.category,
-          package_id: r.value.packageId,
-          transaction_id: json.orderId,
-        });
-        idempotencyKey = newKey();
+        if (!res?.ok) {
+          showStatus('error', orderMessages.server_error);
+          reportError(res && res.status >= 500 ? 'server_error' : 'api_error', 'invalid_created_response', undefined, res?.status);
+          setLoading(false);
+          return;
+        }
+        // Never send the provider order ID, submitted fields, product or basket to GA4.
+        converted = true;
+        track('generate_lead', { geo: cfg.geo, lead_source: 'order_form' });
         setLoading(false);
         // Polja se sklanjaju i ostaje samo potvrda — nema ponovnog slanja istih podataka
         const fields = form.querySelector<HTMLElement>('[data-form-fields]');
@@ -296,6 +324,7 @@ function initForm(form: HTMLFormElement) {
       }
       case 'duplicate':
         showStatus('info', json.message);
+        reportError('duplicate_order', 'duplicate', undefined, res?.status);
         setLoading(false);
         idempotencyKey = newKey();
         return;
@@ -306,12 +335,20 @@ function initForm(form: HTMLFormElement) {
       case 'invalid':
         Object.entries(json.fieldErrors ?? {}).forEach(([k, v]) => setError(k, v));
         showStatus('error', json.message);
-        track('form_error', { error_type: json.code ?? 'validation_server', item_id: cfg.slug });
+        const fields = Object.keys(json.fieldErrors ?? {}).filter(field => allowedFields.includes(field));
+        const code = json.code && apiCodes.has(json.code) ? json.code : 'validation_server';
+        for (const field of fields.length ? fields : [undefined]) {
+          reportError(code === 'crm_phone' || field === 'phone' ? 'invalid_phone' : 'validation_error', code, field, res?.status);
+        }
         setLoading(false);
         return;
       default:
         showStatus('error', json.message || orderMessages.server_error);
-        track('form_error', { error_type: json.code ?? json.status, item_id: cfg.slug });
+        const failure = json.code && apiCodes.has(json.code) ? json.code : 'unexpected_status';
+        reportError(failure === 'timeout_uncertain' ? 'timeout'
+          : failure === 'crm_phone' ? 'invalid_phone'
+          : res && res.status >= 500 ? 'server_error' : 'api_error',
+          failure, failure === 'crm_phone' ? 'phone' : failure === 'crm_name' ? 'firstName' : undefined, res?.status);
         setLoading(false);
     }
   });
