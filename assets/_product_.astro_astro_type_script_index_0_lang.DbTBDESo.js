@@ -1,0 +1,1 @@
+import{t as e}from"./product-page.D_0zh0io.js";e();
