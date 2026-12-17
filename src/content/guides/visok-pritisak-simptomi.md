@@ -114,6 +114,8 @@ Dijagnoza se ne postavlja na osnovu jednog merenja, već ponovljenih merenja u r
 
 MedlinePlus savetuje da se javite lekaru ako kućna merenja i dalje pokazuju visok pritisak. Ako već pijete terapiju, redovno merenje pokazuje da li je pritisak pod kontrolom.
 
+Za položaj manžetne, proveru aparata i primer dnevnika pogledajte [kako pravilno meriti pritisak kod kuće](/vodici/kako-pravilno-meriti-pritisak/).
+
 ## Šta kažu dokazi: lekovi, način života i biljke
 
 Visok pritisak se kontroliše promenama načina života i, kada je potrebno, lekovima. SZO savetuje više povrća i voća, manje soli, manje sedenja, bar 150 minuta umerene fizičke aktivnosti nedeljno, prestanak pušenja, ograničavanje alkohola i redovno uzimanje propisanih lekova.
