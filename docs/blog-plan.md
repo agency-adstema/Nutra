@@ -87,7 +87,7 @@ Linkovi: `md:` = naša stranica proizvoda (`/zglobovi-i-bolovi/nautubone/`, `/zg
 | 71 | 16.12. | predijabetes | Predijabetes: šta znači i šta raditi | secer-u-krvi | dia-caps | planirano | |
 | 72 | 16.12. | hemoroidi krema | Krema za hemoroide: vrste i kako izabrati | — | hemoroclear | planirano | |
 | 73 | 17.12. | go slim easy slim keto tea | Go Slim, Easy Slim ili Keto Tea: razlike | mrsavljenje-i-metabolizam | goslim, easy-slim, keto-tea | planirano | |
-| 74 | 17.12. | gljivice na noktima ruku | Gljivice na noktima ruku: uzroci i lečenje | koza-kosa-i-nokti | md:mikoherb | planirano | |
+| 74 | 17.12. | gljivice na noktima ruku | Gljivice na noktima ruku: kako se potvrđuju i kada kod dermatologa | koza-kosa-i-nokti | md:mikoherb | objavljeno | gljivice-na-noktima-ruku |
 | 75 | 17.12. | kako meriti pritisak | Kako pravilno meriti pritisak kod kuće | srce-i-pritisak | hypertea | planirano | |
 | 76 | 18.12. | psa vrednosti | PSA vrednosti: šta znače i kada je povišen | prostata-i-musko-zdravlje | prostamid | planirano | |
 | 77 | 18.12. | hba1c | HbA1c: šta pokazuje i koje su normalne vrednosti | secer-u-krvi | diatea | planirano | |
