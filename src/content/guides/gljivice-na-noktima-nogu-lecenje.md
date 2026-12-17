@@ -160,3 +160,5 @@ Javite se izabranom lekaru ili dermatologu:
 - ako imate dijabetes ili slabu cirkulaciju u nogama, čim primetite promenu na noktu,
 - ako niste sigurni da li je reč o gljivicama, jer to može da potvrdi samo analiza,
 - pre nego što počnete da pijete bilo kakve tablete za gljivice.
+
+Ako je promena na ruci, pročitajte i [kako se potvrđuju gljivice na noktima ruku i kada je potreban pregled](/vodici/gljivice-na-noktima-ruku/).
