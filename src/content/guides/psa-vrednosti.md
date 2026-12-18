@@ -33,6 +33,8 @@ seo:
 
 > Tekst je informativnog karaktera i ne zamenjuje pregled lekara.
 
+![Botanička ilustracija bundeve sa listovima, žutim cvetom, presečenim plodom i gomilom semenki](./images/uvecana-prostata-simptomi.webp)
+
 ## Šta tačno meri PSA test?
 
 PSA je skraćenica za prostatični specifični antigen, protein koji stvaraju ćelije prostate. Analiza krvi obično prikazuje ukupni PSA u nanogramima po mililitru (ng/mL). Naziv opisuje odakle protein uglavnom potiče, ne šta je uzrok njegovog porasta. I zdrave i obolele ćelije prostate mogu da ga stvaraju.
