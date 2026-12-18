@@ -120,7 +120,7 @@ videos: []
 
 related: [bonecontrol]
 seo:
-  title: Nautubone gel – cena, sastav, upotreba i iskustva
+  title: "Nautubone gel: cena i poručivanje u Srbiji | Moja Zdravica"
   description: "Nautubone gel: sastav, upotreba i upozorenja. Cena u Srbiji: 2.000 RSD za pakovanje, plaćanje pouzećem."
 ---
 
