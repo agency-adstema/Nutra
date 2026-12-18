@@ -36,6 +36,8 @@ seo:
 
 > Tekst je informativnog karaktera. Nalaz i ciljeve lečenja protumačite sa lekarom.
 
+![Botanička ilustracija biljke pasulja sa belim cvetovima, zelenim mahunama i šarenim zrnima](./images/secer-u-krvi-normalne-vrednosti.webp)
+
 ## Šta HbA1c meri, a šta ne može da pokaže?
 
 Glukoza se vezuje za hemoglobin, protein u crvenim krvnim zrncima. Test meri udeo hemoglobina za koji je glukoza vezana. Kako se crvena krvna zrnca obnavljaju, rezultat odražava nivoe glukoze tokom prethodnih meseci, s većim uticajem novijih nedelja. Zato jedan obrok ili jedno jutarnje merenje nisu dovoljni da objasne HbA1c.
