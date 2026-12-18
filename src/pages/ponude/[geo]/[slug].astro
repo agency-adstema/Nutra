@@ -70,8 +70,11 @@ const tabs = [
   ...(quoted ? [{ href: '#recenzije', label: 'Recenzije' }] : []),
   { href: '#poruci', label: 'Poručite' },
 ];
+const isSingleRsDiaCaps = offer.geo === 'RS' && offer.slug === 'dia-caps' && tiers.length === 1 && tiers[0]?.quantity === 1;
 const faq = [
-  { q: `Kolika je cena proizvoda ${offer.name}?`, a: displayedPrice ? `Prema direktnom cenovniku partnera: ${tiers.map(t => `${t.quantity} pakovanja – ${formatCatalogPrice(t.newPrice, offer.geo)}`).join('; ')}. Konačnu cenu i uslove dostave potvrdite kod prodavca.` : 'Za ovo tržište trenutno nemamo potvrđenu dostupnu ponudu.' },
+  { q: `Kolika je cena proizvoda ${offer.name}?`, a: isSingleRsDiaCaps && displayedPrice
+    ? `Jedno pakovanje Dia Caps u ponudi za Srbiju košta ${displayedPrice}. Dostava je besplatna, a plaćanje je pouzećem, pri preuzimanju. Operater potvrđuje ponudu pre slanja.`
+    : displayedPrice ? `Prema direktnom cenovniku partnera: ${tiers.map(t => `${t.quantity} pakovanja – ${formatCatalogPrice(t.newPrice, offer.geo)}`).join('; ')}. Konačnu cenu i uslove dostave potvrdite kod prodavca.` : 'Za ovo tržište trenutno nemamo potvrđenu dostupnu ponudu.' },
   { q: 'Kako mogu da poručim?', a: !isAvailable ? 'Za ovaj proizvod nema aktivne ponude u partnerskom nalogu na ovom tržištu.' : orderingOn ? 'Popunite formu na ovoj stranici: ime, prezime i broj telefona. Operater vas poziva radi potvrde porudžbine, a plaćate pouzećem pri preuzimanju.' : 'Forma služi za proveru i trenutno ne šalje porudžbine. Prijem porudžbina počinje nakon aktivacije bezbednog backend-a.' },
   { q: 'Koji broj telefona treba uneti?', a: `Primer broja za tržište ${info.name}: ${market.phone.example}.` },
 ];
