@@ -29,7 +29,7 @@ faq:
     a: "Može. Jedno jutarnje merenje ne prikazuje ostatak dana. Lekar procenjuje treba li ponoviti analizu i proveriti moguće uticaje na HbA1c."
 seo:
   title: "HbA1c: šta pokazuje i kako se razlikuje od jutarnjeg šećera"
-  description: "HbA1c šta pokazuje: saznajte razliku između proseka prethodnih meseci i glukoze natašte, šta znače procenti i kada se nalaz proverava."
+  description: "Saznajte šta pokazuje HbA1c, po čemu se razlikuje od glukoze natašte, šta znače procenti i kada se nalaz proverava."
 ---
 
 **HbA1c je pokazatelj prosečnog nivoa šećera u krvi tokom poslednja dva do tri meseca.** Glukoza natašte pokazuje nivo u jednom trenutku, pre jela. Zato jutarnji šećer može da bude u očekivanom opsegu čak i kad HbA1c nije. Ako na istom izveštaju vidite 6,5% i 6,5 mmol/L, to nisu dva načina da se napiše isti rezultat.
@@ -67,7 +67,9 @@ Ovi rasponi nisu ciljevi za nekoga ko već ima dijabetes. Cilj u lečenju određ
 
 Ako je jutarnja glukoza ispod dijagnostičkog praga, a HbA1c viši, moguće je da glukoza raste u drugim delovima dana. Moguće je i da nedavne promene ishrane, aktivnosti ili terapije prvo postanu vidljive na pojedinačnim merenjima, dok HbA1c još odražava raniji period. Nijedno objašnjenje ne može se potvrditi samo iz dva broja.
 
-Neka stanja utiču na tačnost HbA1c. Prema [NIDDK-u](https://www.niddk.nih.gov/health-information/diagnostic-tests/a1c-test), među primerima su određene anemije, skorašnji gubitak krvi ili transfuzija, varijante hemoglobina i određena oboljenja bubrega. Ako rezultati ne odgovaraju dnevniku ili imate neko od tih stanja, recite lekaru. On može poraditi na razjašnjenju nalaza ponovljenim testom ili laboratorijskom glukozom.
+Neka stanja utiču na tačnost HbA1c. Prema [NIDDK-u](https://www.niddk.nih.gov/health-information/diagnostic-tests/a1c-test), među primerima su određene anemije, skorašnji gubitak krvi ili transfuzija, varijante hemoglobina i određena oboljenja bubrega. Ako rezultati ne odgovaraju dnevniku ili imate neko od tih stanja, recite lekaru. Lekar može predložiti ponavljanje testa ili proveru laboratorijske glukoze.
+
+Ako je cilj praćenje već potvrđenog dijabetesa, [CDC objašnjava](https://www.cdc.gov/diabetes/diabetes-testing/prediabetes-a1c-test.html) da se HbA1c kod mnogih pacijenata proverava najmanje dva puta godišnje, a učestalost zavisi od plana lečenja. Kada je terapija promenjena ili rezultati variraju, lekar može odrediti drugačiji termin. Ako dva nalaza upoređujete kod kuće, proverite da li su oba prikazana u procentima: HbA1c se u nekim laboratorijama prikazuje i u mmol/mol, što nije isto što i mmol/L za glukozu.
 
 ## Šta spremiti za razgovor sa lekarom?
 
