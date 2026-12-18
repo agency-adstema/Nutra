@@ -50,6 +50,7 @@ const panelHighlights = d.highlights.map(h => h.label).filter(Boolean).slice(0,4
         highlights={panelHighlights}
         pricing={quotedPricing}
         hasOrderForm={d.orderEnabled}
+        showPurchaseSummary={d.countryCode === 'RS' && d.slug === 'nautubone'}
       />
     </div>
   </div>
