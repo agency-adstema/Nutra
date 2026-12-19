@@ -35,7 +35,8 @@ const details = getOfferDetails(offer.geo, offer.slug);
 const imageSrc = getOfferImage(details);
 const isAvailable = details?.availableInAccount === true;
 const orderingOn = !!(PUBLIC_ORDER_ENDPOINT && PUBLIC_CATALOG_ORDER_SUBMISSIONS);
-const productDescription = details?.description || `Opis proizvoda ${offer.name} još nije dostavljen od partnera.`;
+const isRsVarcosin = offer.geo === 'RS' && offer.slug === 'varcosin';
+const productDescription = (isRsVarcosin ? 'Varcosin gel je dostupan u ponudi za Srbiju. Tačan sastav i gramažu ovog pakovanja proverite na deklaraciji.' : details?.description) || `Opis proizvoda ${offer.name} još nije dostavljen od partnera.`;
 const packageName = [details?.form, details?.package].filter(Boolean).join(' · ');
 const pricing = getCatalogPrice(offer.geo, offer.slug);
 const tiers = pricing?.tiers ?? [];
@@ -44,7 +45,7 @@ const panelHighlights = [
   ...(details?.composition ? details.composition.split(/;\s*/).slice(0, 2).map(part => `Sastojak prema deklaraciji: ${part.trim()}`) : []),
   ...(details?.usage ? [`Način upotrebe: ${details.usage.split(/\.\s+/)[0].trim()}`] : []),
 ].slice(0, 3);
-const lc = getLcDetails(offer.geo, offer.slug);
+const lc = isRsVarcosin ? null : getLcDetails(offer.geo, offer.slug);
 const composition = lc?.composition ? { ...lc.composition, sourceName: lcSourceName, checkedAt: lcCheckedAt } : null;
 const quoted = lc?.reviews ? { productName: offer.name, sourceName: lcSourceName, checkedAt: lcCheckedAt, ...lc.reviews } : null;
 // SEO naslov, opis i H1: naziv + oblik proizvoda i fraze koje ljudi traže (iskustva, cena, sastav, gde kupiti)
@@ -52,12 +53,13 @@ const formWord = (offerForms as Record<string, string>)[offer.slug];
 const productHeading = formWord ? `${offer.name} ${formWord}` : offer.name;
 const seoPlace = { RS: 'gde kupiti u Srbiji', BA: 'gdje kupiti u BiH', HR: 'gdje kupiti u Hrvatskoj' }[offer.geo];
 const hasReviews = !!quoted?.items?.length;
-const seoTitle = `${productHeading} – ${hasReviews ? 'iskustva, ' : ''}${offer.geo === 'RS' ? 'cena' : 'cijena'}, sastav i ${seoPlace}`;
+const seoTitle = isRsVarcosin ? 'Varcosin gel: cena u Srbiji, dostava i plaćanje' : `${productHeading} – ${hasReviews ? 'iskustva, ' : ''}${offer.geo === 'RS' ? 'cena' : 'cijena'}, sastav i ${seoPlace}`;
 const mainIngredient = lc?.composition?.name ? lc.composition.name.charAt(0).toLowerCase() + lc.composition.name.slice(1) : '';
 const orderPlace = { RS: 'u Srbiji', BA: 'u BiH', HR: 'u Hrvatskoj' }[offer.geo];
 const descParts = (withIngredient: boolean) =>
   `${productHeading}: sastav${withIngredient && mainIngredient ? ` (${mainIngredient})` : ''}, način upotrebe, ${displayedPrice ? `${offer.geo === 'RS' ? 'cena' : 'cijena'} od ${displayedPrice}, ` : ''}${hasReviews ? 'iskustva kupaca i ' : ''}poručivanje pouzećem ${orderPlace}.`;
-const seoDescription = descParts(true).length <= 160 ? descParts(true) : descParts(false);
+const isSingleRsVarcosin = isRsVarcosin && tiers.length === 1 && tiers[0]?.quantity === 1 && pricing?.freeShippingPerSheet && pricing?.paymentOnDelivery;
+const seoDescription = isSingleRsVarcosin && displayedPrice ? `Varcosin gel u Srbiji: jedno pakovanje košta ${displayedPrice}. Dostava je besplatna, a plaćanje je pouzećem, pri preuzimanju.` : descParts(true).length <= 160 ? descParts(true) : descParts(false);
 const crumbs = [
   { name: 'Ponude', href: '/ponude/' },
   { name: info.name, href: geoUrl(offer.geo) },
@@ -72,7 +74,9 @@ const tabs = [
 ];
 const isSingleRsDiaCaps = offer.geo === 'RS' && offer.slug === 'dia-caps' && tiers.length === 1 && tiers[0]?.quantity === 1;
 const faq = [
-  { q: `Kolika je cena proizvoda ${offer.name}?`, a: isSingleRsDiaCaps && displayedPrice
+  { q: `Kolika je cena proizvoda ${offer.name}?`, a: isSingleRsVarcosin && displayedPrice
+    ? `Jedno pakovanje Varcosin gela u Srbiji košta ${displayedPrice}. Dostava je besplatna, a plaćanje je pouzećem, pri preuzimanju.`
+    : isSingleRsDiaCaps && displayedPrice
     ? `Jedno pakovanje Dia Caps u ponudi za Srbiju košta ${displayedPrice}. Dostava je besplatna, a plaćanje je pouzećem, pri preuzimanju. Operater potvrđuje ponudu pre slanja.`
     : displayedPrice ? `Prema direktnom cenovniku partnera: ${tiers.map(t => `${t.quantity} pakovanja – ${formatCatalogPrice(t.newPrice, offer.geo)}`).join('; ')}. Konačnu cenu i uslove dostave potvrdite kod prodavca.` : 'Za ovo tržište trenutno nemamo potvrđenu dostupnu ponudu.' },
   { q: 'Kako mogu da poručim?', a: !isAvailable ? 'Za ovaj proizvod nema aktivne ponude u partnerskom nalogu na ovom tržištu.' : orderingOn ? 'Popunite formu na ovoj stranici: ime, prezime i broj telefona. Operater vas poziva radi potvrde porudžbine, a plaćate pouzećem pri preuzimanju.' : 'Forma služi za proveru i trenutno ne šalje porudžbine. Prijem porudžbina počinje nakon aktivacije bezbednog backend-a.' },
