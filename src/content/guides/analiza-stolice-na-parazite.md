@@ -28,6 +28,8 @@ seo:
 
 Analiza stolice i perianalni otisak nisu dva naziva za isti pregled. Prvi ispituje uzorak stolice, dok drugi služi prvenstveno za traženje jaja male dečje gliste (*Enterobius vermicularis*) na koži oko analnog otvora. Izbor zavisi od tegoba i od toga na koji parazit lekar sumnja.
 
+![Zatvorena posuda za laboratorijski uzorak pored uputa i rukavica.](./images/analiza-stolice-na-parazite.webp)
+
 ## Šta laboratorija traži u stolici?
 
 Pri parazitološkom pregledu stolice pod mikroskopom se traže jaja, ciste ili drugi oblici određenih parazita. Lekar može posebno da zatraži i ciljani test, na primer na *Giardia*, u zavisnosti od simptoma i okolnosti. Koprokultura je druga vrsta pregleda. Ako na uputu samo piše „pregled stolice“, proverite šta je tačno traženo.

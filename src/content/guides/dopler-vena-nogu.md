@@ -28,6 +28,8 @@ seo:
 
 Dopler vena nogu je ultrazvučni pregled koji prikazuje vene i kretanje krvi kroz njih. Možete čuti i naziv „dupleks ultrazvuk vena“. Pregled se radi sondom preko kože, uz malo gela. Ako ste dobili uput za pregled zbog proširenih vena, obično je cilj da se vidi kroz koje vene krv prolazi i da li se negde vraća u pogrešnom smeru.
 
+![Ultrazvučna sonda preko potkolenice tokom pregleda vena.](./images/dopler-vena-nogu.webp)
+
 ## Kako izgleda pregled?
 
 Kada dođete, osoba koja radi pregled objasniće koji deo noge treba da bude otkriven i u kom položaju da budete. Za pojedine delove pregleda možda ćete ležati, a kod procene proširenih vena moguće je da ćete stajati ili da će vam noga biti spuštena. Recite unapred ako se teško oslanjate na nogu, ako vas boli ili ako vam se vrti dok stojite. Pregled se tada prilagođava koliko je moguće.
