@@ -53,7 +53,8 @@ const formWord = (offerForms as Record<string, string>)[offer.slug];
 const productHeading = formWord ? `${offer.name} ${formWord}` : offer.name;
 const seoPlace = { RS: 'gde kupiti u Srbiji', BA: 'gdje kupiti u BiH', HR: 'gdje kupiti u Hrvatskoj' }[offer.geo];
 const hasReviews = !!quoted?.items?.length;
-const seoTitle = offer.geo === 'RS' && offer.slug === 'bone-control' ? 'Bone Control gel: cena i poručivanje u Srbiji' : isRsVarcosin ? 'Varcosin gel: cena u Srbiji, dostava i plaćanje' : `${productHeading} – ${hasReviews ? 'iskustva, ' : ''}${offer.geo === 'RS' ? 'cena' : 'cijena'}, sastav i ${seoPlace}`;
+const isRsProCaps = offer.geo === 'RS' && offer.slug === 'pro-caps';
+const seoTitle = isRsProCaps ? 'Pro Caps kapsule: cena i poručivanje u Srbiji' : offer.geo === 'RS' && offer.slug === 'bone-control' ? 'Bone Control gel: cena i poručivanje u Srbiji' : isRsVarcosin ? 'Varcosin gel: cena u Srbiji, dostava i plaćanje' : `${productHeading} – ${hasReviews ? 'iskustva, ' : ''}${offer.geo === 'RS' ? 'cena' : 'cijena'}, sastav i ${seoPlace}`;
 const mainIngredient = lc?.composition?.name ? lc.composition.name.charAt(0).toLowerCase() + lc.composition.name.slice(1) : '';
 const orderPlace = { RS: 'u Srbiji', BA: 'u BiH', HR: 'u Hrvatskoj' }[offer.geo];
 const descParts = (withIngredient: boolean) =>
@@ -61,7 +62,8 @@ const descParts = (withIngredient: boolean) =>
 const isSingleRsVarcosin = isRsVarcosin && tiers.length === 1 && tiers[0]?.quantity === 1 && pricing?.freeShippingPerSheet && pricing?.paymentOnDelivery;
 const isSingleRsBoneControl = offer.geo === 'RS' && offer.slug === 'bone-control' && tiers.length === 1 && tiers[0]?.quantity === 1 && pricing?.freeShippingPerSheet && pricing?.paymentOnDelivery;
 const boneControlTerms = isSingleRsBoneControl && displayedPrice ? `Jedno pakovanje košta ${displayedPrice}. Dostava je besplatna, a plaćanje je pouzećem, pri preuzimanju.` : null;
-const seoDescription = boneControlTerms ? `Bone Control gel u Srbiji: ${boneControlTerms}` : isSingleRsVarcosin && displayedPrice ? `Varcosin gel u Srbiji: jedno pakovanje košta ${displayedPrice}. Dostava je besplatna, a plaćanje je pouzećem, pri preuzimanju.` : descParts(true).length <= 160 ? descParts(true) : descParts(false);
+const proCapsTerms = isRsProCaps && tiers.length === 1 && tiers[0]?.quantity === 1 && pricing?.freeShippingPerSheet && pricing?.paymentOnDelivery && displayedPrice ? `Jedno pakovanje košta ${displayedPrice}. Dostava je besplatna, a plaćanje je pouzećem, pri preuzimanju.` : null;
+const seoDescription = proCapsTerms ? `Pro Caps kapsule u Srbiji: ${proCapsTerms}` : boneControlTerms ? `Bone Control gel u Srbiji: ${boneControlTerms}` : isSingleRsVarcosin && displayedPrice ? `Varcosin gel u Srbiji: jedno pakovanje košta ${displayedPrice}. Dostava je besplatna, a plaćanje je pouzećem, pri preuzimanju.` : descParts(true).length <= 160 ? descParts(true) : descParts(false);
 const crumbs = [
   { name: 'Ponude', href: '/ponude/' },
   { name: info.name, href: geoUrl(offer.geo) },
@@ -129,7 +131,7 @@ const productInfo = {
             name={offer.name}
             headline={productHeading}
             categoryName={primaryVertical}
-            description={boneControlTerms || productDescription}
+            description={boneControlTerms || proCapsTerms || productDescription}
             form={details?.form}
             packageSize={details?.package}
             highlights={panelHighlights}
