@@ -1,0 +1,31 @@
+[Unit]
+Description=Zdravica MonadLead v3 order service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+DynamicUser=true
+WorkingDirectory=/opt/zdravica-monadlead-v3
+StateDirectory=zdravica-monadlead-v3
+StateDirectoryMode=0700
+Environment=MONADLEAD_V3_MODE=live
+Environment=MONADLEAD_V3_STATE_DIR=/var/lib/zdravica-monadlead-v3
+Environment=PORT=4377
+Environment=NODE_ENV=production
+EnvironmentFile=/etc/nutra/monadlead-v3.env
+ExecStart=/usr/bin/node --no-warnings --max-old-space-size=96 /opt/zdravica-monadlead-v3/monadlead-v3.mjs
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+RestrictSUIDSGID=true
+UMask=0077
+MemoryHigh=110M
+MemoryMax=180M
+TasksMax=32
+
+[Install]
+WantedBy=multi-user.target

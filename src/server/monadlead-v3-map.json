@@ -1,0 +1,645 @@
+{
+  "offers": {
+    "RS": {
+      "altea": {
+        "id": 864,
+        "tier": "hp"
+      },
+      "apolloss": {
+        "id": 899,
+        "tier": "hp"
+      },
+      "beauty-derm": {
+        "id": 865,
+        "tier": "hp"
+      },
+      "bone-control": {
+        "id": 889,
+        "tier": "hp"
+      },
+      "cellulflex": {
+        "id": 878,
+        "tier": "hp"
+      },
+      "deep-inhale": {
+        "id": 891,
+        "tier": "hp"
+      },
+      "dermal": {
+        "id": 919,
+        "tier": "hp"
+      },
+      "diatea": {
+        "id": 836,
+        "tier": "hp"
+      },
+      "erek-x": {
+        "id": 990,
+        "tier": "hp"
+      },
+      "gopotent": {
+        "id": 905,
+        "tier": "hp"
+      },
+      "goslim": {
+        "id": 833,
+        "tier": "hp"
+      },
+      "hemomax": {
+        "id": 855,
+        "tier": "hp"
+      },
+      "hemoroclear": {
+        "id": 934,
+        "tier": "hp"
+      },
+      "hydromax": {
+        "id": 881,
+        "tier": "hp"
+      },
+      "hypertea": {
+        "id": 933,
+        "tier": "hp"
+      },
+      "lossless": {
+        "id": 897,
+        "tier": "hp"
+      },
+      "mikoherb": {
+        "id": 837,
+        "tier": "hp"
+      },
+      "nautubone": {
+        "id": 932,
+        "tier": "hp"
+      },
+      "nefro-aktiv": {
+        "id": 874,
+        "tier": "hp"
+      },
+      "o-caps": {
+        "id": 814,
+        "tier": "hp"
+      },
+      "para-caps": {
+        "id": 895,
+        "tier": "hp"
+      },
+      "parazol": {
+        "id": 854,
+        "tier": "hp"
+      },
+      "pro-caps": {
+        "id": 884,
+        "tier": "hp"
+      },
+      "pro-drops": {
+        "id": 971,
+        "tier": "hp"
+      },
+      "prostamid": {
+        "id": 835,
+        "tier": "hp"
+      },
+      "quick-fit": {
+        "id": 861,
+        "tier": "hp"
+      },
+      "testoy": {
+        "id": 871,
+        "tier": "hp"
+      },
+      "testoy-gel": {
+        "id": 921,
+        "tier": "hp"
+      },
+      "u-caps": {
+        "id": 859,
+        "tier": "hp"
+      },
+      "valerisan": {
+        "id": 987,
+        "tier": "hp"
+      },
+      "varcosin": {
+        "id": 834,
+        "tier": "hp"
+      },
+      "wrinkless": {
+        "id": 887,
+        "tier": "hp"
+      },
+      "acnosin": {
+        "id": 108,
+        "tier": "regular"
+      },
+      "cardio-zen": {
+        "id": 199,
+        "tier": "regular"
+      },
+      "dia-caps": {
+        "id": 252,
+        "tier": "regular"
+      },
+      "dia-drops": {
+        "id": 259,
+        "tier": "regular"
+      },
+      "easy-slim": {
+        "id": 287,
+        "tier": "regular"
+      },
+      "fertilitea": {
+        "id": 296,
+        "tier": "regular"
+      },
+      "gluco-caps": {
+        "id": 309,
+        "tier": "regular"
+      },
+      "hyper-caps": {
+        "id": 375,
+        "tier": "regular"
+      },
+      "hyper-drops": {
+        "id": 386,
+        "tier": "regular"
+      },
+      "intimotea": {
+        "id": 420,
+        "tier": "regular"
+      },
+      "keto-tea": {
+        "id": 426,
+        "tier": "regular"
+      },
+      "liv-caps": {
+        "id": 439,
+        "tier": "regular"
+      },
+      "mikotea": {
+        "id": 468,
+        "tier": "regular"
+      },
+      "omni-potent": {
+        "id": 519,
+        "tier": "regular"
+      },
+      "power-pulse-xxl": {
+        "id": 582,
+        "tier": "regular"
+      },
+      "prenutra": {
+        "id": 593,
+        "tier": "regular"
+      },
+      "secretdiet": {
+        "id": 658,
+        "tier": "regular"
+      },
+      "varcolex": {
+        "id": 719,
+        "tier": "regular"
+      },
+      "vasculief": {
+        "id": 747,
+        "tier": "regular"
+      },
+      "viva-lift": {
+        "id": 761,
+        "tier": "regular"
+      }
+    },
+    "BA": {
+      "altea": {
+        "id": 863,
+        "tier": "hp"
+      },
+      "apolloss": {
+        "id": 900,
+        "tier": "hp"
+      },
+      "beauty-derm": {
+        "id": 909,
+        "tier": "hp"
+      },
+      "bone-control": {
+        "id": 824,
+        "tier": "hp"
+      },
+      "cellulflex": {
+        "id": 877,
+        "tier": "hp"
+      },
+      "deep-inhale": {
+        "id": 910,
+        "tier": "hp"
+      },
+      "dermal": {
+        "id": 918,
+        "tier": "hp"
+      },
+      "dia-drops": {
+        "id": 964,
+        "tier": "hp"
+      },
+      "diatea": {
+        "id": 830,
+        "tier": "hp"
+      },
+      "easy-slim": {
+        "id": 823,
+        "tier": "hp"
+      },
+      "erek-x": {
+        "id": 825,
+        "tier": "hp"
+      },
+      "gopotent": {
+        "id": 906,
+        "tier": "hp"
+      },
+      "goslim": {
+        "id": 827,
+        "tier": "hp"
+      },
+      "hemomax": {
+        "id": 853,
+        "tier": "hp"
+      },
+      "hemoroclear": {
+        "id": 936,
+        "tier": "hp"
+      },
+      "hydromax": {
+        "id": 880,
+        "tier": "hp"
+      },
+      "hyper-drops": {
+        "id": 820,
+        "tier": "hp"
+      },
+      "lossless": {
+        "id": 896,
+        "tier": "hp"
+      },
+      "matcha-powder": {
+        "id": 866,
+        "tier": "hp"
+      },
+      "mikoherb": {
+        "id": 831,
+        "tier": "hp"
+      },
+      "nautubone": {
+        "id": 922,
+        "tier": "hp"
+      },
+      "nefro-aktiv": {
+        "id": 873,
+        "tier": "hp"
+      },
+      "o-caps": {
+        "id": 832,
+        "tier": "hp"
+      },
+      "para-caps": {
+        "id": 894,
+        "tier": "hp"
+      },
+      "parazol": {
+        "id": 819,
+        "tier": "hp"
+      },
+      "prenutra": {
+        "id": 903,
+        "tier": "hp"
+      },
+      "pro-caps": {
+        "id": 883,
+        "tier": "hp"
+      },
+      "pro-drops": {
+        "id": 821,
+        "tier": "hp"
+      },
+      "prostamid": {
+        "id": 829,
+        "tier": "hp"
+      },
+      "quick-fit-syrup": {
+        "id": 858,
+        "tier": "hp"
+      },
+      "testox": {
+        "id": 970,
+        "tier": "hp"
+      },
+      "testoy-gel": {
+        "id": 968,
+        "tier": "hp"
+      },
+      "u-caps": {
+        "id": 822,
+        "tier": "hp"
+      },
+      "valerisan": {
+        "id": 986,
+        "tier": "hp"
+      },
+      "varcolex": {
+        "id": 872,
+        "tier": "hp"
+      },
+      "varcosin": {
+        "id": 828,
+        "tier": "hp"
+      },
+      "wrinkless": {
+        "id": 923,
+        "tier": "hp"
+      },
+      "acnosin": {
+        "id": 107,
+        "tier": "regular"
+      },
+      "brea-up": {
+        "id": 172,
+        "tier": "regular"
+      },
+      "cardifix": {
+        "id": 182,
+        "tier": "regular"
+      },
+      "cardio-nova": {
+        "id": 191,
+        "tier": "regular"
+      },
+      "celluless": {
+        "id": 200,
+        "tier": "regular"
+      },
+      "classic-coffee-with-collagen": {
+        "id": 213,
+        "tier": "regular"
+      },
+      "cy-relief": {
+        "id": 217,
+        "tier": "regular"
+      },
+      "dia-caps": {
+        "id": 256,
+        "tier": "regular"
+      },
+      "fertilitea": {
+        "id": 295,
+        "tier": "regular"
+      },
+      "gastro-zen": {
+        "id": 302,
+        "tier": "regular"
+      },
+      "germivir-powder-120g": {
+        "id": 307,
+        "tier": "regular"
+      },
+      "glucolite": {
+        "id": 312,
+        "tier": "regular"
+      },
+      "hyper-caps": {
+        "id": 384,
+        "tier": "regular"
+      },
+      "hypertea": {
+        "id": 401,
+        "tier": "regular"
+      },
+      "immunomax": {
+        "id": 416,
+        "tier": "regular"
+      },
+      "intimotea": {
+        "id": 419,
+        "tier": "regular"
+      },
+      "keto-coffe-premium": {
+        "id": 421,
+        "tier": "regular"
+      },
+      "keto-tea": {
+        "id": 425,
+        "tier": "regular"
+      },
+      "liv-caps": {
+        "id": 440,
+        "tier": "regular"
+      },
+      "mikotea": {
+        "id": 469,
+        "tier": "regular"
+      },
+      "omni-potent": {
+        "id": 520,
+        "tier": "regular"
+      },
+      "osteaction": {
+        "id": 533,
+        "tier": "regular"
+      },
+      "power-pulse-xxl": {
+        "id": 580,
+        "tier": "regular"
+      },
+      "psorizin": {
+        "id": 637,
+        "tier": "regular"
+      },
+      "pure-argan-oil": {
+        "id": 140,
+        "tier": "regular"
+      },
+      "secretdiet": {
+        "id": 655,
+        "tier": "regular"
+      },
+      "varicone-premium": {
+        "id": 741,
+        "tier": "regular"
+      }
+    },
+    "HR": {
+      "altea": {
+        "id": 882,
+        "tier": "hp"
+      },
+      "beauty-derm": {
+        "id": 875,
+        "tier": "hp"
+      },
+      "bone-control": {
+        "id": 972,
+        "tier": "hp"
+      },
+      "dermal": {
+        "id": 917,
+        "tier": "hp"
+      },
+      "diatea": {
+        "id": 841,
+        "tier": "hp"
+      },
+      "gastro-zen": {
+        "id": 969,
+        "tier": "hp"
+      },
+      "germivora": {
+        "id": 982,
+        "tier": "hp"
+      },
+      "gopotent": {
+        "id": 904,
+        "tier": "hp"
+      },
+      "goslim": {
+        "id": 838,
+        "tier": "hp"
+      },
+      "hemoroclear": {
+        "id": 867,
+        "tier": "hp"
+      },
+      "hypertea": {
+        "id": 816,
+        "tier": "hp"
+      },
+      "keto-dark": {
+        "id": 981,
+        "tier": "hp"
+      },
+      "lossless": {
+        "id": 978,
+        "tier": "hp"
+      },
+      "mikoherb": {
+        "id": 843,
+        "tier": "hp"
+      },
+      "nautubone": {
+        "id": 930,
+        "tier": "hp"
+      },
+      "nefro-aktiv": {
+        "id": 915,
+        "tier": "hp"
+      },
+      "o-caps": {
+        "id": 842,
+        "tier": "hp"
+      },
+      "parazol": {
+        "id": 815,
+        "tier": "hp"
+      },
+      "pro-caps": {
+        "id": 940,
+        "tier": "hp"
+      },
+      "prostamid": {
+        "id": 840,
+        "tier": "hp"
+      },
+      "quick-fit": {
+        "id": 888,
+        "tier": "hp"
+      },
+      "testoy": {
+        "id": 818,
+        "tier": "hp"
+      },
+      "testoy-gel": {
+        "id": 963,
+        "tier": "hp"
+      },
+      "u-caps": {
+        "id": 860,
+        "tier": "hp"
+      },
+      "varcosin": {
+        "id": 839,
+        "tier": "hp"
+      },
+      "ventriculiz": {
+        "id": 980,
+        "tier": "hp"
+      },
+      "apolloss": {
+        "id": 135,
+        "tier": "regular"
+      },
+      "brea-up": {
+        "id": 174,
+        "tier": "regular"
+      },
+      "cardio-zen": {
+        "id": 195,
+        "tier": "regular"
+      },
+      "celluless": {
+        "id": 201,
+        "tier": "regular"
+      },
+      "cy-relief": {
+        "id": 214,
+        "tier": "regular"
+      },
+      "dia-caps": {
+        "id": 250,
+        "tier": "regular"
+      },
+      "hyper-caps": {
+        "id": 376,
+        "tier": "regular"
+      },
+      "keto-tea": {
+        "id": 424,
+        "tier": "regular"
+      },
+      "liv-caps": {
+        "id": 437,
+        "tier": "regular"
+      },
+      "omni-potent": {
+        "id": 524,
+        "tier": "regular"
+      },
+      "optimal-fit": {
+        "id": 526,
+        "tier": "regular"
+      },
+      "prenutra": {
+        "id": 594,
+        "tier": "regular"
+      },
+      "viva-lift": {
+        "id": 757,
+        "tier": "regular"
+      }
+    }
+  },
+  "held": {
+    "RS": [
+      "pure-argan-oil"
+    ],
+    "BA": [
+      "quick-fit"
+    ],
+    "HR": [
+      "deep-inhale",
+      "dia-drops",
+      "hyper-drops",
+      "pro-drops",
+      "power-pulse-xxl"
+    ]
+  }
+}

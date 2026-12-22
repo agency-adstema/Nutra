@@ -4,6 +4,7 @@ import { site } from '../../config/site';
 import { formatPrice, priceView } from '../../lib/format';
 import type { Product } from '../../lib/content';
 import type { Offer } from '../../data/offers';
+import { monadleadV3Held } from '../../data/monadlead-v3-held';
 import { getOfferDetails } from '../../data/offer-details';
 import { getCatalogPrice, getEditorialPrice, formatCatalogPrice, popularPackageBadge, deliveryTerms } from '../../data/offer-pricing';
 import type { MarketConfig } from '../../config/countries';
@@ -37,7 +38,8 @@ const packages = offer
   ? (catalogPricing?.tiers.map(t => ({ id: t.id, label: t.label, quantity: t.quantity, default: t.quantity === 1, price: t.newPrice })) ??
      [{ id: '1-komad', label: '1 pakovanje', quantity: 1, default: true, price: undefined }])
   : (editorialPricing?.tiers.map(t => ({ id: t.id, label: t.label, quantity: t.quantity, default: t.quantity === 1, price: t.newPrice })) ?? d!.packages);
-const orderEnabled = isCatalogPreview ? catalogDetails?.availableInAccount === true : !!d?.orderEnabled;
+const heldByV3 = !!offer && monadleadV3Held.has(offer.geo + '/' + offer.slug);
+const orderEnabled = !heldByV3 && (isCatalogPreview ? catalogDetails?.availableInAccount === true : !!d?.orderEnabled);
 const pv = priceView(priceStatus, packages);
 const visiblePricing = catalogPricing ?? editorialPricing;
 const defaultPkg = packages.find((p) => p.default) ?? packages[0];
@@ -70,7 +72,7 @@ const labelCls = 'text-sm font-semibold text-ink sm:pt-2.5';
 
     {
       !orderEnabled ? (
-        <p class="p-6 text-center text-muted">Ova ponuda trenutno nije dostupna u partnerskom nalogu za izabranu zemlju. Poručivanje nije moguće.</p>
+        <p class="p-6 text-center text-muted">{heldByV3 ? 'Trenutno nije dostupno.' : 'Ova ponuda trenutno nije dostupna u partnerskom nalogu za izabranu zemlju. Poručivanje nije moguće.'}</p>
       ) : (
         <form class="space-y-4 p-5 sm:p-6" novalidate data-order-form data-config={JSON.stringify(formConfig)}>
           <div class="space-y-4" data-form-fields>
