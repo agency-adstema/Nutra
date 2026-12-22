@@ -2,7 +2,7 @@ import { createHash, randomUUID } from 'node:crypto';
 import { DatabaseSync } from 'node:sqlite';
 import { getMarket } from '../config/countries';
 import { validateOrderFields } from '../lib/order/validate';
-import { cleanValue, sanitizeAttribution, pickUtm } from '../lib/tracking';
+import { cleanValue, sanitizeAttribution, pickUtm, deriveChannel, firstClickId } from '../lib/tracking';
 import { orderMessages, type OrderApiResponse } from '../lib/order/messages';
 import { archiveLead, belgradeTimestamp, type LeadArchiveRecord } from '../lib/order/lead-archive';
 import { v3Catalog, PILOT_SLUG } from './monadlead-v3-catalog';
@@ -151,11 +151,18 @@ export function createV3Handler(opts:{db:DatabaseSync; apiKey:string; salt:strin
     const phonehash=secretHash((pilot?'test:':'live:')+cat.canonicalSlug+':'+f.phoneE164);
     let row=db.prepare('SELECT * FROM leads WHERE idem=?').get(idem) as Row|undefined;
     const attribution=sanitizeAttribution(body.attribution), utm=pickUtm(attribution);
-    // Minimal provider payload. Optional traffic/visitor attribution stays local.
+    // Only the generic partner-approved search tag for actual organic search.
+    // Paid/affiliate click IDs override contradictory campaign labels.
+    const channel=deriveChannel(attribution,'zdravica.rs');
+    const organicSearch=!firstClickId(attribution)
+      && channel.medium.toLowerCase()==='organic'
+      && ['google','bing','yahoo','duckduckgo','yandex','ecosia'].includes(channel.source.toLowerCase());
+    // No landing URL, referrer, click ID, UTM or visitor data leaves for the provider.
     const payload:V3Payload={
       offer_id:cat.mapped.id,country_code:cat.geo,name:f.firstName+' '+f.lastName,phone:f.phoneE164,
       quantity:pkg.quantity,partner_click_id:row?.id??randomUUID(),
     };
+    if(organicSearch)payload.traffic_source='search';
     if(pilot)payload.test_mode='yes';
     const local:LeadArchiveRecord={created_at:belgradeTimestamp(t),status:'poslato',country:cat.geo,product_slug:cat.canonicalSlug,product_name:cat.name,offer_id:String(cat.mapped.id),package:pkg.label,price:pkg.newPrice,currency:cat.price.currency,first_name:f.firstName,last_name:f.lastName,phone:f.phoneE164,phone_national:f.phoneNational,utm_source:utm.utm_source,utm_medium:utm.utm_medium,utm_campaign:utm.utm_campaign,page:safePage(request.headers.get('referer'),true)??SITE+'/ponude/'+cat.geo.toLowerCase()+'/'+cat.slug+'/'};
     // A definitive provider validation failure can be corrected; an ambiguous
