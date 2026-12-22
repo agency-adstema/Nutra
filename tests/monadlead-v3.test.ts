@@ -50,6 +50,25 @@ describe('MonadLead v3',()=>{
       }
     }
   });
+  it.each([
+    [{referrer:'https://www.google.rs/'},'search'],
+    [{referrer:'https://www.bing.com/'},'search'],
+    [{utm_source:'google',utm_medium:'organic'},'search'],
+    [{utm_source:'Google',utm_medium:'Organic'},'search'],
+    [{utm_source:'google',utm_medium:'organic',gclid:'paid-click'},undefined],
+    [{referrer:'https://google.com/',gclid:'paid-click'},undefined],
+    [{utm_source:'google',utm_medium:'cpc'},undefined],
+    [{utm_source:'facebook',utm_medium:'organic'},undefined],
+    [{referrer:'https://www.facebook.com/'},undefined],
+    [{referrer:'https://zdravica.rs/'},undefined],
+    [{},undefined],
+  ])('only sends generic search for organic attribution %o',async(attribution,expected)=>{
+    const {h,calls,db}=setup();
+    expect((await h(req('rs-altea',phones.RS,{attribution,traffic_source:'SEO'}))).status).toBe(200);
+    expect(calls[0].body.traffic_source).toBe(expected);
+    const fields=['country_code','name','offer_id','partner_click_id','phone','quantity',...(expected?['traffic_source']:[])];
+    expect(Object.keys(calls[0].body).sort()).toEqual(fields.sort());db.close();
+  });
   it('pilot exactly one offer, always test_mode=yes, no created event, idempotent',async()=>{
     const {h,calls,db}=setup('pilot');
     expect((await h(req('ba-altea',phones.BA))).status).toBe(409);
