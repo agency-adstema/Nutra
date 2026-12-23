@@ -35,6 +35,7 @@ const details = getOfferDetails(offer.geo, offer.slug);
 const imageSrc = getOfferImage(details);
 const isAvailable = details?.availableInAccount === true;
 const orderingOn = !!(PUBLIC_ORDER_ENDPOINT && PUBLIC_CATALOG_ORDER_SUBMISSIONS);
+const isRsOCaps = offer.geo === 'RS' && offer.slug === 'o-caps';
 const isRsBeautyDerm = offer.geo === 'RS' && offer.slug === 'beauty-derm';
 const isRsVarcosin = offer.geo === 'RS' && offer.slug === 'varcosin';
 const productDescription = (isRsBeautyDerm ? 'Beauty Derm je krema iz kategorije nege i lepote. Tačan sastav, zapreminu i način primene konkretnog pakovanja proverite na originalnoj deklaraciji.' : isRsVarcosin ? 'Varcosin gel je dostupan u ponudi za Srbiju. Tačan sastav i gramažu ovog pakovanja proverite na deklaraciji.' : details?.description) || `Opis proizvoda ${offer.name} još nije dostavljen od partnera.`;
@@ -42,20 +43,32 @@ const packageName = [details?.form, details?.package].filter(Boolean).join(' · 
 const pricing = getCatalogPrice(offer.geo, offer.slug);
 const tiers = pricing?.tiers ?? [];
 const displayedPrice = tiers[0] ? formatCatalogPrice(tiers[0].newPrice, offer.geo) : null;
-const panelHighlights = [
+const panelHighlights = isRsOCaps ? ['Prema partneru: 15 kapsula (7,5 g)', 'Proverite deklaraciju pre upotrebe'] : [
   ...(details?.composition ? details.composition.split(/;\s*/).slice(0, 2).map(part => `Sastojak prema deklaraciji: ${part.trim()}`) : []),
   ...(details?.usage ? [`Način upotrebe: ${details.usage.split(/\.\s+/)[0].trim()}`] : []),
 ].slice(0, 3);
 const lc = isRsVarcosin ? null : getLcDetails(offer.geo, offer.slug);
-const composition = !isRsBeautyDerm && lc?.composition ? { ...lc.composition, sourceName: lcSourceName, checkedAt: lcCheckedAt } : null;
-const quoted = lc?.reviews ? { productName: offer.name, sourceName: lcSourceName, checkedAt: lcCheckedAt, ...lc.reviews } : null;
+const composition = !isRsBeautyDerm && lc?.composition ? {
+  ...lc.composition,
+  ...(isRsOCaps ? {
+    title: 'Sastav naveden na sajtu partnera',
+    label: 'Podaci iz partnerske ponude',
+    name: 'Beta-karoten, vitamini C i E, cink i selen',
+    latin: null,
+    inci: 'Na stranici Limited Charm navedeni su ovi sastojci i njihove količine. To nije nezavisno proverena deklaracija konkretnog pakovanja; pre upotrebe proverite pakovanje i uputstvo.',
+    tags: ['15 kapsula (7,5 g), prema partneru'],
+    imageAlt: 'Ilustrativna slika, nije deklaracija proizvoda',
+  } : {}),
+  sourceName: lcSourceName, checkedAt: lcCheckedAt
+} : null;
+const quoted = !isRsOCaps && lc?.reviews ? { productName: offer.name, sourceName: lcSourceName, checkedAt: lcCheckedAt, ...lc.reviews } : null;
 // SEO naslov, opis i H1: naziv + oblik proizvoda i fraze koje ljudi traže (iskustva, cena, sastav, gde kupiti)
 const formWord = (offerForms as Record<string, string>)[offer.slug];
-const productHeading = formWord ? `${offer.name} ${formWord}` : offer.name;
+const productHeading = isRsOCaps ? 'O Caps kapsule' : formWord ? `${offer.name} ${formWord}` : offer.name;
 const seoPlace = { RS: 'gde kupiti u Srbiji', BA: 'gdje kupiti u BiH', HR: 'gdje kupiti u Hrvatskoj' }[offer.geo];
 const hasReviews = !!quoted?.items?.length;
 const isRsProCaps = offer.geo === 'RS' && offer.slug === 'pro-caps';
-const seoTitle = isRsBeautyDerm ? 'Beauty Derm krema: cena i poručivanje u Srbiji' : isRsProCaps ? 'Pro Caps kapsule: cena i poručivanje u Srbiji' : offer.geo === 'RS' && offer.slug === 'bone-control' ? 'Bone Control gel: cena i poručivanje u Srbiji' : isRsVarcosin ? 'Varcosin gel: cena u Srbiji, dostava i plaćanje' : `${productHeading} – ${hasReviews ? 'iskustva, ' : ''}${offer.geo === 'RS' ? 'cena' : 'cijena'}, sastav i ${seoPlace}`;
+const seoTitle = isRsOCaps ? 'O Caps kapsule: cena i poručivanje u Srbiji' : isRsBeautyDerm ? 'Beauty Derm krema: cena i poručivanje u Srbiji' : isRsProCaps ? 'Pro Caps kapsule: cena i poručivanje u Srbiji' : offer.geo === 'RS' && offer.slug === 'bone-control' ? 'Bone Control gel: cena i poručivanje u Srbiji' : isRsVarcosin ? 'Varcosin gel: cena u Srbiji, dostava i plaćanje' : `${productHeading} – ${hasReviews ? 'iskustva, ' : ''}${offer.geo === 'RS' ? 'cena' : 'cijena'}, sastav i ${seoPlace}`;
 const mainIngredient = lc?.composition?.name ? lc.composition.name.charAt(0).toLowerCase() + lc.composition.name.slice(1) : '';
 const orderPlace = { RS: 'u Srbiji', BA: 'u BiH', HR: 'u Hrvatskoj' }[offer.geo];
 const descParts = (withIngredient: boolean) =>
@@ -65,7 +78,10 @@ const isSingleRsBoneControl = offer.geo === 'RS' && offer.slug === 'bone-control
 const boneControlTerms = isSingleRsBoneControl && displayedPrice ? `Jedno pakovanje košta ${displayedPrice}. Dostava je besplatna, a plaćanje je pouzećem, pri preuzimanju.` : null;
 const proCapsTerms = isRsProCaps && tiers.length === 1 && tiers[0]?.quantity === 1 && pricing?.freeShippingPerSheet && pricing?.paymentOnDelivery && displayedPrice ? `Jedno pakovanje košta ${displayedPrice}. Dostava je besplatna, a plaćanje je pouzećem, pri preuzimanju.` : null;
 const beautyDermTerms = isRsBeautyDerm && tiers.length === 1 && tiers[0]?.quantity === 1 && pricing?.freeShippingPerSheet && pricing?.paymentOnDelivery && displayedPrice ? `Jedno pakovanje kreme košta ${displayedPrice}. Dostava je besplatna, a plaćanje je pouzećem, pri preuzimanju. Zapremina nije potvrđena.` : null;
-const seoDescription = beautyDermTerms ? `Beauty Derm u Srbiji: ${beautyDermTerms}` : proCapsTerms ? `Pro Caps kapsule u Srbiji: ${proCapsTerms}` : boneControlTerms ? `Bone Control gel u Srbiji: ${boneControlTerms}` : isSingleRsVarcosin && displayedPrice ? `Varcosin gel u Srbiji: jedno pakovanje košta ${displayedPrice}. Dostava je besplatna, a plaćanje je pouzećem, pri preuzimanju.` : descParts(true).length <= 160 ? descParts(true) : descParts(false);
+const oCapsTerms = isRsOCaps && tiers.length === 1 && tiers[0]?.quantity === 1 && pricing?.freeShippingPerSheet && pricing?.paymentOnDelivery && displayedPrice
+  ? `Cena jednog pakovanja je ${displayedPrice}. Besplatna dostava, plaćanje pouzećem. Pre upotrebe proverite deklaraciju.`
+  : null;
+const seoDescription = oCapsTerms ? `O Caps kapsule u Srbiji: ${oCapsTerms}` : beautyDermTerms ? `Beauty Derm u Srbiji: ${beautyDermTerms}` : proCapsTerms ? `Pro Caps kapsule u Srbiji: ${proCapsTerms}` : boneControlTerms ? `Bone Control gel u Srbiji: ${boneControlTerms}` : isSingleRsVarcosin && displayedPrice ? `Varcosin gel u Srbiji: jedno pakovanje košta ${displayedPrice}. Dostava je besplatna, a plaćanje je pouzećem, pri preuzimanju.` : descParts(true).length <= 160 ? descParts(true) : descParts(false);
 const crumbs = [
   { name: 'Ponude', href: '/ponude/' },
   { name: info.name, href: geoUrl(offer.geo) },
@@ -133,7 +149,7 @@ const productInfo = {
             name={offer.name}
             headline={productHeading}
             categoryName={primaryVertical}
-            description={boneControlTerms || proCapsTerms || beautyDermTerms || productDescription}
+            description={oCapsTerms || boneControlTerms || proCapsTerms || beautyDermTerms || productDescription}
             form={details?.form}
             packageSize={details?.package}
             highlights={panelHighlights}
@@ -169,6 +185,7 @@ const productInfo = {
             <div class="px-1 pt-3 leading-relaxed text-ink/90 lg:px-0 lg:pt-4">
               <p>{productDescription}</p>
               {packageName && <p class="mt-3"><strong>Vrsta i pakovanje:</strong> {packageName}.</p>}
+              {isRsOCaps && <p class="mt-3">Veličina pakovanja preuzeta je iz partnerske ponude. Ove kapsule ne mogu zameniti pregled, dijagnozu ili propisano lečenje. <a class="font-semibold text-brand underline" href="/vodici/pregled-ocnog-dna/">Kako izgleda pregled očnog dna?</a></p>}
               {isRsBeautyDerm && <p class="mt-3"><strong>Pakovanje:</strong> Krema, jedno pakovanje prema ponudi. Zapremina i potpuna INCI lista nisu nezavisno potvrđene; zato proverite deklaraciju konkretne isporučene kreme.</p>}
               {editorialPath && (
                 <p class="mt-3"><a class="font-semibold text-brand underline" href={editorialPath}>Pročitajte vodič o proizvodu {offer.name}</a></p>
@@ -190,6 +207,7 @@ const productInfo = {
                 <h3 class="text-lg font-semibold text-brand-strong">Način upotrebe prema partneru</h3>
                 <p class="mt-2 text-ink/90">{details?.usage || 'Način upotrebe nije dostavljen. Proverite originalno uputstvo.'}</p>
               </div>
+              {isRsOCaps && <p class="text-sm text-muted">Izvor: <a class="underline" href="https://limitedcharm.com/rs/proizvod/o-caps" rel="nofollow noopener noreferrer">Limited Charm, O Caps</a> (provereno 23.12.2026). Podaci iz ponude nisu isto što i originalna deklaracija.</p>}
               <p class="text-xs text-muted">Pre primene proverite originalno pakovanje. Ne prekoračujte preporučenu upotrebu sa deklaracije.</p>
             </div>
           </details>
@@ -268,7 +286,7 @@ const productInfo = {
           <h2 id="detalji-title" class="text-2xl font-semibold text-brand-strong sm:text-[2rem]">Detaljnije o proizvodu {offer.name}</h2>
           <div class="prose-bk mt-3">
             <p>{productDescription}</p>
-            {details?.composition && <p><strong>Deklarisani sastojci:</strong> {details.composition}</p>}
+            {details?.composition && <p><strong>{isRsOCaps ? 'Sastav iz ponude partnera:' : 'Deklarisani sastojci:'}</strong> {details.composition}</p>}
             <p>Podaci o sastavu, nameni i načinu korišćenja su iz partnerske dokumentacije. Proverite deklaraciju; oznaka kategorije ne dokazuje terapijsku efikasnost.</p>
           </div>
         </div>
