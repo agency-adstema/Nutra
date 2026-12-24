@@ -36,14 +36,15 @@ const imageSrc = getOfferImage(details);
 const isAvailable = details?.availableInAccount === true;
 const orderingOn = !!(PUBLIC_ORDER_ENDPOINT && PUBLIC_CATALOG_ORDER_SUBMISSIONS);
 const isRsOCaps = offer.geo === 'RS' && offer.slug === 'o-caps';
+const isRsProCaps = offer.geo === 'RS' && offer.slug === 'pro-caps';
 const isRsBeautyDerm = offer.geo === 'RS' && offer.slug === 'beauty-derm';
 const isRsVarcosin = offer.geo === 'RS' && offer.slug === 'varcosin';
-const productDescription = (isRsBeautyDerm ? 'Beauty Derm je krema iz kategorije nege i lepote. Tačan sastav, zapreminu i način primene konkretnog pakovanja proverite na originalnoj deklaraciji.' : isRsVarcosin ? 'Varcosin gel je dostupan u ponudi za Srbiju. Tačan sastav i gramažu ovog pakovanja proverite na deklaraciji.' : details?.description) || `Opis proizvoda ${offer.name} još nije dostavljen od partnera.`;
+const productDescription = (isRsProCaps ? 'Pro Caps je dodatak ishrani u kapsulama iz kategorije prostate i muškog zdravlja. Prodavac Limited Charm u ponudi za Srbiju navodi 15 kapsula (7,5 g), ekstrakt semena bundeve, cink i vitamin E. Sastav i veličinu konkretnog pakovanja koje se isporučuje preko Moje Zdravice proverite na originalnoj deklaraciji.' : isRsBeautyDerm ? 'Beauty Derm je krema iz kategorije nege i lepote. Tačan sastav, zapreminu i način primene konkretnog pakovanja proverite na originalnoj deklaraciji.' : isRsVarcosin ? 'Varcosin gel je dostupan u ponudi za Srbiju. Tačan sastav i gramažu ovog pakovanja proverite na deklaraciji.' : details?.description) || `Opis proizvoda ${offer.name} još nije dostavljen od partnera.`;
 const packageName = [details?.form, details?.package].filter(Boolean).join(' · ');
 const pricing = getCatalogPrice(offer.geo, offer.slug);
 const tiers = pricing?.tiers ?? [];
 const displayedPrice = tiers[0] ? formatCatalogPrice(tiers[0].newPrice, offer.geo) : null;
-const panelHighlights = isRsOCaps ? ['Prema partneru: 15 kapsula (7,5 g)', 'Proverite deklaraciju pre upotrebe'] : [
+const panelHighlights = isRsProCaps ? ['Limited Charm RS navodi 15 kapsula (7,5 g)', 'Proverite deklaraciju konkretnog pakovanja'] : isRsOCaps ? ['Prema partneru: 15 kapsula (7,5 g)', 'Proverite deklaraciju pre upotrebe'] : [
   ...(details?.composition ? details.composition.split(/;\s*/).slice(0, 2).map(part => `Sastojak prema deklaraciji: ${part.trim()}`) : []),
   ...(details?.usage ? [`Način upotrebe: ${details.usage.split(/\.\s+/)[0].trim()}`] : []),
 ].slice(0, 3);
@@ -58,16 +59,23 @@ const composition = !isRsBeautyDerm && lc?.composition ? {
     inci: 'Na stranici Limited Charm navedeni su ovi sastojci i njihove količine. To nije nezavisno proverena deklaracija konkretnog pakovanja; pre upotrebe proverite pakovanje i uputstvo.',
     tags: ['15 kapsula (7,5 g), prema partneru'],
     imageAlt: 'Ilustrativna slika, nije deklaracija proizvoda',
+  } : isRsProCaps ? {
+    title: 'Sastav naveden u ponudi Limited Charm za Srbiju',
+    label: 'Podaci drugog prodavca',
+    name: 'Ekstrakt semena bundeve, cink i vitamin E',
+    latin: null,
+    inci: 'Limited Charm navodi suvi ekstrakt semena bundeve (10:1), cink i vitamin E. Nije potvrđeno da deklaracija konkretnog pakovanja koje nudimo odgovara ovim podacima. Tačne količine, pomoćne sastojke, upozorenja i uputstvo proverite na originalnom pakovanju.',
+    tags: ['15 kapsula (7,5 g), prema Limited Charm'],
+    imageAlt: 'Ilustrativna slika, nije deklaracija proizvoda',
   } : {}),
   sourceName: lcSourceName, checkedAt: lcCheckedAt
 } : null;
-const quoted = !isRsOCaps && lc?.reviews ? { productName: offer.name, sourceName: lcSourceName, checkedAt: lcCheckedAt, ...lc.reviews } : null;
+const quoted = !isRsOCaps && !isRsProCaps && lc?.reviews ? { productName: offer.name, sourceName: lcSourceName, checkedAt: lcCheckedAt, ...lc.reviews } : null;
 // SEO naslov, opis i H1: naziv + oblik proizvoda i fraze koje ljudi traže (iskustva, cena, sastav, gde kupiti)
 const formWord = (offerForms as Record<string, string>)[offer.slug];
 const productHeading = isRsOCaps ? 'O Caps kapsule' : formWord ? `${offer.name} ${formWord}` : offer.name;
 const seoPlace = { RS: 'gde kupiti u Srbiji', BA: 'gdje kupiti u BiH', HR: 'gdje kupiti u Hrvatskoj' }[offer.geo];
 const hasReviews = !!quoted?.items?.length;
-const isRsProCaps = offer.geo === 'RS' && offer.slug === 'pro-caps';
 const seoTitle = isRsOCaps ? 'O Caps kapsule: cena i poručivanje u Srbiji' : isRsBeautyDerm ? 'Beauty Derm krema: cena i poručivanje u Srbiji' : isRsProCaps ? 'Pro Caps kapsule: cena i poručivanje u Srbiji' : offer.geo === 'RS' && offer.slug === 'bone-control' ? 'Bone Control gel: cena i poručivanje u Srbiji' : isRsVarcosin ? 'Varcosin gel: cena u Srbiji, dostava i plaćanje' : `${productHeading} – ${hasReviews ? 'iskustva, ' : ''}${offer.geo === 'RS' ? 'cena' : 'cijena'}, sastav i ${seoPlace}`;
 const mainIngredient = lc?.composition?.name ? lc.composition.name.charAt(0).toLowerCase() + lc.composition.name.slice(1) : '';
 const orderPlace = { RS: 'u Srbiji', BA: 'u BiH', HR: 'u Hrvatskoj' }[offer.geo];
@@ -151,8 +159,9 @@ const productInfo = {
             categoryName={primaryVertical}
             description={oCapsTerms || boneControlTerms || proCapsTerms || beautyDermTerms || productDescription}
             form={details?.form}
-            packageSize={details?.package}
+            packageSize={isRsProCaps ? '15 kapsula (prema Limited Charm RS)' : details?.package}
             highlights={panelHighlights}
+            showExternalSocialProof={!isRsProCaps}
             pricing={pricing}
           />
         </div>
@@ -185,6 +194,7 @@ const productInfo = {
             <div class="px-1 pt-3 leading-relaxed text-ink/90 lg:px-0 lg:pt-4">
               <p>{productDescription}</p>
               {packageName && <p class="mt-3"><strong>Vrsta i pakovanje:</strong> {packageName}.</p>}
+              {isRsProCaps && <p class="mt-3">Nije potvrđeno da ovaj proizvod leči uvećanu prostatu ili smetnje pri mokrenju. Pročitajte i vodič <a class="font-semibold text-brand underline" href="/vodici/uvecana-prostata-simptomi/">o simptomima uvećane prostate</a>; ako imate tegobe, posavetujte se sa lekarom.</p>}
               {isRsOCaps && <p class="mt-3">Veličina pakovanja preuzeta je iz partnerske ponude. Ove kapsule ne mogu zameniti pregled, dijagnozu ili propisano lečenje. <a class="font-semibold text-brand underline" href="/vodici/pregled-ocnog-dna/">Kako izgleda pregled očnog dna?</a></p>}
               {isRsBeautyDerm && <p class="mt-3"><strong>Pakovanje:</strong> Krema, jedno pakovanje prema ponudi. Zapremina i potpuna INCI lista nisu nezavisno potvrđene; zato proverite deklaraciju konkretne isporučene kreme.</p>}
               {editorialPath && (
@@ -200,13 +210,14 @@ const productInfo = {
             </summary>
             <div class="space-y-4 px-1 pt-3 lg:px-0 lg:pt-4">
               <div class="rounded-2xl border border-line bg-paper p-4">
-                <h3 class="font-semibold text-ink">Sastav prema dokumentaciji partnera</h3>
-                <p class="mt-2 text-ink/90">{details?.composition || 'Sastav još nije dostavljen. Neophodno je proveriti deklaraciju.'}</p>
+                <h3 class="font-semibold text-ink">{isRsProCaps ? 'Sastav naveden na sajtu drugog prodavca' : 'Sastav prema dokumentaciji partnera'}</h3>
+                <p class="mt-2 text-ink/90">{isRsProCaps ? 'Limited Charm za Srbiju navodi ekstrakt semena bundeve, cink i vitamin E. Nismo potvrdili originalnu deklaraciju našeg konkretnog pakovanja.' : details?.composition || 'Sastav još nije dostavljen. Neophodno je proveriti deklaraciju.'}</p>
               </div>
               <div class="rounded-2xl bg-brand-2/80 p-4">
                 <h3 class="text-lg font-semibold text-brand-strong">Način upotrebe prema partneru</h3>
                 <p class="mt-2 text-ink/90">{details?.usage || 'Način upotrebe nije dostavljen. Proverite originalno uputstvo.'}</p>
               </div>
+              {isRsProCaps && <p class="text-sm text-muted">Izvor: <a class="underline" href="https://limitedcharm.com/rs/proizvod/pro-caps" rel="nofollow noopener noreferrer">Limited Charm, Pro Caps (RS)</a> (provereno 24.12.2026). Podaci se odnose na njihovu ponudu, ne na nezavisno proverenu deklaraciju našeg pakovanja.</p>}
               {isRsOCaps && <p class="text-sm text-muted">Izvor: <a class="underline" href="https://limitedcharm.com/rs/proizvod/o-caps" rel="nofollow noopener noreferrer">Limited Charm, O Caps</a> (provereno 23.12.2026). Podaci iz ponude nisu isto što i originalna deklaracija.</p>}
               <p class="text-xs text-muted">Pre primene proverite originalno pakovanje. Ne prekoračujte preporučenu upotrebu sa deklaracije.</p>
             </div>
@@ -287,7 +298,7 @@ const productInfo = {
           <div class="prose-bk mt-3">
             <p>{productDescription}</p>
             {details?.composition && <p><strong>{isRsOCaps ? 'Sastav iz ponude partnera:' : 'Deklarisani sastojci:'}</strong> {details.composition}</p>}
-            <p>Podaci o sastavu, nameni i načinu korišćenja su iz partnerske dokumentacije. Proverite deklaraciju; oznaka kategorije ne dokazuje terapijsku efikasnost.</p>
+            <p>{isRsProCaps ? 'Podaci preuzeti iz ponude Limited Charm ne potvrđuju da je sastav našeg konkretnog pakovanja isti. Proverite deklaraciju; oznaka kategorije ne dokazuje terapijsku efikasnost.' : 'Podaci o sastavu, nameni i načinu korišćenja su iz partnerske dokumentacije. Proverite deklaraciju; oznaka kategorije ne dokazuje terapijsku efikasnost.'}</p>
           </div>
         </div>
         <aside class="space-y-4">
