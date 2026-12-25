@@ -81,7 +81,7 @@ faq:
   - q: Da li Go Slim smem da pijem svaki dan?
     a: Ne. Prodavac navodi 2–3 puta nedeljno, u ciklusu od 1–2 nedelje, a EMA za laksative sa krušinom navodi najviše nedelju dana upotrebe. Ako zatvor traje duže, javite se lekaru.
   - q: Kakva su iskustva sa Go Slim čajem?
-    a: Nemamo nezavisno potvrđene recenzije kupaca Moje Zdravice za ovaj proizvod. Realno je očekivati mekšu stolicu i manje nadimanja.
+    a: Na ovoj stranici prikazujemo ocenu i komentare iz druge javne ponude. To nisu potvrđene recenzije kupaca ovog sajta. Realno je očekivati mekšu stolicu i manje nadimanja.
 faqSchema: false
 sources:
   - title: Sennae folium — sažetak HMPC

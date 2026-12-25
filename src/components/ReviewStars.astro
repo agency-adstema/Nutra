@@ -1,5 +1,5 @@
 ---
-import { getExactExternalReview } from '../data/external-reviews';
+import { getExternalReview } from '../data/external-reviews';
 import type { OfferGeo } from '../data/offers';
 
 interface Props {
@@ -9,7 +9,8 @@ interface Props {
   showMissing?: boolean;
 }
 const { geo, slug, showMissing = false } = Astro.props;
-const review = getExactExternalReview(geo, slug);
+const review = getExternalReview(geo, slug);
+const sourceMarket = review?.sourceUrl.match(/\/(rs|ba|hr)\/proizvod\//i)?.[1]?.toUpperCase();
 const score = review?.score.toFixed(1).replace('.', ',');
 const count = review?.count.toLocaleString('sr-RS');
 const fill = review ? `${Math.max(0, Math.min(100, review.score / 5 * 100))}%` : '0%';
@@ -29,7 +30,7 @@ const fill = review ? `${Math.max(0, Math.min(100, review.score / 5 * 100))}%` :
       <strong class="font-semibold text-ink">{score}</strong>
       <span class="text-muted">({count})</span>
       
-      <span class="basis-full text-[10px] leading-tight text-muted">Ocena iz druge javne ponude; nije ocena kupaca Moje Zdravice i nije nezavisno proverena.</span>
+      <span class="basis-full text-[10px] leading-tight text-muted">Ocena iz druge javne ponude{sourceMarket && sourceMarket !== geo ? ` (${sourceMarket}; pakovanje može biti različito)` : ''}; nije ocena kupaca Moje Zdravice i nije nezavisno proverena.</span>
     </span>
   ) : showMissing ? (
     <span class="text-[11px] text-muted" data-reviews-missing>Ocene nisu dostupne</span>

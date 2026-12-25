@@ -88,7 +88,7 @@ faq:
   - q: Da li je Para Caps prevara?
     a: "Para Caps je dodatak ishrani sa deklarisanim sastavom od tri poznate biljke. Ipak, količine ekstrakata nisu navedene i nema studija za sam proizvod. Budite oprezni prema svakom obećanju da kapsule čiste telo od parazita, jer to nije dokazano."
   - q: Kakva su iskustva sa Para Caps kapsulama?
-    a: Nemamo nezavisno potvrđene recenzije kupaca Moje Zdravice za ovaj proizvod. Osećaj lakšeg stomaka nije dokaz da parazita nema, to pokazuje samo analiza.
+    a: Na ovoj stranici prikazujemo ocenu i komentare iz druge javne ponude. To nisu potvrđene recenzije kupaca ovog sajta. Osećaj lakšeg stomaka nije dokaz da parazita nema, to pokazuje samo analiza.
 faqSchema: false
 sources:
   - title: Juglandis folium (list oraha) — sažetak HMPC

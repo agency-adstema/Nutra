@@ -94,7 +94,7 @@ faq:
   - q: Da li je Diatea prevara?
     a: "Diatea je dodatak ishrani sa deklarisanim sastavom od sedam poznatih biljaka. Za samu mešavinu nema javno dostupnih studija. Budite oprezni prema svakom obećanju da čaj reguliše šećer ili zamenjuje lekove. Američki NCCIH upozorava da proizvodi koji se nude kao zamena za lek za dijabetes mogu da budu štetni."
   - q: Kakva su iskustva sa Diatea čajem?
-    a: Nemamo nezavisno potvrđene recenzije kupaca Moje Zdravice za ovaj proizvod. Šećer se ne procenjuje po osećaju, pa ga redovno merite i vrednosti pokažite lekaru.
+    a: Na ovoj stranici prikazujemo ocenu i komentare iz druge javne ponude. To nisu potvrđene recenzije kupaca ovog sajta. Šećer se ne procenjuje po osećaju, pa ga redovno merite i vrednosti pokažite lekaru.
 faqSchema: false
 sources:
   - title: Phaseoli fructus sine semine (mahuna pasulja) — sažetak HMPC

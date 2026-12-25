@@ -84,7 +84,7 @@ faq:
   - q: Da li je Prostamid prevara?
     a: "Prostamid je dodatak ishrani sa deklarisanim sastavom od pet poznatih biljaka. Za samu mešavinu nema javno dostupnih studija, a za koren koprive EMA navodi tradicionalnu upotrebu kod tegoba sa mokrenjem. Budite oprezni prema svakom obećanju da čaj smanjuje prostatu ili zamenjuje lekove, jer to nije dokazano."
   - q: Kakva su iskustva sa Prostamid čajem?
-    a: Nemamo nezavisno potvrđene recenzije kupaca Moje Zdravice za ovaj proizvod. Tegobe sa mokrenjem prirodno variraju, pa je korisno da ih pratite i pokažete lekaru.
+    a: Na ovoj stranici prikazujemo ocenu i komentare iz druge javne ponude. To nisu potvrđene recenzije kupaca ovog sajta. Tegobe sa mokrenjem prirodno variraju, pa je korisno da ih pratite i pokažete lekaru.
 faqSchema: false
 sources:
   - title: "European Union herbal monograph on Urtica dioica L.; Urtica urens L., radix (koren koprive), Revision 1"

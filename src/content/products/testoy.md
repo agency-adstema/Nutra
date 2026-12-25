@@ -75,7 +75,7 @@ faq:
   - q: Mogu li da pijem TestoY uz druge vitamine?
     a: Pazite na zbir cinka. Jedna kapsula ima 15 mg, a EFSA kao gornju bezbednu granicu za odrasle navodi 25 mg cinka dnevno iz svih izvora. Ako već pijete multivitamin ili cink, pitajte farmaceuta.
   - q: Kakva su iskustva sa TestoY kapsulama?
-    a: Nemamo nezavisno potvrđene recenzije kupaca Moje Zdravice za ovaj proizvod. Efekat ženšena na energiju je blag i razlikuje se od osobe do osobe.
+    a: Na ovoj stranici prikazujemo ocenu i komentare iz druge javne ponude. To nisu potvrđene recenzije kupaca ovog sajta. Efekat ženšena na energiju je blag i razlikuje se od osobe do osobe.
 faqSchema: false
 sources:
   - title: Ginseng radix — sažetak HMPC

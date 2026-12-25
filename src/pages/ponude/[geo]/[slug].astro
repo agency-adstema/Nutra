@@ -11,6 +11,9 @@ import { catalogMarkets, geoUrl, offerUrl, offers, verticalLabel, type Offer } f
 import { getOfferDetails, getOfferImage } from '../../../data/offer-details';
 import { getCatalogPrice, formatCatalogPrice, popularPackageBadge, deliveryTerms } from '../../../data/offer-pricing';
 import ProductSalesPanel from '../../../components/product/ProductSalesPanel.astro';
+import ProductComposition from '../../../components/product/ProductComposition.astro';
+import QuotedReviews from '../../../components/product/QuotedReviews.astro';
+import { getLcDetails, lcCheckedAt } from '../../../data/limitedcharm-details';
 import { editorialCanonicalForOffer, isOfferIndexable, regionalOfferAlternates } from '../../../data/offer-indexing';
 import offerForms from '../../../data/offer-forms.json';
 import { PUBLIC_ORDER_ENDPOINT, PUBLIC_CATALOG_ORDER_SUBMISSIONS } from 'astro:env/client';
@@ -46,11 +49,34 @@ const panelHighlights = isHrNautubone ? ['Pakiranje 100 ml prema katalogu partne
   ...(details?.composition ? details.composition.split(/;\s*/).slice(0, 2).map(part => `Sastojak prema deklaraciji: ${part.trim()}`) : []),
   ...(details?.usage ? [`Način upotrebe: ${details.usage.split(/\.\s+/)[0].trim()}`] : []),
 ].slice(0, 3);
+const lc = isRsVarcosin || isHrNautubone ? null : getLcDetails(offer.geo, offer.slug);
+const composition = !isRsBeautyDerm && lc?.composition ? {
+  ...lc.composition,
+  ...(isRsOCaps ? {
+    title: 'Sastav naveden u javnom opisu',
+    label: 'Podaci iz javnog opisa',
+    name: 'Beta-karoten, vitamini C i E, cink i selen',
+    latin: null,
+    inci: 'U javnom opisu za ovaj naziv navedeni su ovi sastojci i njihove količine. To nije nezavisno proverena deklaracija konkretnog pakovanja; pre upotrebe proverite pakovanje i uputstvo.',
+    tags: ['15 kapsula (7,5 g), prema javnom opisu'],
+    imageAlt: 'Ilustrativna slika, nije deklaracija proizvoda',
+  } : isRsProCaps ? {
+    title: 'Sastav naveden u javnoj ponudi za Srbiju',
+    label: 'Podaci drugog prodavca',
+    name: 'Ekstrakt semena bundeve, cink i vitamin E',
+    latin: null,
+    inci: 'Javni opis navodi suvi ekstrakt semena bundeve (10:1), cink i vitamin E. Nije potvrđeno da deklaracija konkretnog pakovanja koje nudimo odgovara ovim podacima. Tačne količine, pomoćne sastojke, upozorenja i uputstvo proverite na originalnom pakovanju.',
+    tags: ['15 kapsula (7,5 g), prema javnom opisu'],
+    imageAlt: 'Ilustrativna slika, nije deklaracija proizvoda',
+  } : {}),
+  sourceNote: 'Podaci iz javnog opisa za isti naziv proizvoda nisu potvrđena deklaracija konkretnog pakovanja. Proverite originalnu deklaraciju pre upotrebe.', checkedAt: lcCheckedAt
+} : null;
+const quoted = !isRsOCaps && !isRsProCaps && lc?.reviews ? { productName: offer.name, sourceName: 'Druga javna ponuda', checkedAt: lcCheckedAt, ...lc.reviews } : null;
 // SEO naslov, opis i H1: naziv + oblik proizvoda i fraze koje ljudi traže (iskustva, cena, sastav, gde kupiti)
 const formWord = (offerForms as Record<string, string>)[offer.slug];
 const productHeading = isRsOCaps ? 'O Caps kapsule' : formWord ? `${offer.name} ${formWord}` : offer.name;
 const seoPlace = { RS: 'gde kupiti u Srbiji', BA: 'gdje kupiti u BiH', HR: 'gdje kupiti u Hrvatskoj' }[offer.geo];
-const hasReviews = false;
+const hasReviews = !!quoted?.items?.length;
 const seoTitle = isHrNautubone ? 'Nautubone gel: cijena, pakiranje i dostava u Hrvatskoj' : isRsOCaps ? 'O Caps kapsule: cena i poručivanje u Srbiji' : isRsBeautyDerm ? 'Beauty Derm krema: cena i poručivanje u Srbiji' : isRsProCaps ? 'Pro Caps kapsule: cena i poručivanje u Srbiji' : offer.geo === 'RS' && offer.slug === 'bone-control' ? 'Bone Control gel: cena i poručivanje u Srbiji' : isRsVarcosin ? 'Varcosin gel: cena u Srbiji, dostava i plaćanje' : `${productHeading} – ${hasReviews ? 'iskustva, ' : ''}${offer.geo === 'RS' ? 'cena' : 'cijena'}, sastav i ${seoPlace}`;
 const mainIngredient = '';
 const orderPlace = { RS: 'u Srbiji', BA: 'u BiH', HR: 'u Hrvatskoj' }[offer.geo];
@@ -74,6 +100,7 @@ const tabs = [
   { href: '#opis', label: 'Opis proizvoda' },
   { href: '#sastav', label: 'Sastav i upotreba' },
   { href: '#cena', label: 'Cena i pakovanja' },
+  ...(quoted ? [{ href: '#recenzije', label: 'Recenzije' }] : []),
   { href: '#poruci', label: 'Poručite' },
 ];
 const isSingleRsDiaCaps = offer.geo === 'RS' && offer.slug === 'dia-caps' && tiers.length === 1 && tiers[0]?.quantity === 1;
@@ -274,6 +301,8 @@ const productInfo = {
         </section>
       )}
 
+      <ProductComposition data={composition} />
+
       <section class="container-site grid gap-8 lg:grid-cols-[1.55fr_1fr] lg:gap-12" aria-labelledby="detalji-title">
         <div>
           <h2 id="detalji-title" class="text-2xl font-semibold text-brand-strong sm:text-[2rem]">Detaljnije o proizvodu {offer.name}</h2>
@@ -298,6 +327,8 @@ const productInfo = {
         </aside>
       </section>
 
+
+      <QuotedReviews data={quoted} />
 
       <div class="container-site"><FaqList items={faq} title={`Često postavljana pitanja o proizvodu ${offer.name}`} /></div>
 

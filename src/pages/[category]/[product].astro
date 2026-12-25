@@ -6,6 +6,9 @@ import Icon from '../../components/Icon.astro';
 import ProductHero from '../../components/product/ProductHero.astro';
 import ProductOverview from '../../components/product/ProductOverview.astro';
 import ProductComposition from '../../components/product/ProductComposition.astro';
+import QuotedReviews from '../../components/product/QuotedReviews.astro';
+import { getExternalReview } from '../../data/external-reviews';
+import { getLcDetails, lcCheckedAt } from '../../data/limitedcharm-details';
 import VideoReviews from '../../components/product/VideoReviews.astro';
 import OrderForm from '../../components/product/OrderForm.astro';
 import StickyCta from '../../components/product/StickyCta.astro';
@@ -39,11 +42,25 @@ const pv = priceView(d.priceStatus, d.packages);
 const path = productUrl(product);
 const catalogOffer = catalogOfferForEditorialPath(path);
 const siteUrl = (Astro.site?.toString() ?? '').replace(/\/$/, '');
-// Competitor data remains available for internal research. Only the editorial
-// composition and independently permissioned videos can appear on the public page.
+const lc = getLcDetails(d.countryCode, d.slug);
+const ext = d.countryCode === 'RS' || d.countryCode === 'BA' || d.countryCode === 'HR' ? getExternalReview(d.countryCode, d.slug) : undefined;
 const composition = d.composition
   ? { ...d.composition, label: d.composition.activeLabel, name: d.composition.activeName, latin: d.composition.activeLatin }
-  : null;
+  : lc?.composition
+    ? { ...lc.composition, sourceNote: 'Podaci iz javnog opisa za isti naziv proizvoda nisu potvrđena deklaracija konkretnog pakovanja. Proverite originalnu deklaraciju pre upotrebe.', checkedAt: lcCheckedAt }
+    : null;
+const quoted = d.quotedReviews
+  ? {
+      productName: d.name,
+      sourceName: 'Druga javna ponuda',
+      checkedAt: d.quotedReviews.checkedAt,
+      score: lc?.reviews?.score ?? ext?.score,
+      count: lc?.reviews?.count ?? ext?.count,
+      items: d.quotedReviews.items,
+    }
+  : lc?.reviews
+    ? { productName: d.name, sourceName: 'Druga javna ponuda', checkedAt: lcCheckedAt, ...lc.reviews }
+    : null;
 const heroImg = await getImage({ src: d.heroImage, width: 1104, format: 'jpg' });
 
 const productLd = productSchema({
@@ -64,6 +81,7 @@ const tabs = [
   { href: '#opis', label: 'Opis proizvoda' },
   { href: '#sastav', label: 'Sastav i upotreba' },
   { href: '#cena', label: 'Cena i pakovanja' },
+  ...(quoted ? [{ href: '#recenzije', label: 'Recenzije' }] : []),
   ...(videos.length ? [{ href: '#video', label: 'Video iskustva' }] : []),
   ...(d.orderEnabled ? [{ href: '#poruci', label: 'Poručite' }] : []),
 ];
@@ -205,6 +223,8 @@ const productInfo = {
         )
       }
 
+
+      <QuotedReviews data={quoted} />
 
       <div class="container-site">
         <FaqList items={d.faq} title={`Često postavljana pitanja o proizvodu ${d.name}`} />
