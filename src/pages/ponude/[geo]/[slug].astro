@@ -35,20 +35,21 @@ const details = getOfferDetails(offer.geo, offer.slug);
 const imageSrc = getOfferImage(details);
 const isAvailable = details?.availableInAccount === true;
 const orderingOn = !!(PUBLIC_ORDER_ENDPOINT && PUBLIC_CATALOG_ORDER_SUBMISSIONS);
+const isHrNautubone = offer.geo === 'HR' && offer.slug === 'nautubone';
 const isRsOCaps = offer.geo === 'RS' && offer.slug === 'o-caps';
 const isRsProCaps = offer.geo === 'RS' && offer.slug === 'pro-caps';
 const isRsBeautyDerm = offer.geo === 'RS' && offer.slug === 'beauty-derm';
 const isRsVarcosin = offer.geo === 'RS' && offer.slug === 'varcosin';
-const productDescription = (isRsProCaps ? 'Pro Caps je dodatak ishrani u kapsulama iz kategorije prostate i muškog zdravlja. Prodavac Limited Charm u ponudi za Srbiju navodi 15 kapsula (7,5 g), ekstrakt semena bundeve, cink i vitamin E. Sastav i veličinu konkretnog pakovanja koje se isporučuje preko Moje Zdravice proverite na originalnoj deklaraciji.' : isRsBeautyDerm ? 'Beauty Derm je krema iz kategorije nege i lepote. Tačan sastav, zapreminu i način primene konkretnog pakovanja proverite na originalnoj deklaraciji.' : isRsVarcosin ? 'Varcosin gel je dostupan u ponudi za Srbiju. Tačan sastav i gramažu ovog pakovanja proverite na deklaraciji.' : details?.description) || `Opis proizvoda ${offer.name} još nije dostavljen od partnera.`;
+const productDescription = (isHrNautubone ? 'Nautubone je gel iz kategorije njege zglobova. Partnerski katalog navodi pakiranje od 100 ml. Točan sastav, namjenu i način primjene provjerite na originalnoj deklaraciji konkretne isporučene tube.' : isRsProCaps ? 'Pro Caps je dodatak ishrani u kapsulama iz kategorije prostate i muškog zdravlja. Prodavac Limited Charm u ponudi za Srbiju navodi 15 kapsula (7,5 g), ekstrakt semena bundeve, cink i vitamin E. Sastav i veličinu konkretnog pakovanja koje se isporučuje preko Moje Zdravice proverite na originalnoj deklaraciji.' : isRsBeautyDerm ? 'Beauty Derm je krema iz kategorije nege i lepote. Tačan sastav, zapreminu i način primene konkretnog pakovanja proverite na originalnoj deklaraciji.' : isRsVarcosin ? 'Varcosin gel je dostupan u ponudi za Srbiju. Tačan sastav i gramažu ovog pakovanja proverite na deklaraciji.' : details?.description) || `Opis proizvoda ${offer.name} još nije dostavljen od partnera.`;
 const packageName = [details?.form, details?.package].filter(Boolean).join(' · ');
 const pricing = getCatalogPrice(offer.geo, offer.slug);
 const tiers = pricing?.tiers ?? [];
 const displayedPrice = tiers[0] ? formatCatalogPrice(tiers[0].newPrice, offer.geo) : null;
-const panelHighlights = isRsProCaps ? ['Limited Charm RS navodi 15 kapsula (7,5 g)', 'Proverite deklaraciju konkretnog pakovanja'] : isRsOCaps ? ['Prema partneru: 15 kapsula (7,5 g)', 'Proverite deklaraciju pre upotrebe'] : [
+const panelHighlights = isHrNautubone ? ['Pakiranje 100 ml prema katalogu partnera', 'Provjerite originalnu deklaraciju prije uporabe'] : isRsProCaps ? ['Limited Charm RS navodi 15 kapsula (7,5 g)', 'Proverite deklaraciju konkretnog pakovanja'] : isRsOCaps ? ['Prema partneru: 15 kapsula (7,5 g)', 'Proverite deklaraciju pre upotrebe'] : [
   ...(details?.composition ? details.composition.split(/;\s*/).slice(0, 2).map(part => `Sastojak prema deklaraciji: ${part.trim()}`) : []),
   ...(details?.usage ? [`Način upotrebe: ${details.usage.split(/\.\s+/)[0].trim()}`] : []),
 ].slice(0, 3);
-const lc = isRsVarcosin ? null : getLcDetails(offer.geo, offer.slug);
+const lc = isRsVarcosin || isHrNautubone ? null : getLcDetails(offer.geo, offer.slug);
 const composition = !isRsBeautyDerm && lc?.composition ? {
   ...lc.composition,
   ...(isRsOCaps ? {
@@ -76,7 +77,7 @@ const formWord = (offerForms as Record<string, string>)[offer.slug];
 const productHeading = isRsOCaps ? 'O Caps kapsule' : formWord ? `${offer.name} ${formWord}` : offer.name;
 const seoPlace = { RS: 'gde kupiti u Srbiji', BA: 'gdje kupiti u BiH', HR: 'gdje kupiti u Hrvatskoj' }[offer.geo];
 const hasReviews = !!quoted?.items?.length;
-const seoTitle = isRsOCaps ? 'O Caps kapsule: cena i poručivanje u Srbiji' : isRsBeautyDerm ? 'Beauty Derm krema: cena i poručivanje u Srbiji' : isRsProCaps ? 'Pro Caps kapsule: cena i poručivanje u Srbiji' : offer.geo === 'RS' && offer.slug === 'bone-control' ? 'Bone Control gel: cena i poručivanje u Srbiji' : isRsVarcosin ? 'Varcosin gel: cena u Srbiji, dostava i plaćanje' : `${productHeading} – ${hasReviews ? 'iskustva, ' : ''}${offer.geo === 'RS' ? 'cena' : 'cijena'}, sastav i ${seoPlace}`;
+const seoTitle = isHrNautubone ? 'Nautubone gel: cijena, pakiranje i dostava u Hrvatskoj' : isRsOCaps ? 'O Caps kapsule: cena i poručivanje u Srbiji' : isRsBeautyDerm ? 'Beauty Derm krema: cena i poručivanje u Srbiji' : isRsProCaps ? 'Pro Caps kapsule: cena i poručivanje u Srbiji' : offer.geo === 'RS' && offer.slug === 'bone-control' ? 'Bone Control gel: cena i poručivanje u Srbiji' : isRsVarcosin ? 'Varcosin gel: cena u Srbiji, dostava i plaćanje' : `${productHeading} – ${hasReviews ? 'iskustva, ' : ''}${offer.geo === 'RS' ? 'cena' : 'cijena'}, sastav i ${seoPlace}`;
 const mainIngredient = lc?.composition?.name ? lc.composition.name.charAt(0).toLowerCase() + lc.composition.name.slice(1) : '';
 const orderPlace = { RS: 'u Srbiji', BA: 'u BiH', HR: 'u Hrvatskoj' }[offer.geo];
 const descParts = (withIngredient: boolean) =>
@@ -89,7 +90,7 @@ const beautyDermTerms = isRsBeautyDerm && tiers.length === 1 && tiers[0]?.quanti
 const oCapsTerms = isRsOCaps && tiers.length === 1 && tiers[0]?.quantity === 1 && pricing?.freeShippingPerSheet && pricing?.paymentOnDelivery && displayedPrice
   ? `Cena jednog pakovanja je ${displayedPrice}. Besplatna dostava, plaćanje pouzećem. Pre upotrebe proverite deklaraciju.`
   : null;
-const seoDescription = oCapsTerms ? `O Caps kapsule u Srbiji: ${oCapsTerms}` : beautyDermTerms ? `Beauty Derm u Srbiji: ${beautyDermTerms}` : proCapsTerms ? `Pro Caps kapsule u Srbiji: ${proCapsTerms}` : boneControlTerms ? `Bone Control gel u Srbiji: ${boneControlTerms}` : isSingleRsVarcosin && displayedPrice ? `Varcosin gel u Srbiji: jedno pakovanje košta ${displayedPrice}. Dostava je besplatna, a plaćanje je pouzećem, pri preuzimanju.` : descParts(true).length <= 160 ? descParts(true) : descParts(false);
+const seoDescription = isHrNautubone ? `Nautubone gel u Hrvatskoj: ${displayedPrice || 'provjerite dostupnost'}, katalog navodi 100 ml. Uvjeti dostave, plaćanje pouzećem i provjera deklaracije.` : oCapsTerms ? `O Caps kapsule u Srbiji: ${oCapsTerms}` : beautyDermTerms ? `Beauty Derm u Srbiji: ${beautyDermTerms}` : proCapsTerms ? `Pro Caps kapsule u Srbiji: ${proCapsTerms}` : boneControlTerms ? `Bone Control gel u Srbiji: ${boneControlTerms}` : isSingleRsVarcosin && displayedPrice ? `Varcosin gel u Srbiji: jedno pakovanje košta ${displayedPrice}. Dostava je besplatna, a plaćanje je pouzećem, pri preuzimanju.` : descParts(true).length <= 160 ? descParts(true) : descParts(false);
 const crumbs = [
   { name: 'Ponude', href: '/ponude/' },
   { name: info.name, href: geoUrl(offer.geo) },
@@ -161,7 +162,7 @@ const productInfo = {
             form={details?.form}
             packageSize={isRsProCaps ? '15 kapsula (prema Limited Charm RS)' : details?.package}
             highlights={panelHighlights}
-            showExternalSocialProof={!isRsProCaps}
+            showExternalSocialProof={!isRsProCaps && !isHrNautubone}
             pricing={pricing}
           />
         </div>
@@ -188,7 +189,7 @@ const productInfo = {
         <div class="grid gap-3 lg:grid-cols-[0.95fr_0.95fr_1.2fr] lg:gap-0 lg:divide-x lg:divide-line">
           <details class="acc group/acc lg:pr-8" id="opis" open data-acc>
             <summary class="flex w-full items-center justify-between gap-3 rounded-xl border border-line bg-paper px-4 py-3 lg:border-0 lg:bg-transparent lg:p-0">
-              <h2 class="text-lg font-semibold text-brand-strong lg:text-[1.75rem]">Šta je {offer.name}?</h2>
+              <h2 class="text-lg font-semibold text-brand-strong lg:text-[1.75rem]">{isHrNautubone ? 'Što je' : 'Šta je'} {offer.name}?</h2>
               <Icon name="chevron-down" size={20} class="acc-chevron shrink-0 transition-transform group-open/acc:rotate-180" />
             </summary>
             <div class="px-1 pt-3 leading-relaxed text-ink/90 lg:px-0 lg:pt-4">
@@ -211,11 +212,11 @@ const productInfo = {
             <div class="space-y-4 px-1 pt-3 lg:px-0 lg:pt-4">
               <div class="rounded-2xl border border-line bg-paper p-4">
                 <h3 class="font-semibold text-ink">{isRsProCaps ? 'Sastav naveden na sajtu drugog prodavca' : 'Sastav prema dokumentaciji partnera'}</h3>
-                <p class="mt-2 text-ink/90">{isRsProCaps ? 'Limited Charm za Srbiju navodi ekstrakt semena bundeve, cink i vitamin E. Nismo potvrdili originalnu deklaraciju našeg konkretnog pakovanja.' : details?.composition || 'Sastav još nije dostavljen. Neophodno je proveriti deklaraciju.'}</p>
+                <p class="mt-2 text-ink/90">{isHrNautubone ? 'U dokumentaciji partnera navedeni su gavez i aromatična ulja. Nismo potvrdili potpunu deklaraciju konkretne tube. Ne preslikavamo sastav drugih ponuda na ovu referencu.' : isRsProCaps ? 'Limited Charm za Srbiju navodi ekstrakt semena bundeve, cink i vitamin E. Nismo potvrdili originalnu deklaraciju našeg konkretnog pakovanja.' : details?.composition || 'Sastav još nije dostavljen. Neophodno je proveriti deklaraciju.'}</p>
               </div>
               <div class="rounded-2xl bg-brand-2/80 p-4">
                 <h3 class="text-lg font-semibold text-brand-strong">Način upotrebe prema partneru</h3>
-                <p class="mt-2 text-ink/90">{details?.usage || 'Način upotrebe nije dostavljen. Proverite originalno uputstvo.'}</p>
+                <p class="mt-2 text-ink/90">{isHrNautubone ? 'Slijedite uputu na originalnom pakiranju. Za osjetljivu ili oštećenu kožu i nedoumice razgovarajte s ljekarnikom.' : details?.usage || 'Način upotrebe nije dostavljen. Proverite originalno uputstvo.'}</p>
               </div>
               {isRsProCaps && <p class="text-sm text-muted">Izvor: <a class="underline" href="https://limitedcharm.com/rs/proizvod/pro-caps" rel="nofollow noopener noreferrer">Limited Charm, Pro Caps (RS)</a> (provereno 24.12.2026). Podaci se odnose na njihovu ponudu, ne na nezavisno proverenu deklaraciju našeg pakovanja.</p>}
               {isRsOCaps && <p class="text-sm text-muted">Izvor: <a class="underline" href="https://limitedcharm.com/rs/proizvod/o-caps" rel="nofollow noopener noreferrer">Limited Charm, O Caps</a> (provereno 23.12.2026). Podaci iz ponude nisu isto što i originalna deklaracija.</p>}
@@ -290,6 +291,16 @@ const productInfo = {
         </div>
       </section>
 
+      {isHrNautubone && (
+        <section class="container-site" aria-labelledby="hr-compare-title">
+          <h2 id="hr-compare-title" class="text-2xl font-semibold text-brand-strong">Nautubone u Hrvatskoj: usporedba javnih ponuda</h2>
+          <div class="prose-bk mt-3">
+            <p>U našem katalogu cijena jednog pakiranja iznosi {displayedPrice}, uz besplatnu dostavu i plaćanje pouzećem prema uvjetima partnera. Katalog navodi tubu od 100 ml. Procijenjeni rok dostave nije jamstvo.</p>
+            <p>Na stranici <a href="https://limitedcharm.com/hr/blog/nautubone-gel-sastav-primjena" rel="nofollow noopener noreferrer">Limited Charm za Hrvatsku</a> navodi se cijena od 39 € i besplatna dostava. Drugi oglas, <a href="https://nautubone24.com/hr/" rel="nofollow noopener noreferrer">Nautubone24</a>, navodi 39 € za 50 ml. Pregled oglasa 25.12.2026.; cijene i dostupnost mogu se promijeniti.</p>
+            <p>Ove ponude ne možemo smatrati istovjetnima samo po nazivu. Volumen, proizvođač, potpuni sastav, lot i uvjeti dostave moraju se provjeriti na konkretnom pakiranju. Usporedba nije potvrda podrijetla niti terapijske učinkovitosti gela. Ako imate trajne bolove ili druge tegobe, posavjetujte se s liječnikom.</p>
+          </div>
+        </section>
+      )}
       <ProductComposition data={composition} />
 
       <section class="container-site grid gap-8 lg:grid-cols-[1.55fr_1fr] lg:gap-12" aria-labelledby="detalji-title">
@@ -297,7 +308,7 @@ const productInfo = {
           <h2 id="detalji-title" class="text-2xl font-semibold text-brand-strong sm:text-[2rem]">Detaljnije o proizvodu {offer.name}</h2>
           <div class="prose-bk mt-3">
             <p>{productDescription}</p>
-            {details?.composition && <p><strong>{isRsOCaps ? 'Sastav iz ponude partnera:' : 'Deklarisani sastojci:'}</strong> {details.composition}</p>}
+            {!isHrNautubone && details?.composition && <p><strong>{isRsOCaps ? 'Sastav iz ponude partnera:' : 'Deklarisani sastojci:'}</strong> {details.composition}</p>}
             <p>{isRsProCaps ? 'Podaci preuzeti iz ponude Limited Charm ne potvrđuju da je sastav našeg konkretnog pakovanja isti. Proverite deklaraciju; oznaka kategorije ne dokazuje terapijsku efikasnost.' : 'Podaci o sastavu, nameni i načinu korišćenja su iz partnerske dokumentacije. Proverite deklaraciju; oznaka kategorije ne dokazuje terapijsku efikasnost.'}</p>
           </div>
         </div>
