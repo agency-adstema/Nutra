@@ -88,7 +88,7 @@ faq:
   - q: Koja je razlika između Varcolex i Varcosin?
     a: Prema deklaracijama prodavca, oba gela sadrže iste biljne sastojke, ekstrakte divljeg kestena i hajdučke trave i ulja kamilice, lavande, čempresa, ružmarina i pomorandže, ali je redosled sastojaka na listi drugačiji. Pre kupovine uporedite deklaracije na pakovanju.
   - q: Kakva su iskustva sa Varcolex gelom?
-    a: Nemamo nezavisno potvrđene recenzije kupaca Moje Zdravice za ovaj proizvod. Osećaj u nogama zavisi od uzroka tegoba, pa bol i otok koji ne prolaze treba pokazati lekaru.
+    a: Na ovoj stranici prikazujemo ocenu i komentare iz druge javne ponude. To nisu potvrđene recenzije kupaca ovog sajta. Osećaj u nogama zavisi od uzroka tegoba, pa bol i otok koji ne prolaze treba pokazati lekaru.
 faqSchema: false
 sources:
   - title: "Hippocastani semen (seme divljeg kestena) – sažetak HMPC"

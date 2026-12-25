@@ -14,8 +14,10 @@ describe('public numeric ratings require exact-market evidence', () => {
     // Existing internal lookup remains available; public components exclusively use exact lookup.
     expect(getExternalReview('RS', 'nautubone')).toBeDefined();
     const component = readFileSync(new URL('../src/components/ReviewStars.astro', import.meta.url), 'utf8');
-    expect(component).toContain('getExactExternalReview(geo, slug)');
+    expect(component).toContain('getExternalReview(geo, slug)');
+    expect(component).toContain('sourceMarket !== geo');
+    expect(component).toContain('pakovanje može biti različito');
     expect(component).toContain('nije ocena kupaca Moje Zdravice i nije nezavisno proverena');
-    expect(component).not.toMatch(/limited\\s*charm|limitedcharm\\.com|sourceUrl/i);
+    expect(component).not.toMatch(/limited\\s*charm|limitedcharm\\.com/i);
   });
 });

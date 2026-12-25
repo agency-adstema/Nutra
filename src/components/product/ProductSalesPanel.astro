@@ -1,6 +1,7 @@
 ---
 import Icon from '../Icon.astro';
 import ReviewStars from '../ReviewStars.astro';
+import ProductVideoGallery from './ProductVideoGallery.astro';
 import { formatCatalogPrice, popularPackageBadge, type CatalogPrice } from '../../data/offer-pricing';
 import type { OfferGeo } from '../../data/offers';
 
@@ -139,5 +140,5 @@ const savedText = saved ? `UŠTEDA ${saved}` : '';
     </a>
   )}
 
-  <!-- Quoted third-party reviews and imported clips without verified permission are kept for internal reference only. -->
+  {showExternalRatings && <ProductVideoGallery geo={geo} slug={slug} productName={name} />}
 </div>

@@ -13,6 +13,7 @@ export interface CompositionView {
   inci: string;
   tags?: string[];
   sourceName?: string;
+  sourceNote?: string;
   checkedAt?: Date;
 }
 interface Props {
@@ -61,6 +62,7 @@ const tags = c?.tags ?? [];
           <h3 class="mt-3 text-2xl font-semibold text-ink sm:text-[1.9rem] sm:leading-tight">{c.name}</h3>
           {c.latin && <p class="mt-1 italic text-muted">{c.latin}</p>}
           <p class="mt-5 leading-relaxed text-ink/80">{c.inci}</p>
+          {c.sourceNote && <p class="mt-3 text-xs leading-relaxed text-muted">{c.sourceNote}</p>}
           {tags.length > 0 && (
             <ul class="mt-6 flex flex-wrap gap-2.5" aria-label="Oznake proizvoda">
               {tags.map((t) => (
