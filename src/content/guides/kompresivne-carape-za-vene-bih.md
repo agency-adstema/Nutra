@@ -17,15 +17,6 @@ sources:
   - title: "Varicose veins: diagnosis and management"
     url: https://www.nice.org.uk/guidance/cg168
     publisher: "NICE"
-  - title: "Kompresivne dokoljenice RelaxSan"
-    url: https://www.apotekameralpharm.ba/shop/relaxsan-dokoljenice
-    publisher: "Apoteka Meralpharm"
-  - title: "Kompresivne dokoljenice P22"
-    url: https://www.apotekameralpharm.ba/shop/p22-sanyleg-dokoljenice-pamucne-crne-15-21-mmhg-140-dena
-    publisher: "Apoteka Meralpharm"
-  - title: "Kompresivne dokoljenice V920"
-    url: https://www.apoteka-tilia.ba/shop/proizvod/kompresivne-dokoljenice
-    publisher: "Apoteka Tilia"
 faqSchema: false
 seo:
   title: "Kompresivne čarape za vene BiH: vrste i cijene"
@@ -44,13 +35,13 @@ Oznaka mmHg predstavlja milimetre živinog stuba, jedinicu pritiska. Oznaka den 
 
 ## Cijene kompresivnih čarapa u BiH
 
-| Apoteka i model | Cijena navedena na stranici |
+| Primjer različitih modela | Orijentaciona cijena (25.12.2026.) |
 | --- | --- |
-| Meralpharm – RelaxSan dokoljenice | 28,50 KM |
-| Meralpharm – P22 pamučne dokoljenice, 15–21 mmHg | 32,80 KM |
-| Tilia – V920 muške dokoljenice, 20–30 mmHg | 51,00 KM |
+| Dokoljenice | 28,50 KM |
+| Pamučne dokoljenice, 15–21 mmHg | 32,80 KM |
+| Muške dokoljenice, 20–30 mmHg | 51,00 KM |
 
-Ovo su primjeri različitih modela i jačina, ne preporuka određenog proizvoda. Ponude se mogu promijeniti; provjerite dostupnost, veličinu, da li cijena važi za par i troškove dostave prije kupovine. Tilia izričito navodi da dostava nije obuhvaćena cijenom artikla. Jača kompresija nije sama po sebi bolji izbor.
+Ovo su primjeri različitih modela i jačina, ne preporuka određenog proizvoda. Ponude se mogu promijeniti; provjerite dostupnost, veličinu, da li cijena važi za par i troškove dostave prije kupovine. Dostava nije uvijek uključena u navedenu cijenu, pa provjerite konačan iznos. Jača kompresija nije sama po sebi bolji izbor.
 
 ## Mjerenje i proba
 

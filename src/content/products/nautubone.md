@@ -82,7 +82,7 @@ faq:
   - q: Kako se koristi Nautubone gel?
     a: Način i učestalost nanošenja proverite u uputstvu na originalnom pakovanju.
   - q: Kakva su iskustva sa Nautubone gelom?
-    a: Na ovoj stranici prikazujemo ocenu i komentare sa sajta prodavca Limited Charm, uz jasnu oznaku izvora — to nisu recenzije kupaca ovog sajta. Video snimke objavljujemo samo uz dozvolu autora.
+    a: Nemamo nezavisno potvrđene recenzije kupaca Moje Zdravice za ovaj proizvod. Video snimke objavljujemo samo uz dozvolu autora.
   - q: Da li je Nautubone lek?
     a: Ne. Prema dostupnim podacima, to nije registrovan lek. Ne zamenjuje pregled i terapiju koju propisuje lekar.
 faqSchema: false

@@ -1,6 +1,5 @@
 ---
 import Icon from './Icon.astro';
-import ReviewStars from './ReviewStars.astro';
 import OfferPrice from './OfferPrice.astro';
 import { offerUrl, verticalLabel, type Offer } from '../data/offers';
 import { getOfferDetails, getOfferImage } from '../data/offer-details';
@@ -36,7 +35,7 @@ const description = details?.description?.trim() || 'Više informacija o proizvo
     <span class="absolute right-3 top-3 rounded-full bg-white/95 px-2.5 py-1 text-[10px] font-semibold text-brand">{offer.geo}</span>
   </a>
   <div class="flex min-h-[286px] grow flex-col px-5 pb-5 pt-4" data-offer-card-body>
-    <ReviewStars geo={offer.geo} slug={offer.slug} />
+
 
     <h3 class="mt-1.5 line-clamp-2 min-h-[2rem] font-serif text-xl font-bold leading-7 text-[#173d22]">
       <a href={href} class="hover:text-brand">{offer.name}</a>

@@ -42,7 +42,7 @@ ingredients:
   - name: Kapsula i pomoćne materije
     icon: capsule
     description: Želatin, kalcijum-karbonat kao boja i magnezijum-stearat protiv zgrudnjavanja. Zbog želatina kapsule nisu za vegane i vegetarijance.
-ingredientsNote: "Prema deklaraciji prodavca Limited Charm. Naveden je odnos biljke i ekstrakta, ali ne i koliko miligrama svakog ekstrakta ima u kapsuli. Proverite pakovanje."
+ingredientsNote: "Prema javno dostupnom opisu proizvoda; nije potvrđeno da odgovara deklaraciji našeg konkretnog pakovanja. Naveden je odnos biljke i ekstrakta, ali ne i koliko miligrama svakog ekstrakta ima u kapsuli. Proverite pakovanje."
 usage:
   - Popijte 1 kapsulu dnevno, između obroka, sa čašom vode.
   - Ne prelazite preporučenu dnevnu dozu.
@@ -88,7 +88,7 @@ faq:
   - q: Da li je Para Caps prevara?
     a: "Para Caps je dodatak ishrani sa deklarisanim sastavom od tri poznate biljke. Ipak, količine ekstrakata nisu navedene i nema studija za sam proizvod. Budite oprezni prema svakom obećanju da kapsule čiste telo od parazita, jer to nije dokazano."
   - q: Kakva su iskustva sa Para Caps kapsulama?
-    a: Na ovoj stranici prikazujemo ocenu i komentare sa sajta prodavca Limited Charm, uz jasnu oznaku izvora. To nisu recenzije kupaca ovog sajta. Osećaj lakšeg stomaka nije dokaz da parazita nema, to pokazuje samo analiza.
+    a: Nemamo nezavisno potvrđene recenzije kupaca Moje Zdravice za ovaj proizvod. Osećaj lakšeg stomaka nije dokaz da parazita nema, to pokazuje samo analiza.
 faqSchema: false
 sources:
   - title: Juglandis folium (list oraha) — sažetak HMPC
@@ -109,9 +109,6 @@ sources:
   - title: Worms in humans
     url: https://www.nhs.uk/symptoms/worms-in-humans/
     publisher: NHS
-  - title: Para Caps — deklaracija proizvoda
-    url: https://limitedcharm.com/rs/proizvod/paracaps
-    publisher: Limited Charm
 
 currency: RSD
 priceStatus: unknown

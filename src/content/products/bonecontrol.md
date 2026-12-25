@@ -37,7 +37,7 @@ ingredients:
   - name: Rimska kamilica
     description: Biljni sastojak naveden u INCI sastavu.
     icon: flower
-ingredientsNote: "Sastojci su preuzeti iz opisa prodavca Limited Charm. Pre upotrebe proverite pun INCI sastav na originalnoj deklaraciji."
+ingredientsNote: "Sastojci su navedeni u javno dostupnom opisu proizvoda; nije potvrđeno da odgovaraju našem konkretnom pakovanju. Pre upotrebe proverite pun INCI sastav na originalnoj deklaraciji."
 usage:
   - Nanesite malu količinu gela na neoštećenu kožu.
   - Lagano masirajte dok se gel ne upije.

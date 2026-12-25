@@ -90,7 +90,7 @@ faq:
   - q: Da li je Hypertea prevara?
     a: "Hypertea je dodatak ishrani sa deklarisanim sastavom od šest poznatih biljaka. Za samu mešavinu nema javno dostupnih studija, a za glog EMA navodi tradicionalnu upotrebu kod nervoze i lupanja srca. Budite oprezni prema svakom obećanju da čaj snižava pritisak ili zamenjuje lekove, jer to nije dokazano."
   - q: Kakva su iskustva sa Hypertea čajem?
-    a: Na ovoj stranici prikazujemo ocenu i komentare sa sajta prodavca Limited Charm, uz jasnu oznaku izvora. To nisu recenzije kupaca ovog sajta. Pritisak se ne procenjuje po osećaju, pa ga redovno merite i vrednosti pokažite lekaru.
+    a: Nemamo nezavisno potvrđene recenzije kupaca Moje Zdravice za ovaj proizvod. Pritisak se ne procenjuje po osećaju, pa ga redovno merite i vrednosti pokažite lekaru.
 faqSchema: false
 sources:
   - title: Crataegi folium cum flore (list i cvet gloga) — sažetak HMPC
@@ -108,9 +108,6 @@ sources:
   - title: "European Mistletoe: Usefulness and Safety"
     url: https://www.nccih.nih.gov/health/european-mistletoe
     publisher: NCCIH (National Institutes of Health)
-  - title: Hyper Tea — deklaracija proizvoda
-    url: https://limitedcharm.com/rs/proizvod/hyper-tea
-    publisher: Limited Charm
 
 currency: RSD
 priceStatus: unknown

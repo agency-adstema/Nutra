@@ -79,7 +79,7 @@ faq:
   - q: Mogu li da pijem U Caps uz aspirin ili lek za razređivanje krvi?
     a: Ne bez lekara. Ginko može da poveća sklonost krvarenju, pa ga prodavac ne preporučuje uz antikoagulanse i antiagregacione lekove.
   - q: Kakva su iskustva sa U Caps kapsulama?
-    a: Na ovoj stranici prikazujemo ocenu i komentare sa sajta prodavca Limited Charm, uz jasnu oznaku izvora. To nisu recenzije kupaca ovog sajta. Zujanje u ušima prirodno varira, pa je najpouzdanije uraditi isti test sluha pre i posle mesec dana.
+    a: Nemamo nezavisno potvrđene recenzije kupaca Moje Zdravice za ovaj proizvod. Zujanje u ušima prirodno varira, pa je najpouzdanije uraditi isti test sluha pre i posle mesec dana.
 faqSchema: false
 sources:
   - title: Ginkgo folium — sažetak HMPC
@@ -91,9 +91,6 @@ sources:
   - title: "Regulation (EU) No 432/2012 — dozvoljene zdravstvene tvrdnje"
     url: https://eur-lex.europa.eu/eli/reg/2012/432/oj
     publisher: EUR-Lex
-  - title: U Caps — deklaracija proizvoda
-    url: https://limitedcharm.com/rs/proizvod/u-caps
-    publisher: Limited Charm
 
 currency: RSD
 priceStatus: unknown
