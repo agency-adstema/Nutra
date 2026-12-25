@@ -42,7 +42,7 @@ ingredients:
   - name: Timijan i nana
     description: Biljke koje dopunjuju mešavinu čaja.
     icon: plant
-ingredientsNote: "Prema opisu prodavca Limited Charm. Tačan sastav i količine proverite na pakovanju."
+ingredientsNote: "Prema javno dostupnom opisu proizvoda; potpuni sastav našeg konkretnog pakovanja nije potvrđen. Tačan sastav i količine proverite na pakovanju."
 usage:
   - Prema uputstvu prodavca, oko 2,55 g mešavine prelijte sa 2 dl vrele vode.
   - Ostavite poklopljeno oko 30 minuta, zatim procedite.

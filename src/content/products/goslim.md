@@ -81,7 +81,7 @@ faq:
   - q: Da li Go Slim smem da pijem svaki dan?
     a: Ne. Prodavac navodi 2–3 puta nedeljno, u ciklusu od 1–2 nedelje, a EMA za laksative sa krušinom navodi najviše nedelju dana upotrebe. Ako zatvor traje duže, javite se lekaru.
   - q: Kakva su iskustva sa Go Slim čajem?
-    a: Na ovoj stranici prikazujemo ocenu i komentare sa sajta prodavca Limited Charm, uz jasnu oznaku izvora. To nisu recenzije kupaca ovog sajta. Realno je očekivati mekšu stolicu i manje nadimanja.
+    a: Nemamo nezavisno potvrđene recenzije kupaca Moje Zdravice za ovaj proizvod. Realno je očekivati mekšu stolicu i manje nadimanja.
 faqSchema: false
 sources:
   - title: Sennae folium — sažetak HMPC
@@ -93,9 +93,6 @@ sources:
   - title: Foeniculi dulcis fructus — sažetak HMPC
     url: https://www.ema.europa.eu/en/medicines/herbal/foeniculi-dulcis-fructus
     publisher: European Medicines Agency
-  - title: Go Slim — deklaracija proizvoda
-    url: https://limitedcharm.com/rs/proizvod/go-slim
-    publisher: Limited Charm
 
 currency: RSD
 priceStatus: unknown

@@ -47,7 +47,7 @@ ingredients:
     latin: Malus sp., Petroselinum crispum
     icon: flower
     description: Dopunjuju mešavinu. Za njih ovde ne navodimo posebne tvrdnje.
-ingredientsNote: "Prema deklaraciji prodavca Limited Charm. Udeo pojedinih biljaka nije naveden, pa tačan sastav i količine proverite na pakovanju."
+ingredientsNote: "Prema javno dostupnom opisu proizvoda; nije potvrđeno da odgovara deklaraciji našeg konkretnog pakovanja. Udeo pojedinih biljaka nije naveden, pa tačan sastav i količine proverite na pakovanju."
 usage:
   - Jednu veliku kašiku mešavine (oko 3,4 g) prelijte sa 2 dl vode i zagrejte do ključanja.
   - Ostavite poklopljeno da se hladi 10–15 minuta, povremeno promešajte i procedite.
@@ -94,7 +94,7 @@ faq:
   - q: Da li je Diatea prevara?
     a: "Diatea je dodatak ishrani sa deklarisanim sastavom od sedam poznatih biljaka. Za samu mešavinu nema javno dostupnih studija. Budite oprezni prema svakom obećanju da čaj reguliše šećer ili zamenjuje lekove. Američki NCCIH upozorava da proizvodi koji se nude kao zamena za lek za dijabetes mogu da budu štetni."
   - q: Kakva su iskustva sa Diatea čajem?
-    a: Na ovoj stranici prikazujemo ocenu i komentare sa sajta prodavca Limited Charm, uz jasnu oznaku izvora. To nisu recenzije kupaca ovog sajta. Šećer se ne procenjuje po osećaju, pa ga redovno merite i vrednosti pokažite lekaru.
+    a: Nemamo nezavisno potvrđene recenzije kupaca Moje Zdravice za ovaj proizvod. Šećer se ne procenjuje po osećaju, pa ga redovno merite i vrednosti pokažite lekaru.
 faqSchema: false
 sources:
   - title: Phaseoli fructus sine semine (mahuna pasulja) — sažetak HMPC
@@ -118,9 +118,6 @@ sources:
   - title: "5 Things To Know About Type 2 Diabetes and Dietary Supplements"
     url: https://www.nccih.nih.gov/health/tips/things-to-know-about-type-diabetes-and-dietary-supplements
     publisher: NCCIH (National Institutes of Health)
-  - title: Dia Tea — deklaracija proizvoda
-    url: https://limitedcharm.com/rs/proizvod/diatea
-    publisher: Limited Charm
 
 currency: RSD
 priceStatus: unknown

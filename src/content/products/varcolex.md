@@ -88,7 +88,7 @@ faq:
   - q: Koja je razlika između Varcolex i Varcosin?
     a: Prema deklaracijama prodavca, oba gela sadrže iste biljne sastojke, ekstrakte divljeg kestena i hajdučke trave i ulja kamilice, lavande, čempresa, ružmarina i pomorandže, ali je redosled sastojaka na listi drugačiji. Pre kupovine uporedite deklaracije na pakovanju.
   - q: Kakva su iskustva sa Varcolex gelom?
-    a: Na ovoj stranici prikazujemo ocenu i komentare sa sajta prodavca Limited Charm, uz jasnu oznaku izvora. To nisu recenzije kupaca ovog sajta. Osećaj u nogama zavisi od uzroka tegoba, pa bol i otok koji ne prolaze treba pokazati lekaru.
+    a: Nemamo nezavisno potvrđene recenzije kupaca Moje Zdravice za ovaj proizvod. Osećaj u nogama zavisi od uzroka tegoba, pa bol i otok koji ne prolaze treba pokazati lekaru.
 faqSchema: false
 sources:
   - title: "Hippocastani semen (seme divljeg kestena) – sažetak HMPC"
@@ -100,9 +100,6 @@ sources:
   - title: Varicose veins
     url: https://www.nhs.uk/conditions/varicose-veins/
     publisher: NHS
-  - title: Varcolex — deklaracija proizvoda
-    url: https://limitedcharm.com/rs/proizvod/varcolex
-    publisher: Limited Charm
 
 currency: RSD
 priceStatus: unknown

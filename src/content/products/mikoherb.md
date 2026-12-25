@@ -90,7 +90,7 @@ faq:
   - q: Koja je razlika između Mikoherb i Mikotea?
     a: Mikoherb je gel sa eteričnim uljima koji se nanosi na kožu stopala. Mikotea je biljna mešavina za kupku sa korenom sladića, listom oraha, lavandom i rosopasom, koja se takođe koristi samo spolja i ne pije se. To su različiti proizvodi, pa uporedite deklaracije pre kupovine.
   - q: Kakva su iskustva sa Mikoherb gelom?
-    a: Na ovoj stranici prikazujemo ocenu i komentare sa sajta prodavca Limited Charm, uz jasnu oznaku izvora. To nisu recenzije kupaca ovog sajta. Kod noktiju se promena procenjuje tek kada izraste novi deo nokta, što može da traje mesecima.
+    a: Nemamo nezavisno potvrđene recenzije kupaca Moje Zdravice za ovaj proizvod. Kod noktiju se promena procenjuje tek kada izraste novi deo nokta, što može da traje mesecima.
 faqSchema: false
 sources:
   - title: "Tea Tree Oil: Usefulness and Safety"
@@ -105,9 +105,6 @@ sources:
   - title: Fungal nail infection
     url: https://www.nhs.uk/conditions/fungal-nail-infection/
     publisher: NHS
-  - title: Mikoherb — deklaracija proizvoda
-    url: https://limitedcharm.com/rs/proizvod/miko-herb/
-    publisher: Limited Charm
 
 currency: RSD
 priceStatus: unknown

@@ -5,13 +5,11 @@ category: prostata-i-musko-zdravlje
 market: RS
 productType: Kapsule
 h1: Pro Caps kapsule
-shortDescription: Dodatak ishrani sa ekstraktom semena bundeve, cinkom i vitaminom E. Pakovanje sadrži 15 kapsula.
+shortDescription: Pro Caps kapsule iz kategorije prostate i muškog zdravlja. Tačan sastav i veličinu pakovanja proverite na originalnoj deklaraciji.
 intro: Pro Caps kapsule su dodatak ishrani. Ovde možete da uporedite sastav sa deklaracijom i pogledate aktuelnu ponudu za Srbiju. Proizvod nije lek za uvećanu prostatu niti zamena za pregled.
 highlights:
   - icon: capsule
-    label: 15 kapsula
-  - icon: leaf
-    label: Seme bundeve, cink i vitamin E
+    label: Proverite broj kapsula i sastav
   - icon: truck
     label: Plaćanje pouzećem
 featured: false
@@ -31,7 +29,7 @@ ingredients:
   - name: Vitamin E
     icon: capsule
     description: "5 mg α-TE po kapsuli prema deklaraciji prodavca."
-ingredientsNote: "Izvor je Limited Charm, ponuda za Srbiju. Količine su po kapsuli, nisu preporučena doza. Kapsula sadrži želatin. Prednost ima uputstvo na pakovanju."
+ingredientsNote: "Sastav je naveden u javno dostupnom opisu za Srbiju; nije potvrđeno da odgovara deklaraciji našeg konkretnog pakovanja. Količine su po kapsuli, nisu preporučena doza. Kapsula sadrži želatin. Prednost ima uputstvo na pakovanju."
 usage:
   - Pratite uputstvo na pakovanju i ne prekoračujte preporučenu dnevnu dozu.
 notFor:
@@ -49,7 +47,7 @@ faq:
   - q: "Da li Pro Caps leči uvećanu prostatu?"
     a: "Pro Caps je dodatak ishrani. Nismo potvrdili kliničke dokaze da ovaj proizvod smanjuje uvećanu prostatu ili leči tegobe pri mokrenju."
   - q: "Koliko kapsula ima u pakovanju?"
-    a: "Prodavac za Srbiju navodi 15 kapsula. Po prijemu proverite da pakovanje odgovara potvrdi porudžbine."
+    a: "Broj kapsula nije nezavisno potvrđen. Po prijemu proverite da pakovanje odgovara potvrdi porudžbine."
   - q: "Gde se vidi cena Pro Caps kapsula?"
     a: "Aktuelni iznos za Srbiju prikazan je uz pakovanje; operater potvrđuje cenu i isporuku."
 faqSchema: false
@@ -63,9 +61,6 @@ sources:
   - title: "Vitamin E: fact sheet for consumers"
     url: https://ods.od.nih.gov/factsheets/vitamine-consumer/
     publisher: NIH Office of Dietary Supplements
-  - title: "Pro Caps: deklaracija proizvoda za Srbiju"
-    url: https://limitedcharm.com/rs/proizvod/pro-caps
-    publisher: Limited Charm
 currency: RSD
 priceStatus: unknown
 priceSource: Partnerski cenovnik za Srbiju
@@ -87,20 +82,20 @@ videos: []
 related: []
 seo:
   title: Pro Caps kapsule – cena, sastav i gde kupiti
-  description: "Pro Caps kapsule u Srbiji: deklarisani sastav sa semenom bundeve, cinkom i vitaminom E, pakovanje od 15 kapsula, upozorenja i aktuelna cena."
+  description: "Pro Caps kapsule u Srbiji: provera deklaracije i broja kapsula, upozorenja i aktuelna cena."
 ---
 
 ### Šta je Pro Caps
 
-Pro Caps je dodatak ishrani u pakovanju od 15 kapsula. Prodavac navodi ekstrakt semenki bundeve (*Cucurbita moschata*), cink i vitamin E. Želatin je deo kapsule. Na deklaraciji proverite odgovara li vam sastav i da li se radi o istom pakovanju.
+Pro Caps su kapsule iz kategorije prostate i muškog zdravlja. Potpuna deklaracija konkretnog pakovanja koje se isporučuje nije potvrđena. Na originalnom pakovanju proverite sastav, broj kapsula i upozorenja.
 
 ### Šta kažu nezavisni izvori
 
-Evropska agencija za lekove je analizirala određene pripravke semenki vrste *Cucurbita pepo*. To nije vrsta bundeve navedena na deklaraciji ovog proizvoda i zaključci se ne prenose na Pro Caps. NIH opisuje uloge i interakcije cinka i vitamina E, ali ti podaci ne dokazuju da ova kombinacija leči tegobe pri mokrenju.
+Evropska agencija za lekove je analizirala određene pripravke semenki vrste *Cucurbita pepo*. Zaključci se ne mogu preneti na Pro Caps bez potvrđene deklaracije i dokaza za gotovo pakovanje. NIH opisuje uloge i interakcije cinka i vitamina E, ali ti podaci ne dokazuju da ova kombinacija leči tegobe pri mokrenju.
 
 ### Šta realno možete da očekujete
 
-To je proizvod sa deklarisanim sastojcima, ne terapija. Ako imate novu ili upornu promenu mlaza ili često noću ustajete, pogledajte vodiče o [simptomima](/vodici/uvecana-prostata-simptomi/) i [mogućnostima lečenja nakon pregleda](/vodici/uvecana-prostata-lecenje/). Dodatni tekstovi su u rubrici [prostata i muško zdravlje](/prostata-i-musko-zdravlje/). Ne prekidajte propisane lekove bez razgovora s lekarom.
+To nije terapija za mokraćne tegobe. Ako imate novu ili upornu promenu mlaza ili često noću ustajete, pogledajte vodiče o [simptomima](/vodici/uvecana-prostata-simptomi/) i [mogućnostima lečenja nakon pregleda](/vodici/uvecana-prostata-lecenje/). Dodatni tekstovi su u rubrici [prostata i muško zdravlje](/prostata-i-musko-zdravlje/). Ne prekidajte propisane lekove bez razgovora s lekarom.
 
 ### Na šta obratiti pažnju
 
