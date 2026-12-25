@@ -1,5 +1,5 @@
 ---
-import { getExternalReview } from '../data/external-reviews';
+import { getExactExternalReview } from '../data/external-reviews';
 import type { OfferGeo } from '../data/offers';
 
 interface Props {
@@ -9,18 +9,18 @@ interface Props {
   showMissing?: boolean;
 }
 const { geo, slug, showMissing = false } = Astro.props;
-const review = getExternalReview(geo, slug);
+const review = getExactExternalReview(geo, slug);
 const score = review?.score.toFixed(1).replace('.', ',');
 const count = review?.count.toLocaleString('sr-RS');
 const fill = review ? `${Math.max(0, Math.min(100, review.score / 5 * 100))}%` : '0%';
 ---
 
-<div class="flex min-h-6 items-center" data-review-display={review ? 'external-source' : 'unavailable'}>
+<div class="flex min-h-6 flex-col items-start" data-review-display={review ? 'external-source' : 'unavailable'}>
   {review ? (
     <span
       class="inline-flex max-w-full flex-wrap items-center gap-x-1.5 gap-y-0.5 text-xs"
-      title={`Ocene i broj recenzija prikazani na Limited Charm sajtu (${review.checkedAt}); nisu recenzije kupaca sajta Moja Zdravica i nisu nezavisno provereni.`}
-      aria-label={`Eksterna ocena: ${score} od 5, na osnovu ${review.count} prikazanih recenzija za ovaj proizvod.`}
+      title={`Eksterna ocena objavljene ponude, pregledana ${review.checkedAt}; nije ocena kupaca Moje Zdravice i nije nezavisno proverena.`}
+      aria-label={`Eksterna ocena: ${score} od 5, na osnovu ${review.count} prikazanih recenzija na drugoj javnoj ponudi, nije ocena kupaca Moje Zdravice.`}
     >
       <span class="relative inline-block whitespace-nowrap text-[16px] leading-none tracking-[-2px]" aria-hidden="true">
         <span class="text-[#d6d9cf]">★★★★★</span>
@@ -29,6 +29,7 @@ const fill = review ? `${Math.max(0, Math.min(100, review.score / 5 * 100))}%` :
       <strong class="font-semibold text-ink">{score}</strong>
       <span class="text-muted">({count})</span>
       
+      <span class="basis-full text-[10px] leading-tight text-muted">Ocena iz druge javne ponude; nije ocena kupaca Moje Zdravice i nije nezavisno proverena.</span>
     </span>
   ) : showMissing ? (
     <span class="text-[11px] text-muted" data-reviews-missing>Ocene nisu dostupne</span>
