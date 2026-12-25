@@ -1,5 +1,6 @@
 ---
 import Icon from '../Icon.astro';
+import ReviewStars from '../ReviewStars.astro';
 import { formatCatalogPrice, popularPackageBadge, type CatalogPrice } from '../../data/offer-pricing';
 import type { OfferGeo } from '../../data/offers';
 
@@ -16,10 +17,11 @@ interface Props {
   pricing?: CatalogPrice;
   hasOrderForm?: boolean;
   showPurchaseSummary?: boolean;
+  showExternalRatings?: boolean;
 }
 const {
   geo, slug, name, headline, categoryName, description,
-  form, packageSize, highlights = [], pricing, hasOrderForm = true, showPurchaseSummary = false,
+  form, packageSize, highlights = [], pricing, hasOrderForm = true, showPurchaseSummary = false, showExternalRatings = true,
 } = Astro.props;
 const single = pricing?.tiers[0];
 const old = single?.referencePrice != null ? formatCatalogPrice(single.referencePrice, geo) : null;
@@ -53,6 +55,7 @@ const savedText = saved ? `UŠTEDA ${saved}` : '';
       {packageSize && <span class="rounded bg-paper px-2.5 py-1 text-[10px] font-bold tracking-wide text-ink/75">{packageSize}</span>}
     </div>
     <h2 class="font-serif text-xl font-bold text-[#173d22]">{name}</h2>
+    {showExternalRatings && <ReviewStars geo={geo} slug={slug} showMissing={false} />}
 
 
     <ul class="mt-4 space-y-2.5" aria-label="Osnovne karakteristike proizvoda">
@@ -136,5 +139,5 @@ const savedText = saved ? `UŠTEDA ${saved}` : '';
     </a>
   )}
 
-  <!-- Third-party reviews and imported clips are kept for internal reference only. -->
+  <!-- Quoted third-party reviews and imported clips without verified permission are kept for internal reference only. -->
 </div>

@@ -70,6 +70,14 @@ function importedReview(key: string): ExternalReview | undefined {
   return { score: r.score, count: r.count, sourceName: 'Limited Charm', sourceUrl: item.sourceUrl, checkedAt: (imported as { checkedAt: string }).checkedAt };
 }
 
+/** Public numeric ratings require an exact product and market provenance.
+ * Do not reuse a rating from another country or listing on public pages. */
+export function getExactExternalReview(geo: OfferGeo, slug: string): ExternalReview | undefined {
+  const review = externalReviews.get(`${geo}/${slug}`) ?? importedReview(`${geo}/${slug}`);
+  return review && Number.isFinite(review.score) && review.score >= 1 && review.score <= 5 &&
+    Number.isInteger(review.count) && review.count > 0 ? review : undefined;
+}
+
 export function getExternalReview(geo: OfferGeo, slug: string): ExternalReview | undefined {
   // 1) ručno proverena ocena, 2) uvezena ocena za isto tržište,
   // 3) isti proizvod (isti slug, bez crtica) na drugom Limited Charm tržištu.

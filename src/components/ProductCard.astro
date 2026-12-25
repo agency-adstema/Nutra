@@ -1,6 +1,7 @@
 ---
 import { Picture } from 'astro:assets';
 import Icon from './Icon.astro';
+import ReviewStars from './ReviewStars.astro';
 import OfferPrice from './OfferPrice.astro';
 import { productUrl, type Product } from '../lib/content';
 import { formatPrice, priceView, themeStyle } from '../lib/format';
@@ -51,6 +52,7 @@ const href = productUrl(product);
   <div class="flex min-h-[286px] flex-1 flex-col px-5 pb-5 pt-4">
 
 
+    <ReviewStars geo={d.countryCode} slug={d.slug} />
     <h3 class="mt-1.5 line-clamp-2 min-h-[2rem] font-serif text-xl font-bold leading-7 text-[#173d22]">
       <a href={href} class="hover:text-brand" data-select-item data-list={list}
          data-item-id={d.slug} data-item-name={d.name} data-item-category={d.category.id}>
