@@ -77,6 +77,8 @@ Postoje i drugi protokoli. Na primer, [britanski NICE](https://www.nice.org.uk/g
 
 Za evidenciju je dovoljna sveska. U svaki red unesite datum i vreme, prvo i drugo očitavanje i, ako je važno, napomenu: na primer, „mereno posle šetnje“ ili „posle redovne terapije“. Zadržite i viša očitavanja. Ako aparat čuva rezultate, možete pokazati i njegovu memoriju. Lekaru je korisnije da vidi niz iz više dana nego jednu sliku najvišeg broja.
 
+**Besplatan dnevnik krvnog pritiska za štampu (A4):** [Preuzmite PDF obrazac](/dokumenti/dnevnik-krvnog-pritiska.pdf). Na jednoj strani imate 14 praznih redova za datum, vreme, oba očitavanja, puls i napomene. Odštampajte koliko vam je listova potrebno i popunjeni dnevnik ponesite na pregled.
+
 ## Šta pokazuju gornji i donji pritisak?
 
 Prvi broj je sistolni ili gornji pritisak. Drugi je dijastolni ili donji. Aparat ih prikazuje u mmHg. Oznaka „PUL“ ili simbol srca uz poseban broj obično označava puls, a ne još jednu vrednost pritiska. Ako niste sigurni koju oznaku vidite, proverite uputstvo za aparat.

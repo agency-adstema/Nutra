@@ -91,8 +91,8 @@ videos: []
 
 related: []
 seo:
-  title: Parazol čaj 50 g – sastav, priprema, cena i upozorenja
-  description: "Parazol biljni čaj 50 g: sastav, priprema, upozorenja, pakovanja i mogućnost poručivanja pouzećem."
+  title: "Parazol čaj 50 g: cena 2.000 RSD u Srbiji | Moja Zdravica"
+  description: "Parazol biljni čaj 50 g, 2.000 RSD po pakovanju u Srbiji. Proverite pakovanje, uslove dostave i upozorenja; plaćanje pouzećem."
 ---
 
 ### Paraziti: zašto je dijagnoza na prvom mestu
