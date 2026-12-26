@@ -108,8 +108,8 @@ videos: []
 
 related: []
 seo:
-  title: TestoY kapsule – iskustva, cena, sastav i gde kupiti
-  description: "TestoY kapsule: sastav (ženšen, cink, vitamin D3), kako se piju, da li podižu testosteron, cena i poručivanje pouzećem u Srbiji."
+  title: "TestoY kapsule 15 kom: cena 2.000 RSD u Srbiji | Moja Zdravica"
+  description: "TestoY, pakovanje od 15 kapsula po ceni 2.000 RSD u Srbiji. Proverite pakovanje i uslove dostave; plaćanje pouzećem."
 ---
 
 ### Šta je TestoY
