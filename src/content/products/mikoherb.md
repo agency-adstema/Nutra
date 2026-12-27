@@ -129,8 +129,8 @@ videos: []
 
 related: []
 seo:
-  title: Mikoherb gel – iskustva, cena, sastav i gde kupiti
-  description: "Mikoherb gel za stopala i nokte: sastav (čajevac, origano, nana), kako se nanosi, šta kažu dokazi o gljivicama, kome ne odgovara, cena i poručivanje pouzećem."
+  title: "Mikoherb gel 100 ml: cena 2.000 RSD u Srbiji"
+  description: "Mikoherb gel za negu stopala i noktiju, tuba 100 ml po ceni 2.000 RSD u Srbiji. Proverite pakovanje, sastav, način upotrebe i upozorenja."
 ---
 
 ### Šta je Mikoherb
