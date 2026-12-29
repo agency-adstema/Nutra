@@ -73,7 +73,7 @@ orderEnabled: true
 videos: []
 related: [nautubone]
 seo:
-  title: BoneControl gel 100 ml: cena 2.000 RSD u Srbiji
+  title: "BoneControl gel 100 ml: cena 2.000 RSD u Srbiji"
   description: "BoneControl gel 100 ml košta 2.000 RSD za jedno pakovanje u Srbiji. Proverite informacije o pakovanju, upozorenja sa deklaracije i poručivanje pouzećem."
 ---
 
