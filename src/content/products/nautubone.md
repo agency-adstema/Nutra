@@ -120,8 +120,8 @@ videos: []
 
 related: [bonecontrol]
 seo:
-  title: "Nautubone gel: cena i poručivanje u Srbiji | Moja Zdravica"
-  description: "Nautubone gel: sastav, upotreba i upozorenja. Cena u Srbiji: 2.000 RSD za pakovanje, plaćanje pouzećem."
+  title: "Nautubone gel za zglobove – cena 2.000 RSD | Moja Zdravica"
+  description: "Gde kupiti Nautubone gel za zglobove? Cena ponude u Srbiji je 2.000 RSD za pakovanje, uz besplatnu dostavu i plaćanje pouzećem."
 ---
 
 ### Kako je zamišljen proizvod
