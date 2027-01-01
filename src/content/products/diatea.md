@@ -142,8 +142,8 @@ videos: []
 
 related: []
 seo:
-  title: Diatea čaj – iskustva, cena, sastav i gde kupiti
-  description: "Diatea čaj: sastav (mahuna pasulja, borovnica, cimet), kako se pije, šta kažu dokazi za šećer u krvi, kome ne odgovara, cena i poručivanje pouzećem."
+  title: Diatea čaj – cena 2.000 RSD u Srbiji, gde kupiti
+  description: "Diatea čaj u našoj ponudi za Srbiju košta 2.000 RSD. Proverite podatke o proizvodu, uslove poručivanja i plaćanje pouzećem."
 ---
 
 ### Šta je Diatea
