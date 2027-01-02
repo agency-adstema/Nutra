@@ -81,8 +81,8 @@ orderEnabled: true
 videos: []
 related: []
 seo:
-  title: Pro Caps kapsule – cena, sastav i gde kupiti
-  description: "Pro Caps kapsule u Srbiji: provera deklaracije i broja kapsula, upozorenja i aktuelna cena."
+  title: Pro Caps kapsule – cena 2.000 RSD u Srbiji
+  description: "Gde kupiti Pro Caps kapsule u Srbiji? Cena jednog pakovanja je 2.000 RSD. Proverite deklaraciju, uslove dostave i poručivanja."
 ---
 
 ### Šta je Pro Caps
